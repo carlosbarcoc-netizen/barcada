@@ -204,8 +204,113 @@ export const FONDOS_RELATO = {
       + `<path d="M -20 ${n1(suelo + H * 0.12)} Q ${n1(W * 0.35)} ${n1(suelo + H * 0.06)} ${n1(W * 0.68)} ${n1(suelo + H * 0.03)}" stroke="#d9cf9a" stroke-width="4" stroke-dasharray="30 26" fill="none" opacity="0.7"/>`
       + `<path d="M ${n1(W * 0.7)} ${n1(suelo)} L ${n1(W * 0.74)} ${H} L ${W + 20} ${H} L ${W + 20} ${n1(suelo + H * 0.02)} Z" fill="#05060e"/>`;
   },
+  // ---- escenarios de hoy (aula, cuarto, hospital, terminal) y bíblicos (Babilonia, Egipto, cárcel, foso)
+  // el aula: muro cálido, pizarra verde con trazos de tiza, ventanas con haces de luz y filas de pupitres al fondo
+  "relato-aula": ({ suelo = ALTO * 0.74 }) => {
+    const W = ANCHO, H = ALTO, r = azar(81), pw = W * 0.42, ph = H * 0.3, px = (W - pw) / 2, py = H * 0.12;
+    const tiza = Array.from({ length: 9 }, (_, i) => { const y = py + ph * (0.18 + i * 0.08), x = px + pw * (0.08 + r() * 0.1), l = pw * (0.3 + r() * 0.45);
+      return `<path d="M ${n1(x)} ${n1(y)} q ${n1(l * 0.25)} -6 ${n1(l * 0.5)} 0 t ${n1(l * 0.5)} 0" stroke="#e8efe4" stroke-width="3" fill="none" opacity="0.35"/>`; }).join("");
+    const ventana = (x) => `<rect x="${n1(x)}" y="${n1(H * 0.1)}" width="${n1(W * 0.13)}" height="${n1(H * 0.42)}" fill="#cfe4f2"/><path d="M ${n1(x + W * 0.065)} ${n1(H * 0.1)} V ${n1(H * 0.52)} M ${n1(x)} ${n1(H * 0.31)} H ${n1(x + W * 0.13)}" stroke="#8a6a4a" stroke-width="10"/>`
+      + `<rect x="${n1(x - 8)}" y="${n1(H * 0.1 - 8)}" width="${n1(W * 0.13 + 16)}" height="${n1(H * 0.42 + 16)}" fill="none" stroke="#6a4a30" stroke-width="10"/>`;
+    const haz = (x, d) => `<path d="M ${n1(x)} ${n1(H * 0.1)} L ${n1(x + W * 0.13)} ${n1(H * 0.1)} L ${n1(x + W * 0.13 + d)} ${n1(suelo + H * 0.1)} L ${n1(x + d)} ${n1(suelo + H * 0.1)} Z" fill="#fff4d0" opacity="0.1" style="filter:blur(10px)"/>`;
+    const pupitres = Array.from({ length: 2 }, (_, f) => Array.from({ length: 6 }, (_, i) => { const y = suelo - H * (0.1 - f * 0.05), w = W * 0.11, x = W * (0.07 + i * 0.155) + (f % 2) * W * 0.04;
+      return `<rect x="${n1(x)}" y="${n1(y)}" width="${n1(w)}" height="${n1(H * 0.025)}" rx="5" fill="${f ? "#7a4e2c" : "#6a4226"}"/><rect x="${n1(x + w * 0.1)}" y="${n1(y + H * 0.025)}" width="${n1(w * 0.8)}" height="${n1(H * 0.06)}" fill="#3e2616" opacity="0.8"/>`; }).join("")).join("");
+    return cielo("rAu", [[0, "#d9b98e"], [1, "#b48e66"]]) + vetas(0, 0, W, suelo, 26, "#7a5a3a", 13, 0.16)
+      + ventana(W * 0.03) + ventana(W * 0.84) + haz(W * 0.03, W * 0.12) + haz(W * 0.84, -W * 0.12)
+      + `<rect x="${n1(px - 14)}" y="${n1(py - 14)}" width="${n1(pw + 28)}" height="${n1(ph + 28)}" rx="6" fill="#6a4a30"/><rect x="${n1(px)}" y="${n1(py)}" width="${n1(pw)}" height="${n1(ph)}" fill="#2e4a3a"/>${tiza}`
+      + `<rect x="${n1(px)}" y="${n1(py + ph + 6)}" width="${n1(pw)}" height="10" fill="#8a6a4a"/>`
+      + luz(W / 2, H * 0.35, Math.min(W, H) * 0.5, "#ffe2b0", 0.25)
+      + `<defs>${lin("rAus", [[0, "#8a5a34"], [1, "#4a2c18"]])}</defs><rect y="${n1(suelo)}" width="${W}" height="${n1(H - suelo)}" fill="url(#rAus)"/>` + pupitres;
+  },
+  // el cuarto del estudiante de noche: muro azul, ventana con la ciudad y la luna, estante con libros y una lámpara encendida
+  "relato-cuarto": ({ suelo = ALTO * 0.82, ventana = 0.72, lampara = 0.18, t = 0 }) => {
+    const W = ANCHO, H = ALTO, r = azar(91), vw = Math.min(W, H) * 0.42, vh = vw * 0.8, vx = W * ventana - vw / 2, vy = H * 0.12;
+    const edif = Array.from({ length: 9 }, (_, i) => { const w = vw / 7, x = vx + i * w * 0.85 - w * 0.3, h = vh * (0.25 + r() * 0.4);
+      return `<rect x="${n1(x)}" y="${n1(vy + vh - h)}" width="${n1(w * 0.8)}" height="${n1(h)}" fill="#1a1d3a"/>` + Array.from({ length: 5 }, () => `<rect x="${n1(x + r() * w * 0.6)}" y="${n1(vy + vh - h + 10 + r() * (h - 20))}" width="6" height="8" fill="#ffd27a" opacity="${n1(0.4 + r() * 0.5)}"/>`).join(""); }).join("");
+    const lx = W * lampara, ly = suelo - H * 0.2;
+    const libros = Array.from({ length: 11 }, (_, i) => `<rect x="${n1(W * 0.06 + i * 26)}" y="${n1(H * 0.26 - (i % 3) * 8)}" width="22" height="${n1(70 + (i % 3) * 8)}" fill="${["#8a3a2a", "#2a4a6a", "#c8a04a", "#3a6a4a", "#6a3a6a"][i % 5]}"/>`).join("");
+    return `<rect width="${W}" height="${H}" fill="#1c2240"/>` + vetas(0, 0, W, suelo, 20, "#0c1024", 19, 0.3)
+      + `<defs>${lin("rCuV", [[0, "#0a0e2a"], [1, "#2a2a5a"]])}<clipPath id="rCuc"><rect x="${n1(vx)}" y="${n1(vy)}" width="${n1(vw)}" height="${n1(vh)}"/></clipPath></defs>
+      <g clip-path="url(#rCuc)"><rect x="${n1(vx)}" y="${n1(vy)}" width="${n1(vw)}" height="${n1(vh)}" fill="url(#rCuV)"/><circle cx="${n1(vx + vw * 0.75)}" cy="${n1(vy + vh * 0.25)}" r="${n1(vw * 0.07)}" fill="#efeadc"/>${luz(vx + vw * 0.75, vy + vh * 0.25, vw * 0.15, "#c8d0ff", 0.35)}${edif}</g>
+      <rect x="${n1(vx - 14)}" y="${n1(vy - 14)}" width="${n1(vw + 28)}" height="${n1(vh + 28)}" fill="none" stroke="#2a1e18" stroke-width="16"/><path d="M ${n1(vx + vw / 2)} ${n1(vy)} V ${n1(vy + vh)}" stroke="#2a1e18" stroke-width="10"/>`
+      + `<rect x="${n1(W * 0.05)}" y="${n1(H * 0.33)}" width="320" height="14" fill="#4a3020"/>${libros}`
+      + `<path d="M ${n1(W * 0.5)} ${n1(H * 0.18)} v 60 M ${n1(W * 0.5 - 18)} ${n1(H * 0.18 + 18)} h 36" stroke="#6a5a4a" stroke-width="7" stroke-linecap="round" opacity="0.7"/>`
+      + luz(lx, ly, Math.min(W, H) * 0.42, "#ffb45a", 0.45 + 0.03 * Math.sin(t * 3))
+      + `<rect x="${n1(lx - W * 0.14)}" y="${n1(suelo - H * 0.14)}" width="${n1(W * 0.3)}" height="${n1(H * 0.03)}" fill="#5a3a22"/>`
+      + `<path d="M ${n1(lx)} ${n1(suelo - H * 0.14)} v ${n1(-H * 0.06)} l ${n1(W * 0.03)} ${n1(-H * 0.05)}" stroke="#2a2a30" stroke-width="8" fill="none"/><path d="M ${n1(lx + W * 0.005)} ${n1(ly - H * 0.05)} l ${n1(W * 0.05)} ${n1(-H * 0.02)} l ${n1(W * 0.015)} ${n1(H * 0.06)} Z" fill="#3a3a44"/>`
+      + `<rect x="${n1(lx - W * 0.08)}" y="${n1(suelo - H * 0.165)}" width="${n1(W * 0.07)}" height="${n1(H * 0.025)}" fill="#e8dcc0" transform="rotate(-4 ${n1(lx - W * 0.05)} ${n1(suelo - H * 0.15)})"/>`
+      + `<defs>${lin("rCus", [[0, "#2a1e1a"], [1, "#100a08"]])}</defs><rect y="${n1(suelo)}" width="${W}" height="${n1(H - suelo)}" fill="url(#rCus)"/>`;
+  },
+  // el pasillo del hospital de madrugada: luz fría de tubos, puertas a los lados, la cruz roja que brilla al fondo
+  "relato-hospital": ({ suelo = ALTO * 0.78, t = 0 }) => {
+    const W = ANCHO, H = ALTO, fx = W * 0.5, fy = H * 0.44, fw = W * 0.09, fh = H * 0.13, P = (a, b) => `${n1(a)} ${n1(b)}`;
+    const L = (u, lado) => lado < 0 ? [fx - fw - (fx - fw) * u, fy - fh - (fy - fh) * u, fy + fh + (suelo - fy - fh) * u] : [fx + fw + (W - fx - fw) * u, fy - fh - (fy - fh) * u, fy + fh + (suelo - fy - fh) * u];
+    const puertas = [0.25, 0.55, 0.8].map((u) => [-1, 1].map((l) => { const [x1, t1, b1] = L(u, l), [x2, t2, b2] = L(u + 0.12, l);
+      return `<path d="M ${P(x1, t1 + (b1 - t1) * 0.25)} L ${P(x2, t2 + (b2 - t2) * 0.25)} L ${P(x2, b2)} L ${P(x1, b1)} Z" fill="#8fb4b8"/><path d="M ${P(x1, t1 + (b1 - t1) * 0.25)} L ${P(x2, t2 + (b2 - t2) * 0.25)} L ${P(x2, b2)} L ${P(x1, b1)} Z" fill="none" stroke="#4a6a70" stroke-width="4"/>`; }).join("")).join("");
+    const tubos = [0.15, 0.4, 0.62, 0.8].map((u) => { const y = fy - fh - (fy - fh) * (1 - u) * 0.98, w = fw + (W / 2 - fw) * (1 - u); return `<rect x="${n1(fx - w * 0.3)}" y="${n1(y)}" width="${n1(w * 0.6)}" height="${n1(4 + 14 * (1 - u))}" rx="4" fill="#f4fbff"/>` + luz(fx, y + 10, w * 0.35, "#d8f4ff", 0.25); }).join("");
+    return `<rect width="${W}" height="${H}" fill="#cfe0e2"/>
+      <path d="M 0 0 L ${P(fx - fw, fy - fh)} L ${P(fx - fw, fy + fh)} L 0 ${n1(suelo)} Z" fill="#b8d0d4"/><path d="M ${W} 0 L ${P(fx + fw, fy - fh)} L ${P(fx + fw, fy + fh)} L ${W} ${n1(suelo)} Z" fill="#aac6ca"/>
+      <path d="M 0 0 L ${W} 0 L ${P(fx + fw, fy - fh)} L ${P(fx - fw, fy - fh)} Z" fill="#e4eef0"/>
+      <rect x="${n1(fx - fw)}" y="${n1(fy - fh)}" width="${n1(fw * 2)}" height="${n1(fh * 2)}" fill="#1a2a40"/>${luz(fx, fy, fw * 0.8, "#6a8ab0", 0.4)}
+      ${puertas}${tubos}
+      <path d="M 0 ${n1(suelo)} L ${W} ${n1(suelo)} L ${W} ${H} L 0 ${H} Z" fill="#7d9a9c"/><path d="M 0 ${n1(suelo)} L ${P(fx - fw, fy + fh)} L ${P(fx + fw, fy + fh)} L ${W} ${n1(suelo)} Z" fill="#9ab4b4"/>
+      <path d="M ${P(fx - fw * 0.5, fy + fh)} L ${P(W * 0.3, H)} M ${P(fx + fw * 0.5, fy + fh)} L ${P(W * 0.7, H)}" stroke="#c8dcdc" stroke-width="3" opacity="0.6"/>
+      <g transform="translate(${n1(fx)} ${n1(fy - fh * 0.55)})"><rect x="-26" y="-9" width="52" height="18" fill="#e0262b"/><rect x="-9" y="-26" width="18" height="52" fill="#e0262b"/></g>${luz(fx, fy - fh * 0.55, 60, "#ff4a4a", 0.35 + 0.1 * Math.sin(t * 2))}
+      <rect width="${W}" height="${H}" fill="#0a1a30" opacity="0.28"/>`;
+  },
+  // la terminal de buses al amanecer: ventanales en cuadrícula, un bus esperando y el andén
+  "relato-terminal": ({ suelo = ALTO * 0.76 }) => {
+    const W = ANCHO, H = ALTO, cols = 6;
+    const reja = Array.from({ length: cols + 1 }, (_, i) => `<rect x="${n1((i * W) / cols - 9)}" y="0" width="18" height="${n1(suelo)}" fill="#2a2a34"/>`).join("") + `<rect y="${n1(H * 0.32)}" width="${W}" height="14" fill="#2a2a34"/><rect y="0" width="${W}" height="${n1(H * 0.06)}" fill="#22222c"/>`;
+    const bus = `<g transform="translate(${n1(W * 0.62)} ${n1(suelo - H * 0.03)})"><rect x="-320" y="-200" width="640" height="200" rx="26" fill="#d8dde4"/><rect x="-320" y="-80" width="640" height="26" fill="#2b5fb4"/>
+      ${Array.from({ length: 7 }, (_, i) => `<rect x="${-290 + i * 84}" y="-178" width="70" height="72" rx="8" fill="#3a4a64"/>`).join("")}<circle cx="-200" cy="0" r="40" fill="#1a1a20"/><circle cx="200" cy="0" r="40" fill="#1a1a20"/><circle cx="-200" cy="0" r="16" fill="#8a8a96"/><circle cx="200" cy="0" r="16" fill="#8a8a96"/></g>`;
+    return cielo("rTe", [[0, "#3d4a7a"], [0.5, "#c87a6a"], [1, "#f6c48a"]]) + luz(W * 0.3, suelo, W * 0.3, "#ffd9a0", 0.5)
+      + `<path d="M 0 ${n1(suelo - H * 0.08)} L ${n1(W * 0.1)} ${n1(suelo - H * 0.16)} L ${n1(W * 0.2)} ${n1(suelo - H * 0.1)} L ${n1(W * 0.35)} ${n1(suelo - H * 0.2)} L ${n1(W * 0.5)} ${n1(suelo - H * 0.12)} L ${n1(W * 0.7)} ${n1(suelo - H * 0.18)} L ${W} ${n1(suelo - H * 0.1)} L ${W} ${n1(suelo)} L 0 ${n1(suelo)} Z" fill="#6a5a7a" opacity="0.7"/>`
+      + bus + reja + `<defs>${lin("rTes", [[0, "#5a5050"], [1, "#2a2424"]])}</defs><rect y="${n1(suelo)}" width="${W}" height="${n1(H - suelo)}" fill="url(#rTes)"/><rect y="${n1(suelo)}" width="${W}" height="10" fill="#e8c45a" opacity="0.8"/>`;
+  },
+  // Babilonia al atardecer: el zigurat escalonado, la muralla con su puerta azul y palmeras
+  "relato-babilonia": ({ suelo = ALTO * 0.74 }) => {
+    const W = ANCHO, H = ALTO, cx = W * 0.5, b = suelo - H * 0.04;
+    const zig = Array.from({ length: 5 }, (_, i) => { const w = W * (0.34 - i * 0.06), h = H * 0.08; return `<rect x="${n1(cx - w / 2)}" y="${n1(b - h * (i + 1))}" width="${n1(w)}" height="${n1(h)}" fill="${["#b07a4a", "#a8703f", "#9c6638", "#b48050", "#c08a58"][i]}"/><rect x="${n1(cx - w / 2)}" y="${n1(b - h * (i + 1))}" width="${n1(w)}" height="6" fill="#e8b07a" opacity="0.6"/>`; }).join("")
+      + `<rect x="${n1(cx - W * 0.02)}" y="${n1(b - H * 0.4)}" width="${n1(W * 0.04)}" height="${n1(H * 0.4)}" fill="#8a5a30" opacity="0.6"/>`;
+    const muro = (x0, x1) => `<rect x="${n1(x0)}" y="${n1(suelo - H * 0.12)}" width="${n1(x1 - x0)}" height="${n1(H * 0.12)}" fill="#8a5a36"/>` + Array.from({ length: Math.ceil((x1 - x0) / 50) }, (_, i) => `<rect x="${n1(x0 + i * 50)}" y="${n1(suelo - H * 0.14)}" width="30" height="${n1(H * 0.02 + 2)}" fill="#8a5a36"/>`).join("");
+    const puerta = `<rect x="${n1(cx - W * 0.09)}" y="${n1(suelo - H * 0.24)}" width="${n1(W * 0.18)}" height="${n1(H * 0.24)}" fill="#2a5aa8"/>${Array.from({ length: 4 }, (_, i) => `<path d="M ${n1(cx - W * 0.07 + i * W * 0.047)} ${n1(suelo - H * 0.2)} h 30 l -6 12 h -18 Z" fill="#f2c14e"/>`).join("")}<path d="M ${n1(cx - W * 0.04)} ${n1(suelo)} V ${n1(suelo - H * 0.1)} A ${n1(W * 0.04)} ${n1(W * 0.04)} 0 0 1 ${n1(cx + W * 0.04)} ${n1(suelo - H * 0.1)} V ${n1(suelo)} Z" fill="#160e10"/>${luz(cx, suelo - H * 0.05, W * 0.04, "#ffb45a", 0.5)}`;
+    const palma = (x, s) => `<g transform="translate(${n1(x)} ${n1(suelo)}) scale(${s})"><path d="M -8 0 Q -2 -140 18 -260 L 30 -258 Q 12 -140 10 0 Z" fill="#2a1a20"/>${[-150, -110, -60, -20, 20].map((a) => `<path d="M 24 -258 q ${n1(Math.cos(a * Math.PI / 180) * 70)} ${n1(Math.sin(a * Math.PI / 180) * 70 - 20)} ${n1(Math.cos(a * Math.PI / 180) * 130)} ${n1(Math.sin(a * Math.PI / 180) * 70 + 40)}" stroke="#2a1a20" stroke-width="16" fill="none" stroke-linecap="round"/>`).join("")}</g>`;
+    return cielo("rBa", [[0, "#1c1840"], [0.4, "#5a2e5e"], [0.75, "#d0704a"], [1, "#f4b06a"]]) + luz(W * 0.75, suelo - H * 0.1, W * 0.15, "#ffd27a", 0.6)
+      + zig + muro(0, cx - W * 0.09) + muro(cx + W * 0.09, W) + puerta + palma(W * 0.12, 1.1) + palma(W * 0.2, 0.85) + palma(W * 0.86, 1.2)
+      + `<defs>${lin("rBas", [[0, "#c08a58"], [1, "#6a4428"]])}</defs><rect y="${n1(suelo)}" width="${W}" height="${n1(H - suelo)}" fill="url(#rBas)"/>`;
+  },
+  // Egipto: el palacio con columnas de papiro, las pirámides lejos y un sol alto
+  "relato-egipto": ({ suelo = ALTO * 0.78 }) => {
+    const W = ANCHO, H = ALTO;
+    const pir = (x, w) => `<path d="M ${n1(x - w / 2)} ${n1(suelo - H * 0.1)} L ${n1(x)} ${n1(suelo - H * 0.1 - w * 0.55)} L ${n1(x + w / 2)} ${n1(suelo - H * 0.1)} Z" fill="#d8a86a"/><path d="M ${n1(x)} ${n1(suelo - H * 0.1 - w * 0.55)} L ${n1(x + w / 2)} ${n1(suelo - H * 0.1)} L ${n1(x + w * 0.1)} ${n1(suelo - H * 0.1)} Z" fill="#b8884a"/>`;
+    const col = (x) => `<rect x="${n1(x - 34)}" y="${n1(H * 0.16)}" width="68" height="${n1(suelo - H * 0.16)}" fill="#e8d6b0"/><path d="M ${n1(x - 60)} ${n1(H * 0.16)} Q ${n1(x)} ${n1(H * 0.08)} ${n1(x + 60)} ${n1(H * 0.16)} Z" fill="#3a8a7a"/><rect x="${n1(x - 34)}" y="${n1(H * 0.3)}" width="68" height="14" fill="#c4553a"/><rect x="${n1(x - 34)}" y="${n1(H * 0.33)}" width="68" height="8" fill="#2a5aa8"/>`;
+    return cielo("rEg", [[0, "#5aa0d8"], [0.6, "#bfe0ee"], [1, "#f6e2b4"]]) + `<circle cx="${n1(W * 0.5)}" cy="${n1(H * 0.2)}" r="${n1(H * 0.06)}" fill="#fff6d0"/>` + luz(W * 0.5, H * 0.2, H * 0.2, "#ffe6a0", 0.5)
+      + pir(W * 0.4, W * 0.24) + pir(W * 0.6, W * 0.16) + `<rect y="${n1(suelo - H * 0.1)}" width="${W}" height="${n1(H * 0.1)}" fill="#e2b87a"/>`
+      + col(W * 0.12) + col(W * 0.26) + col(W * 0.74) + col(W * 0.88) + `<rect x="0" y="${n1(H * 0.06)}" width="${W}" height="${n1(H * 0.06)}" fill="#d8c49a"/><rect x="0" y="${n1(H * 0.1)}" width="${W}" height="10" fill="#c4553a"/>`
+      + `<defs>${lin("rEgs", [[0, "#d8b47a"], [1, "#8a6a3a"]])}</defs><rect y="${n1(suelo)}" width="${W}" height="${n1(H - suelo)}" fill="url(#rEgs)"/>`;
+  },
+  // la cárcel: muro de piedra, una ventana alta con barrotes y un haz de luz que cae
+  "relato-carcel": ({ suelo = ALTO * 0.8, ventana = 0.7 }) => {
+    const W = ANCHO, H = ALTO, r = azar(61), bw = 150, bh = 74, vx = W * ventana, vy = H * 0.14, vw = W * 0.08, vh = H * 0.14;
+    let piedras = ""; for (let y = 0, f = 0; y < suelo; y += bh, f++) for (let x = (f % 2) * -bw / 2; x < W; x += bw) piedras += `<rect x="${n1(x + 3)}" y="${n1(y + 3)}" width="${bw - 6}" height="${bh - 6}" rx="10" fill="${["#3a3430", "#433b35", "#36302c"][Math.floor(r() * 3)]}"/>`;
+    return `<rect width="${W}" height="${H}" fill="#221e1c"/>${piedras}
+      <rect x="${n1(vx - vw / 2)}" y="${n1(vy)}" width="${n1(vw)}" height="${n1(vh)}" fill="#f6e6b8"/>${[0.25, 0.5, 0.75].map((f) => `<rect x="${n1(vx - vw / 2 + vw * f - 5)}" y="${n1(vy)}" width="10" height="${n1(vh)}" fill="#1a1614"/>`).join("")}
+      <path d="M ${n1(vx - vw / 2)} ${n1(vy + vh)} L ${n1(vx + vw / 2)} ${n1(vy + vh)} L ${n1(vx - W * 0.05)} ${n1(suelo + H * 0.05)} L ${n1(vx - W * 0.25)} ${n1(suelo + H * 0.05)} Z" fill="#ffe8b0" opacity="0.14" style="filter:blur(8px)"/>${luz(vx, vy + vh / 2, vw, "#fff1c4", 0.5)}
+      <defs>${lin("rCas", [[0, "#3a3028"], [1, "#16120e"]])}</defs><rect y="${n1(suelo)}" width="${W}" height="${n1(H - suelo)}" fill="url(#rCas)"/>${luz(vx - W * 0.15, suelo + H * 0.05, W * 0.12, "#ffe0a0", 0.25)}`;
+  },
+  // el foso de los leones: paredes de roca en círculo y la boca arriba; amanecer 0-1 (la luz que entra por arriba)
+  "relato-foso": ({ suelo = ALTO * 0.8, amanecer = 0 }) => {
+    const W = ANCHO, H = ALTO, r = azar(71), a = lim(amanecer);
+    const rocas = Array.from({ length: 40 }, () => { const x = r() * W, y = r() * suelo, rr = 40 + r() * 90; return `<ellipse cx="${n1(x)}" cy="${n1(y)}" rx="${n1(rr)}" ry="${n1(rr * 0.6)}" fill="${["#2a2420", "#332a24", "#241e1a"][Math.floor(r() * 3)]}"/>`; }).join("");
+    const boca = a > 0.5 ? "#ffe6b0" : "#3a4a7a";
+    return `<rect width="${W}" height="${H}" fill="#1a1614"/>${rocas}
+      <ellipse cx="${n1(W / 2)}" cy="${n1(H * 0.02)}" rx="${n1(W * 0.22)}" ry="${n1(H * 0.1)}" fill="${boca}"/>${luz(W / 2, 0, W * 0.25, a > 0.5 ? "#fff1c4" : "#8aa0e0", 0.4 + 0.3 * a)}
+      <path d="M ${n1(W * 0.3)} 0 L ${n1(W * 0.7)} 0 L ${n1(W * 0.8)} ${n1(suelo + H * 0.1)} L ${n1(W * 0.2)} ${n1(suelo + H * 0.1)} Z" fill="${a > 0.5 ? "#ffe8b0" : "#9ab0ff"}" opacity="${n1(0.06 + 0.12 * a)}" style="filter:blur(14px)"/>
+      <defs>${lin("rFos", [[0, "#3a3028"], [1, "#120e0c"]])}</defs><rect y="${n1(suelo)}" width="${W}" height="${n1(H - suelo)}" fill="url(#rFos)"/>`;
+  },
 };
-export const VIVOS_RELATO = new Set(["relato-sagrado", "relato-mar", "relato-casa", "relato-callejon", "relato-fuego"]);
+export const VIVOS_RELATO = new Set(["relato-cuarto", "relato-hospital", "relato-sagrado", "relato-mar", "relato-casa", "relato-callejon", "relato-fuego"]);
 
 // ================================================================== PIEZAS
 // Cada una en coordenadas locales, centrada en (0, 0), unos 400 px de alto a escala 1 (salvo las grandes, que lo
@@ -238,6 +343,13 @@ const VESTUARIOS = {
   nina: { tunica: ["#d0704e", "#7a3a26"], manga: "#bf6446", velo: "#e2d4b4", veloBorde: "#8a6a3e", nino: true },
   angel: { tunica: ["#ffffff", "#d9e2ee"], manga: "#f2f5fa", pelo: "#e7c35c", alas: true, aureola: true, brilla: true },
   virgen: { tunica: ["#ffffff", "#dfe8f3"], manga: "#f6f9fc", velo: "#f3f7fc", veloBorde: "#e8c25a", brilla: true },
+  estudiante: { tunica: ["#4f74b8", "#2b467c"], manga: "#46699f", pelo: "#2a1a10", chaqueta: "#e9ecf2" },
+  companero: { tunica: ["#c0573a", "#6e2a1a"], manga: "#ad4c32", pelo: "#7a4a24", chaqueta: "#2a2a30" },
+  medico: { tunica: ["#ffffff", "#cdd5de"], manga: "#f2f4f7", pelo: "#2a1a10", bata: "#5a8fc4", estetoscopio: true },
+  abuela: { tunica: ["#6a5a8a", "#3a2c52"], manga: "#5e4e7e", pelo: "#dcd8d0", rebozo: "#b9744a", cinto: "#2a1e34" },
+  joven: { tunica: ["#e8d8b0", "#a8905e"], manga: "#d8c49a", pelo: "#2a1a10", cinto: "#7a2c20" },
+  egipcia: { tunica: ["#f8f2e2", "#cfc3a6"], manga: "#efe6d0", pelo: "#141010", largo: true, collar: true, cinto: "#c8a04a" },
+  egipcio: { tunica: ["#f8f2e2", "#cfc3a6"], manga: "#efe6d0", pelo: "#141010", collar: true, cinto: "#2a5aa8" },
   jesus: { tunica: ["#fbf8f1", "#d6cebf"], manga: "#f1ece2", pelo: "#6a4428", largo: true, barba: "castaña", brilla: true, rayos: true },
 };
 const PIEL = ["#f6cfa8", "#d99a70"];
@@ -368,6 +480,10 @@ export const PIEZAS_RELATO = {
     } else if (pose === "bendice") {
       brazosAtras = tubo("M 54 -62 L 120 -150") + mano(128, -160);
       brazosDelante = tubo("M -54 -62 Q -74 0 -16 -34") + mano(-14, -36);
+    } else if (pose === "celular") {
+      brazosDelante = tubo("M -54 -62 L -66 66") + mano(-68, 78) + tubo("M 54 -62 Q 86 10 26 -6") + `<rect x="-14" y="-52" width="44" height="78" rx="8" fill="#16161c" stroke="${LN}" stroke-width="3"/><rect x="-9" y="-46" width="34" height="64" rx="5" fill="#bfe0ff"/>` + mano(18, -4) + luz(8, -100, 70, "#bfe0ff", 0.35);
+    } else if (pose === "cabeza") {
+      brazosDelante = tubo("M -54 -62 Q -100 -90 -56 -134") + tubo("M 54 -62 Q 100 -90 56 -134");
     } else if (pose === "reza") {
       brazosDelante = tubo("M -58 -60 Q -70 0 -10 -6") + tubo("M 58 -60 Q 70 0 10 -6") + `<ellipse cx="0" cy="-14" rx="16" ry="26" fill="${piel[0]}" stroke="${LN}" stroke-width="${lw}"/>`;
     } else {
@@ -403,6 +519,7 @@ export const PIEZAS_RELATO = {
     // la capucha: alta, con su interior negro alrededor de la cara
     const capuchaAtras = v.capucha && !sil ? `<path d="M -74 -64 Q -80 ${cy - 96} 0 ${cy - 98} Q 80 ${cy - 96} 74 -64 Q 0 -44 -74 -64 Z" fill="${v.capucha}" stroke="${LN}" stroke-width="${lw}"/><path d="M -74 -64 Q -80 ${cy - 96} 0 ${cy - 98} Q 80 ${cy - 96} 74 -64 Q 0 -44 -74 -64 Z" fill="url(#texRel)" opacity="0.25"/>
       <ellipse cx="0" cy="${cy + 2}" rx="54" ry="66" fill="#100806"/>` : "";
+    const manosCara = pose === "cabeza" ? `<circle cx="-50" cy="-138" r="20" fill="${piel[0]}" stroke="${LN}" stroke-width="${lw}"/><circle cx="50" cy="-138" r="20" fill="${piel[0]}" stroke="${LN}" stroke-width="${lw}"/>` : "";
     const capuchaCuello = v.capucha && !sil ? `<path d="M -72 -66 Q 0 -30 72 -66 Q 60 -40 0 -28 Q -60 -40 -72 -66 Z" fill="${tono(v.capucha, 0.85)}" stroke="${LN}" stroke-width="3"/>` : "";
     const extras = [];
     if (v.cinto && !o.corte) extras.push(v.cordon
@@ -410,6 +527,11 @@ export const PIEZAS_RELATO = {
       : `<path d="M -76 26 Q 0 38 76 26 L 78 48 Q 0 60 -78 48 Z" fill="${v.cinto}"/>`);
     if (v.capa) extras.push(`<path d="M -62 -78 Q 0 -94 62 -78 L 78 -24 Q 0 -6 -78 -24 Z" fill="${v.capa}" stroke="${LN}" stroke-width="3"/>`);
     if (v.cruz) extras.push(`<path d="M 0 -48 v 34 M -10 -36 h 20" stroke="#f2c14e" stroke-width="6" stroke-linecap="round"/>`);
+    if (v.chaqueta && !sil) extras.push(`<path d="M -24 -82 L 0 -36 L 24 -82 Z" fill="${v.chaqueta}" stroke="${LN}" stroke-width="3"/><path d="M 0 -36 V 198" stroke="${borde}" stroke-width="4" opacity="0.8"/><path d="M -56 -76 Q -30 -54 -24 -82 M 56 -76 Q 30 -54 24 -82" stroke="${LN}" stroke-width="3" fill="${tono(tun[0], 0.85)}"/>`);
+    if (v.bata && !sil) extras.push(`<path d="M -26 -82 L 0 -20 L 26 -82 Z" fill="${v.bata}" stroke="${LN}" stroke-width="3"/><path d="M 0 -20 V 198" stroke="#aab4c0" stroke-width="4"/><path d="M -26 -82 L -10 -10 M 26 -82 L 10 -10" stroke="#aab4c0" stroke-width="4"/><rect x="24" y="30" width="34" height="30" rx="4" fill="none" stroke="#aab4c0" stroke-width="3"/>`);
+    if (v.estetoscopio && !sil) extras.push(`<path d="M -34 -80 Q -46 -10 -6 6" stroke="#2a2a34" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M 34 -80 Q 46 -30 30 -6" stroke="#2a2a34" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="-4" cy="10" r="11" fill="#c8ccd4" stroke="${LN}" stroke-width="3"/>`);
+    if (v.rebozo && !sil) extras.push(`<path d="M -70 -74 Q 0 -96 70 -74 Q 92 0 86 46 Q 0 6 -86 46 Q -92 0 -70 -74 Z" fill="${v.rebozo}" stroke="${LN}" stroke-width="3"/><path d="M -70 -74 Q 0 -96 70 -74 Q 92 0 86 46 Q 0 6 -86 46 Q -92 0 -70 -74 Z" fill="url(#texRel)" opacity="0.25"/>${[-60, -30, 0, 30, 60].map((x) => `<path d="M ${x} ${n1(30 + Math.abs(x) * 0.2)} v 18" stroke="${tono(v.rebozo, 0.7)}" stroke-width="4"/>`).join("")}`);
+    if (v.collar && !sil) extras.push(`<path d="M -54 -78 Q 0 -96 54 -78 Q 0 -30 -54 -78 Z" fill="#f2c14e" stroke="${LN}" stroke-width="3"/><path d="M -40 -72 Q 0 -44 40 -72" stroke="#2a5aa8" stroke-width="5" fill="none"/>`);
     if (v.armino) extras.push(`<path d="M -62 -78 Q 0 -94 62 -78 L 66 -56 Q 0 -70 -66 -56 Z" fill="#f6f2ea" stroke="${LN}" stroke-width="3"/>`);
     const gorro = v.gorro && !sil ? `<path d="M -28 ${cy - 46} Q 0 ${cy - 64} 28 ${cy - 46} Q 0 ${cy - 40} -28 ${cy - 46} Z" fill="${v.gorro}" stroke="${LN}" stroke-width="2"/>` : "";
     const corona = v.corona || o.corona ? `<path d="M -34 ${cy - 44} L -34 ${cy - 72} L -18 ${cy - 56} L 0 ${cy - 80} L 18 ${cy - 56} L 34 ${cy - 72} L 34 ${cy - 44} Z" fill="#f2c14e" stroke="${sil ? "#140818" : LN}" stroke-width="3"/>${luz(0, cy - 60, 30, "#ffe08a", 0.4)}` : "";
@@ -427,7 +549,7 @@ export const PIEZAS_RELATO = {
     const rim = sil ? `<path d="M -58 -74 Q -74 40 -104 196" stroke="#ffb86a" stroke-width="6" fill="none" opacity="0.7"/>` : "";
     const g = `<defs>${lin(id + "t", [[0, tun[0]], [1, tun[1]]], 0, 0, 1, 0.5)}${lin(id + "p", [[0, piel[0]], [1, piel[1]]], 0.2, 0, 0.9, 1)}${rad(id + "g", [[0, "#ffd88a", 0.9], [1, "#ffb04a", 0]])}${TEXTURA}</defs>
       ${halo}${alas}${aureola}${o.corte ? "" : `<ellipse cx="0" cy="200" rx="120" ry="16" fill="#000" opacity="0.3" style="filter:blur(8px)"/>`}
-      ${brazosAtras}${capuchaAtras}${veloAtras}${cuerpo}${brilloPecho}${rayos}${extras.join("")}${capuchaCuello}${brazosDelante}${bebe}${caraSVG}${barbaSVG}${pelo}${gorro}${corona}${casco}${rim}`;
+      ${brazosAtras}${capuchaAtras}${veloAtras}${cuerpo}${brilloPecho}${rayos}${extras.join("")}${capuchaCuello}${brazosDelante}${bebe}${caraSVG}${barbaSVG}${pelo}${v.rebozo && !sil ? `<circle cx="0" cy="${cy - 62}" r="24" fill="${v.pelo}" stroke="${LN}" stroke-width="3"/>` : ""}${gorro}${corona}${casco}${manosCara}${rim}`;
     return `<g transform="scale(${K}) translate(0 ${v.nino ? 78 : 0})">${g}</g>`;
   },
   bebe(o) { // primerísimo primer plano: cara (duerme|llora|sonrie), ≈ 600 de alto a escala 1
@@ -575,6 +697,53 @@ export const PIEZAS_RELATO = {
     const R = o.radio ?? 90;
     return `${luz(0, 0, R * 1.3, "#ffd36a", 0.5)}<circle r="${R}" fill="none" stroke="#ffe08a" stroke-width="${n1(R * 0.12)}"/><circle r="${R}" fill="none" stroke="#fff6d0" stroke-width="${n1(R * 0.04)}"/>`;
   },
+  celular(o) { // el celular en primer plano (≈ 300 × 600): mensajes [{de: "yo"|"otro", texto}], progreso 0-1 (cuántos han llegado), archivo (nombre: aparece una tarjeta de archivo), borrado 0-1 (el archivo se va), titulo (el chat)
+    const p = lim(o.progreso ?? 1), msgs = o.mensajes || [], n = Math.ceil(p * msgs.length - 1e-6), id = uid("cel"), b = lim(o.borrado ?? 0);
+    const filas = msgs.slice(0, n).map((m) => `<div style="align-self:${m.de === "yo" ? "flex-end" : "flex-start"};max-width:78%;padding:10px 14px;border-radius:16px;font:600 19px/1.25 Poppins;${m.de === "yo" ? "background:#d6f5c6;color:#14240e" : "background:#ffffff;color:#1c1c24"};box-shadow:0 2px 4px rgba(0,0,0,.2)">${esc(m.texto)}</div>`).join("");
+    const arch = o.archivo ? `<div style="align-self:flex-start;display:flex;gap:10px;align-items:center;padding:12px 14px;border-radius:16px;background:#fff;opacity:${n1(1 - b)};transform:scale(${n1(1 - 0.4 * b)});box-shadow:0 2px 4px rgba(0,0,0,.2)"><div style="width:40px;height:50px;border-radius:6px;background:#e0262b;color:#fff;font:800 13px Poppins;display:flex;align-items:center;justify-content:center">PDF</div><div style="font:700 18px Poppins;color:#1c1c24">${esc(o.archivo)}</div></div>` : "";
+    return `${luz(0, 0, 340, "#bfe0ff", 0.25)}<rect x="-160" y="-310" width="320" height="620" rx="44" fill="#16161c"/><rect x="-148" y="-298" width="296" height="596" rx="36" fill="#0e1218"/>
+      ${html(-140, -290, 280, 580, `<div style="width:100%;height:100%;border-radius:30px;overflow:hidden;background:#e8ddd2;display:flex;flex-direction:column">
+        <div style="padding:16px 18px 12px;background:#1f6f5c;color:#fff;font:800 20px Poppins">${esc(o.titulo ?? "Grupo del curso")}</div>
+        <div style="flex:1;display:flex;flex-direction:column;justify-content:flex-end;gap:10px;padding:12px">${filas}${o.archivoAntes === false ? "" : arch}</div></div>`)}
+      <rect x="-40" y="-292" width="80" height="16" rx="8" fill="#16161c"/>`;
+  },
+  libros(o) { // una pila de libros gruesos (≈ 300 de ancho): n
+    const n = o.n ?? 5, LN = TINTA_R, cols = ["#8a3a2a", "#2a4a6a", "#c8a04a", "#3a6a4a", "#6a3a6a", "#a8582a"];
+    return `<ellipse cx="0" cy="8" rx="180" ry="14" fill="#000" opacity="0.3" style="filter:blur(6px)"/>` + Array.from({ length: n }, (_, i) => { const w = 260 - (i % 3) * 20, h = 52, x = -w / 2 + ((i * 37) % 30) - 15, y = -h * (i + 1);
+      return `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="6" fill="${cols[i % cols.length]}" stroke="${LN}" stroke-width="4"/><rect x="${x + w - 26}" y="${y + 6}" width="18" height="${h - 12}" fill="#f4ead2"/><rect x="${x + 20}" y="${y + 18}" width="${w * 0.4}" height="8" rx="4" fill="#f2c14e" opacity="0.7"/>`; }).join("");
+  },
+  cafe(o) { // un vaso de café de máquina con su vapor (≈ 160 de alto)
+    const t = o.t || 0, LN = TINTA_R;
+    const vapor = [0, 1, 2].map((i) => { const u = (t * 0.5 + i / 3) % 1; return `<path d="M ${-20 + i * 20} ${n1(-90 - u * 80)} q 14 -20 0 -40 q -14 -20 0 -40" stroke="#ffffff" stroke-width="8" fill="none" stroke-linecap="round" opacity="${n1(0.5 * (1 - u))}"/>`; }).join("");
+    return `${vapor}<path d="M -56 -84 L 56 -84 L 42 80 L -42 80 Z" fill="#f4ead8" stroke="${LN}" stroke-width="4"/><path d="M -50 -20 L 50 -20 L 46 30 L -46 30 Z" fill="#8a5a32"/><rect x="-62" y="-96" width="124" height="16" rx="6" fill="#e8dcc4" stroke="${LN}" stroke-width="4"/>`;
+  },
+  pupitre(o) { // el pupitre de frente con su hoja de examen encima (≈ 520 de ancho): tapa la figura de la cintura para abajo
+    const LN = TINTA_R, id = uid("pu");
+    return `<defs>${lin(id, [[0, "#8a5a34"], [1, "#5a3a20"]])}${TEXTURA}</defs><ellipse cx="0" cy="230" rx="300" ry="18" fill="#000" opacity="0.3" style="filter:blur(8px)"/>
+      <rect x="-240" y="40" width="40" height="190" fill="#3a2414" stroke="${LN}" stroke-width="4"/><rect x="200" y="40" width="40" height="190" fill="#3a2414" stroke="${LN}" stroke-width="4"/>
+      <rect x="-260" y="-10" width="520" height="56" rx="8" fill="url(#${id})" stroke="${LN}" stroke-width="4"/><rect x="-260" y="-10" width="520" height="56" fill="url(#texRel)" opacity="0.15"/>
+      <path d="M -120 -8 L 90 -8 L 110 -26 L -100 -26 Z" fill="#f8f2e2" stroke="${LN}" stroke-width="3"/><path d="M 130 -14 l 70 -24" stroke="#f2c14e" stroke-width="10" stroke-linecap="round"/>`;
+  },
+  mesa(o) { // la mesa del rey o el plato sencillo (≈ 600 de ancho): tipo banquete|legumbres
+    const LN = TINTA_R, ban = o.tipo !== "legumbres";
+    const comida = ban ? `<ellipse cx="-120" cy="-40" rx="110" ry="30" fill="#e8d8b0" stroke="${LN}" stroke-width="4"/><ellipse cx="-120" cy="-64" rx="80" ry="44" fill="#b0602a" stroke="${LN}" stroke-width="4"/><ellipse cx="-140" cy="-80" rx="30" ry="12" fill="#e08a4a" opacity="0.6"/>
+        ${[[60, -60], [84, -50], [70, -36], [96, -70], [50, -42]].map(([x, y]) => `<circle cx="${x}" cy="${y}" r="16" fill="#6a2a6a" stroke="${LN}" stroke-width="3"/>`).join("")}
+        <path d="M 170 -120 h 60 l -10 50 q -20 14 -40 0 Z" fill="#f2c14e" stroke="${LN}" stroke-width="4"/><rect x="194" y="-70" width="12" height="40" fill="#f2c14e" stroke="${LN}" stroke-width="3"/><ellipse cx="200" cy="-28" rx="30" ry="8" fill="#f2c14e" stroke="${LN}" stroke-width="3"/>${luz(0, -60, 200, "#ffd27a", 0.3)}`
+      : `<ellipse cx="-60" cy="-36" rx="110" ry="34" fill="#c89a6a" stroke="${LN}" stroke-width="4"/><ellipse cx="-60" cy="-46" rx="90" ry="22" fill="#7a5a2a"/>${Array.from({ length: 14 }, (_, i) => `<ellipse cx="${-120 + (i % 7) * 20}" cy="${-52 + Math.floor(i / 7) * 12}" rx="9" ry="6" fill="#a8783a"/>`).join("")}
+        <path d="M 110 -130 q -30 40 -20 90 h 80 q 10 -50 -20 -90 Z" fill="#b8684a" stroke="${LN}" stroke-width="4"/><ellipse cx="130" cy="-130" rx="22" ry="8" fill="#6a3a2a" stroke="${LN}" stroke-width="3"/>`;
+    return `<ellipse cx="0" cy="120" rx="340" ry="20" fill="#000" opacity="0.3" style="filter:blur(8px)"/><rect x="-300" y="-30" width="600" height="40" rx="8" fill="#6a4226" stroke="${LN}" stroke-width="4"/><rect x="-270" y="10" width="30" height="110" fill="#4a2c18" stroke="${LN}" stroke-width="4"/><rect x="240" y="10" width="30" height="110" fill="#4a2c18" stroke="${LN}" stroke-width="4"/>${comida}`;
+  },
+  leon(o) { // un león echado (≈ 560 de ancho), tranquilo: mira izquierda|derecha, t (respira)
+    const f = o.mira === "derecha" ? -1 : 1, LN = TINTA_R, id = uid("le"), r = 1 + 0.02 * Math.sin((o.t || 0) * 1.6);
+    const melena = Array.from({ length: 14 }, (_, i) => { const a = (i / 14) * Math.PI * 2; return `<ellipse cx="${n1(-170 + Math.cos(a) * 82)}" cy="${n1(-70 + Math.sin(a) * 82)}" rx="44" ry="34" transform="rotate(${n1((a * 180) / Math.PI)} ${n1(-170 + Math.cos(a) * 82)} ${n1(-70 + Math.sin(a) * 82)})" fill="#8a4a1e" stroke="${LN}" stroke-width="3"/>`; }).join("");
+    return `<g transform="scale(${f} 1)"><defs>${lin(id, [[0, "#e0a85a"], [1, "#b07a3a"]])}</defs><ellipse cx="0" cy="70" rx="300" ry="20" fill="#000" opacity="0.35" style="filter:blur(8px)"/>
+      <g transform="scale(1 ${n1(r)})"><path d="M -140 -40 Q 0 -110 200 -40 Q 260 -10 240 50 L -160 60 Q -190 20 -140 -40 Z" fill="url(#${id})" stroke="${LN}" stroke-width="4"/></g>
+      <path d="M 230 30 q 70 -10 60 -70" stroke="${LN}" stroke-width="12" fill="none" stroke-linecap="round"/><path d="M 230 30 q 70 -10 60 -70" stroke="#c08a48" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="290" cy="-44" r="14" fill="#6a3a14" stroke="${LN}" stroke-width="3"/>
+      <rect x="-200" y="30" width="120" height="36" rx="18" fill="#d09a52" stroke="${LN}" stroke-width="4"/>
+      ${melena}<circle cx="-170" cy="-70" r="70" fill="#e4ac60" stroke="${LN}" stroke-width="4"/>
+      <path d="M -198 -84 q 9 8 18 0 M -160 -84 q 9 8 18 0" stroke="${LN}" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-170" cy="-48" rx="26" ry="20" fill="#f4d4a0"/><path d="M -182 -58 h 24 l -12 12 Z" fill="#3a1a10"/><path d="M -170 -46 v 8 q -8 8 -16 2 M -170 -38 q 8 8 16 2" stroke="${LN}" stroke-width="3" fill="none"/></g>`;
+  },
 };
 
 // el tapiz rojo del balcón, con borde dorado y su emblema
@@ -593,12 +762,13 @@ export const PARAMETROS_RELATO = {
   globo: "texto, tamano, halo (color), cola izq|der|ninguna, fuerza", globos: "textos [..], progreso 0-1 (se anima), ancho, alto, tamano, desde [x, y], halo",
   dato: "valor (se anima), unidad, decimales, texto, tamano", multitud: "GRANDE (y 0 = fila del fondo): ancho, alto, filas, densidad, luces 0-1, brazos 0-1, banderas",
   fachada: "GRANDE (y 0 = base): ancho, alto, cupula, columnas, luz 0-1, emblema llaves|cruz|ninguno, figura (vestuario), brazos 0-1",
-  balcon: "luz 0-1, emblema, figura (vestuario), brazos 0-1 (≈ 1040 × 1200)", figura: "vestuario monje|monja|religiosa|nina|papa|reina|rey|campesino|mujer|soldado|nino|angel|virgen|jesus|silueta, cara serena|atenta|preocupada|llora|feliz|sorprendida, pose quieta|senala|reza|carga (con bebé)|abraza|esconde (brazos cruzados)|bendice, brazos 0-1, barba no|oscura|blanca|castaña|gris, color (túnica), pelo, capucha (false: sin ella), corona, brillo 0-1 (luz cálida en el pecho), aureola, corte",
+  balcon: "luz 0-1, emblema, figura (vestuario), brazos 0-1 (≈ 1040 × 1200)", figura: "vestuario estudiante|companero|medico|abuela|joven|egipcia|egipcio|monje|monja|religiosa|nina|papa|reina|rey|campesino|mujer|soldado|nino|angel|virgen|jesus|silueta, cara serena|atenta|preocupada|llora|feliz|sorprendida, pose quieta|senala|reza|carga (con bebé)|abraza|esconde (brazos cruzados)|bendice, brazos 0-1, barba no|oscura|blanca|castaña|gris, color (túnica), pelo, capucha (false: sin ella), corona, brillo 0-1 (luz cálida en el pecho), aureola, corte",
   bebe: "cara duerme|llora|sonrie (primerísimo primer plano, ≈ 600 de alto)",
   oveja: "mira izquierda|derecha", encina: "semilla (≈ 520 de alto, apoyada en y 260)", alma: "tono negra|bronceada (arde desde dentro)",
   letrero: "texto (líneas con |), brillo 0-1", convento: "(≈ 360 de alto)", suscribir: "canal, pulsa 0-1 (se anima: el cursor llega y pulsa; la campana suena)",
   avion: "colores [..], rumbo izquierda|derecha, estela", vela: "alto, brillo 0-1", resplandor: "radio, rayos, color, velocidad",
   documento: "titulo, lineas [..], progreso 0-1 (se anima), trazo cruz|ninguno, pie, ancho, alto", mapa: "puntos [[x, y]..] (-1 a 1), progreso 0-1 (se anima), rutas, etiqueta, ancho, alto, semilla",
+  celular: "mensajes [{de: yo|otro, texto}], progreso 0-1 (se anima), archivo (nombre), borrado 0-1, titulo", libros: "n", cafe: "(vapor)", pupitre: "de frente, tapa de la cintura abajo", mesa: "tipo banquete|legumbres", leon: "mira izquierda|derecha (echado, tranquilo)",
   senalar: "manga (color); la punta del dedo en (0, 0), usar rot para orientarla", cruz: "material madera|oro, brillo 0-1", aureola: "radio",
 };
 

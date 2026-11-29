@@ -468,13 +468,6323 @@
   "pantallaFinal": 15,
   "escenas": [
     {
-      "nombre": "gancho",
+      "nombre": "video",
       "tomas": [
         {
           "desde": 0,
           "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.757,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "mesa",
+                "x": 960,
+                "y": 880,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "tipo": "legumbres",
+                "escala": 1.3
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "pose": "reza",
+                "y": 600,
+                "en": "1:inclinas"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1220,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 600,
+                "cara": "feliz",
+                "pose": "senala",
+                "en": "1:ríe"
+              }
+            ],
+            "fondoOpts": {
+              "chimenea": 0.08,
+              "ventana": 0.85
+            }
+          }
+        },
+        {
+          "desde": 2,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.290000000000001,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 800,
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "globo",
+                "x": 400,
+                "y": 260,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "el raro",
+                "tamano": 46,
+                "en": "2:raro",
+                "halo": "#ff7a5a"
+              },
+              {
+                "pieza": "globo",
+                "x": 1500,
+                "y": 360,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "el santurrón",
+                "tamano": 46,
+                "en": "2:santurrón",
+                "halo": "#ff7a5a"
+              },
+              {
+                "pieza": "globo",
+                "x": 520,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "el fanático",
+                "tamano": 46,
+                "en": "2:fanático",
+                "halo": "#ff7a5a"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 3,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.436,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 820,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "globo",
+                "x": 1400,
+                "y": 260,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "¿Vale la pena?",
+                "tamano": 46,
+                "en": "3:vale"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 4,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                5.757999999999999,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 520,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "globo",
+                "x": 520,
+                "y": 200,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "solo el domingo",
+                "tamano": 40,
+                "en": "4:domingo"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    "4:demás",
+                    {
+                      "x": 1400,
+                      "escala": 1.6,
+                      "rot": 0,
+                      "y": 458
+                    }
+                  ]
+                ],
+                "y": 458
+              }
+            ]
+          }
+        },
+        {
+          "desde": 5,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.061,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "en": 0.2,
+                "y": 479
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 220,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Mateo",
+                "tamano": 46,
+                "en": "5:mateo"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 6,
+          "dibujo": {
             "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.301000000000002,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "multitud",
+                "x": 960,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 2300,
+                "alto": 440,
+                "luces": 0.12,
+                "densidad": 0.7,
+                "banderas": 0
+              }
+            ]
+          }
+        },
+        {
+          "desde": "6:biblia",
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.948999999999998,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "La Biblia",
+                "lineas": [
+                  "Daniel",
+                  "José"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      "6:biblia",
+                      0
+                    ],
+                    [
+                      "6:mismo",
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "vela",
+                "x": 1460,
+                "y": 760,
+                "entra": "ninguna",
+                "dura": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 7,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                9.033000000000001,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 130,
+                "texto": "5 claves",
+                "en": "7:cinco"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 400,
+                "escala": 1.4,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 600,
+                "cara": "serena",
+                "en": "7:firme"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 8,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.883000000000003,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 900,
+                "opacidad": 0.25,
+                "capa": -1
+              },
+              {
+                "pieza": "suscribir",
+                "x": 960,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.8,
+                "canal": "@dulcepatriarca",
+                "lema": "Historias de fe para tu día a día",
+                "escala": 1.25,
+                "params": {
+                  "pulsa": [
+                    [
+                      "8:suscríbete",
+                      0
+                    ],
+                    [
+                      "8:gratis",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 9,
+          "dibujo": {
+            "fondo": "relato-terminal",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                1.7759999999999962,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
             "elementos": []
+          }
+        },
+        {
+          "desde": 10,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.563000000000002,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 479
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 880,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "18 años",
+                "en": "10:dieciocho"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 11,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.164999999999992,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 1350,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 640,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 458
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 900,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 458
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "x": 400,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "barba": "gris",
+                "pelo": "#9a948c",
+                "cara": "feliz",
+                "y": 458
+              }
+            ]
+          }
+        },
+        {
+          "desde": 12,
+          "dibujo": {
+            "fondo": "relato-terminal",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.654000000000011,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "bendice",
+                "cara": "serena",
+                "y": 501
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 1100,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "serena",
+                "pose": "reza",
+                "en": "12:cruz",
+                "y": 501
+              }
+            ]
+          }
+        },
+        {
+          "desde": 13,
+          "dibujo": {
+            "fondo": "relato-terminal",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.839999999999989,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 700,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "feliz"
+              },
+              {
+                "pieza": "globo",
+                "x": 1100,
+                "y": 170,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«No te avergüences de quién eres, mijo»",
+                "tamano": 40,
+                "en": "13:avergüences"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 14,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.554000000000002,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 560
+              },
+              {
+                "pieza": "pupitre",
+                "x": 960,
+                "y": 860,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 140,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 70,
+                "texto": "Anatomía",
+                "en": "14:anatomía"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 15,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.861000000000004,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 620,
+                "pose": "reza",
+                "params": {
+                  "brillo": [
+                    [
+                      "15:persignó",
+                      0
+                    ],
+                    [
+                      "15:vida",
+                      0.8
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "pupitre",
+                "x": 960,
+                "y": 960,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 16,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.02,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1350,
+                "escala": 1.4,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 520,
+                "cara": "feliz",
+                "en": "16:risa"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "color": "#4a8a5a",
+                "pelo": "#1a1410",
+                "x": 1600,
+                "escala": 1.4,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 520,
+                "cara": "feliz",
+                "en": "16:risa"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 700,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 570
+              },
+              {
+                "pieza": "pupitre",
+                "x": 700,
+                "y": 860,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1
+              }
+            ]
+          }
+        },
+        {
+          "desde": 17,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.260999999999996,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1300,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "feliz",
+                "pose": "senala"
+              },
+              {
+                "pieza": "globo",
+                "x": 760,
+                "y": 200,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«¿Le vas a pedir las respuestas a un santo?»",
+                "tamano": 38,
+                "en": "17:respuestas",
+                "halo": "#ff7a5a"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 18,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.784000000000006,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 800,
+                "cara": "preocupada"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 19,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.3089999999999975,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 1000,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "y": 566
+              }
+            ]
+          }
+        },
+        {
+          "desde": 20,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.8160000000000025,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 700,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "globo",
+                "x": 1300,
+                "y": 200,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "¿Y si mi fe aquí no cabe?",
+                "tamano": 46,
+                "en": "20:fe"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 21,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.02,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 420,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "opacidad": 0.55,
+                "en": "21:abuela",
+                "y": 566
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "y": 566
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 1500,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "opacidad": 0.55,
+                "en": "21:médico",
+                "y": 566
+              }
+            ]
+          }
+        },
+        {
+          "desde": 22,
+          "dibujo": {
+            "fondo": "relato-pergamino",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.942999999999998,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "mapa",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.3,
+                "puntos": [
+                  [
+                    -0.45,
+                    0.15
+                  ],
+                  [
+                    0.45,
+                    -0.05
+                  ]
+                ],
+                "rutas": true,
+                "semilla": 7,
+                "params": {
+                  "progreso": [
+                    [
+                      "22:daniel",
+                      0
+                    ],
+                    [
+                      "22:tierra",
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 880,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "≈ 605 a. C.",
+                "en": "22:años"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 23,
+          "dibujo": {
+            "fondo": "relato-babilonia",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                6.362000000000009,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "soldado",
+                "x": 300,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 400,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    "23:jóvenes",
+                    {
+                      "x": 680,
+                      "escala": 1.3,
+                      "rot": 0,
+                      "y": 539
+                    }
+                  ]
+                ],
+                "y": 539
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#7a9a5a",
+                "x": 640,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    "23:jóvenes",
+                    {
+                      "x": 920,
+                      "escala": 1.3,
+                      "rot": 0,
+                      "y": 539
+                    }
+                  ]
+                ],
+                "y": 539
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#5a7aaa",
+                "x": 880,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    "23:jóvenes",
+                    {
+                      "x": 1160,
+                      "escala": 1.3,
+                      "rot": 0,
+                      "y": 539
+                    }
+                  ]
+                ],
+                "y": 539
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#aa6a5a",
+                "x": 1120,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    "23:jóvenes",
+                    {
+                      "x": 1400,
+                      "escala": 1.3,
+                      "rot": 0,
+                      "y": 539
+                    }
+                  ]
+                ],
+                "y": 539
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "soldado",
+                "x": 1650,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 479
+              }
+            ]
+          }
+        },
+        {
+          "desde": 24,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.082999999999998,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Libro de Daniel",
+                "lineas": [
+                  "Capítulo 1"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      "24:cuenta",
+                      0
+                    ],
+                    [
+                      "24:daniel",
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "vela",
+                "x": 1460,
+                "y": 760,
+                "entra": "ninguna",
+                "dura": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 25,
+          "dibujo": {
+            "fondo": "relato-babilonia",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.699000000000012,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 600,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#7a9a5a",
+                "x": 840,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#5a7aaa",
+                "x": 1080,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#aa6a5a",
+                "x": 1320,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 479
+              },
+              {
+                "pieza": "libros",
+                "x": 960,
+                "y": 1000,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 150,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "3 años",
+                "en": "25:tres"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 26,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.177999999999997,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "rey",
+                "x": 1450,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 460,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "mesa",
+                "x": 960,
+                "y": 920,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.3
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 500,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 520,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "globo",
+                "x": 500,
+                "y": 150,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Beltsasar",
+                "tamano": 46,
+                "en": "26:nombre"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 27,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.399000000000001,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "rey",
+                "x": 1250,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "pose": "senala",
+                "cara": "atenta"
+              },
+              {
+                "pieza": "globo",
+                "x": 640,
+                "y": 200,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«Ahora son de aquí»",
+                "tamano": 46,
+                "en": "27:ahora",
+                "halo": "#ff7a5a"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 28,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.7099999999999795,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "reza",
+                "y": 520,
+                "brillo": 0.6
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 130,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«propuso en su corazón»",
+                "tamano": 46,
+                "en": "28:propuso",
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 29,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.794000000000011,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 960,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 800,
+                "cara": "serena",
+                "params": {
+                  "brillo": [
+                    [
+                      "29:dentro",
+                      0
+                    ],
+                    [
+                      "29:fuera",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 30,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.0730000000000075,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "soldado",
+                "x": 1300,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 460,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 700,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 480,
+                "cara": "serena",
+                "pose": "reza"
+              }
+            ]
+          }
+        },
+        {
+          "desde": "30:prueba",
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.295999999999992,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "mesa",
+                "x": 960,
+                "y": 900,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "tipo": "legumbres",
+                "escala": 1.4
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 560,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 470,
+                "cara": "feliz"
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 150,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "10 días",
+                "en": "30:diez"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 31,
+          "dibujo": {
+            "fondo": "relato-babilonia",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.514999999999986,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 600,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brillo": 0.5,
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#7a9a5a",
+                "x": 840,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brillo": 0.5,
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#5a7aaa",
+                "x": 1080,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brillo": 0.5,
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#aa6a5a",
+                "x": 1320,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brillo": 0.5,
+                "y": 479
+              }
+            ]
+          }
+        },
+        {
+          "desde": 32,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.8840000000000146,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "rey",
+                "x": 700,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "sorprendida"
+              },
+              {
+                "pieza": "dato",
+                "x": 1350,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 180,
+                "texto": "× 10",
+                "en": "32:diez"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 33,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.722999999999985,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 640,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "serena",
+                "en": "33:daniel",
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 1280,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "atenta",
+                "en": "33:estudió",
+                "y": 479
+              },
+              {
+                "pieza": "libros",
+                "x": 960,
+                "y": 960,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 34,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.185000000000002,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "libros",
+                "x": 960,
+                "y": 780,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1
+              },
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 500,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 700,
+                "capa": -1,
+                "opacidad": 0.4
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 230,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "excelente de otra manera",
+                "tamano": 46,
+                "en": "34:excelente#2",
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 35,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.282000000000011,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 500,
+                "escala": 1.4,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 520,
+                "cara": "feliz",
+                "pose": "senala",
+                "en": "35:burlas"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "color": "#4a8a5a",
+                "pelo": "#1a1410",
+                "x": 1420,
+                "escala": 1.4,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 520,
+                "cara": "feliz",
+                "en": "35:costumbre"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 36,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.700999999999993,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "celular",
+                "x": 960,
+                "y": 540,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mensajes": [
+                  {
+                    "de": "otro",
+                    "texto": "Ahí va el padrecito"
+                  },
+                  {
+                    "de": "otro",
+                    "texto": "San Mateo, ruega por nosotros"
+                  },
+                  {
+                    "de": "otro",
+                    "texto": "jajaja"
+                  }
+                ],
+                "escala": 1.6,
+                "params": {
+                  "progreso": [
+                    [
+                      "36:padrecito",
+                      0
+                    ],
+                    [
+                      "36:curso",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 37,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                5.155000000000001,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 600,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "mueve": [
+                  [
+                    "37:seguir",
+                    {
+                      "x": 1100,
+                      "escala": 1.6,
+                      "rot": 0,
+                      "y": 479
+                    }
+                  ]
+                ],
+                "y": 479
+              }
+            ]
+          }
+        },
+        {
+          "desde": 38,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.062000000000012,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "libros",
+                "x": 960,
+                "y": 760,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 160,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 80,
+                "texto": "Farmacología",
+                "en": "38:farmacología"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 39,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.663999999999987,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "celular",
+                "x": 960,
+                "y": 540,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mensajes": [
+                  {
+                    "de": "otro",
+                    "texto": "Miren lo que conseguí"
+                  }
+                ],
+                "escala": 1.6,
+                "archivo": "parcial_farmacologia.pdf",
+                "params": {
+                  "progreso": [
+                    [
+                      "39:grupo",
+                      0
+                    ],
+                    [
+                      "39:archivo",
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "globo",
+                "x": 1450,
+                "y": 300,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Filtradas",
+                "tamano": 46,
+                "en": "39:filtradas",
+                "halo": "#ff7a5a"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 40,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.669000000000011,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globos",
+                "x": 960,
+                "y": 420,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 1600,
+                "alto": 600,
+                "tamano": 34,
+                "textos": [
+                  "✓ descargado",
+                  "✓ descargado",
+                  "✓ lo tengo",
+                  "✓ descargado",
+                  "✓ gracias",
+                  "✓ descargado",
+                  "✓ ya",
+                  "✓ descargado"
+                ],
+                "desde": [
+                  0,
+                  300
+                ],
+                "params": {
+                  "progreso": [
+                    [
+                      "40:minutos",
+                      0
+                    ],
+                    [
+                      "40:todos#2",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 41,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.545999999999992,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "celular",
+                "x": 960,
+                "y": 540,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mensajes": [
+                  {
+                    "de": "otro",
+                    "texto": "Ábrelo, Mateo."
+                  },
+                  {
+                    "de": "otro",
+                    "texto": "Nadie se va a enterar."
+                  },
+                  {
+                    "de": "otro",
+                    "texto": "Todos lo tienen."
+                  }
+                ],
+                "escala": 1.6,
+                "titulo": "Compañero",
+                "params": {
+                  "progreso": [
+                    [
+                      "41:ábrelo",
+                      0.34
+                    ],
+                    [
+                      "41:nadie",
+                      0.34
+                    ],
+                    [
+                      "41:nadie",
+                      0.67
+                    ],
+                    [
+                      "41:todos",
+                      0.67
+                    ],
+                    [
+                      "41:todos",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 42,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.3319999999999936,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "pose": "celular",
+                "cara": "preocupada"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 43,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.643000000000001,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 1400,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena",
+                "y": 458
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "gris",
+                "pelo": "#9a948c",
+                "x": 1020,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 458
+              }
+            ]
+          }
+        },
+        {
+          "desde": 44,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.631,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 800,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "globo",
+                "x": 1500,
+                "y": 260,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "José",
+                "tamano": 46,
+                "en": "44:josé",
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 45,
+          "dibujo": {
+            "fondo": "relato-egipto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.3629999999999995,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta",
+                "y": 522
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "egipcio",
+                "x": 1260,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "atenta",
+                "en": "45:potifar",
+                "y": 522
+              },
+              {
+                "pieza": "globo",
+                "x": 1260,
+                "y": 160,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Potifar",
+                "tamano": 40,
+                "en": "45:potifar"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 46,
+          "dibujo": {
+            "fondo": "relato-egipto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.689000000000021,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 700,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "pose": "esconde",
+                "y": 522
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "egipcia",
+                "x": 1250,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "atenta",
+                "pose": "senala",
+                "en": "46:mujer",
+                "y": 522
+              }
+            ]
+          }
+        },
+        {
+          "desde": 47,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.351999999999975,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 800,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "sorprendida",
+                "y": 540
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "egipcia",
+                "x": 1180,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "senala",
+                "cara": "atenta",
+                "mueve": [
+                  [
+                    "47:ropa",
+                    {
+                      "x": 1060,
+                      "escala": 1.6,
+                      "rot": 0,
+                      "y": 540
+                    }
+                  ]
+                ],
+                "y": 540
+              }
+            ]
+          }
+        },
+        {
+          "desde": 48,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.701999999999998,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Génesis",
+                "lineas": [
+                  "Capítulo 39"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      "48:capítulo",
+                      0
+                    ],
+                    [
+                      "48:génesis",
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "vela",
+                "x": 1460,
+                "y": 760,
+                "entra": "ninguna",
+                "dura": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 49,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.262449000000004,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "serena",
+                "brillo": 0.6
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 110,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«¿Cómo, pues, haría yo este grande mal,",
+                "tamano": 38,
+                "en": "49:cómo"
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 230,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "y pecaría contra Dios?»",
+                "tamano": 38,
+                "en": "49:pecaría",
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 50,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.02,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globo",
+                "x": 620,
+                "y": 360,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«me pueden descubrir»",
+                "tamano": 44,
+                "en": "50:descubrir",
+                "halo": "#8a8aa0"
+              },
+              {
+                "pieza": "globo",
+                "x": 1260,
+                "y": 640,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«sería pecar contra Dios»",
+                "tamano": 52,
+                "en": "50:pecar",
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 51,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.781999999999982,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 120,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 700
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 494,
+                "cara": "serena",
+                "brillo": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 52,
+          "dibujo": {
+            "fondo": "relato-egipto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                3.262999999999977,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "sorprendida",
+                "mueve": [
+                  [
+                    "52:corriendo",
+                    {
+                      "x": 1700,
+                      "escala": 1.6,
+                      "rot": 0,
+                      "y": 522
+                    }
+                  ]
+                ],
+                "y": 522
+              }
+            ]
+          }
+        },
+        {
+          "desde": "52:acusaron",
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.098000000000013,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "pose": "esconde",
+                "y": 540
+              },
+              {
+                "pieza": "senalar",
+                "x": 700,
+                "y": 400,
+                "entra": "izquierda",
+                "dura": 0.8,
+                "escala": 1.2,
+                "rot": 0
+              },
+              {
+                "pieza": "senalar",
+                "x": 1220,
+                "y": 460,
+                "entra": "derecha",
+                "dura": 0.8,
+                "escala": 1.2,
+                "rot": 180,
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 53,
+          "dibujo": {
+            "fondo": "relato-carcel",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.1299999999999955,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "y": 544
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 160,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "años",
+                "en": "53:años"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 54,
+          "dibujo": {
+            "fondo": "relato-carcel",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.480000000000018,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "reza",
+                "params": {
+                  "brillo": [
+                    [
+                      "54:dios",
+                      0
+                    ],
+                    [
+                      "54:cárcel",
+                      1
+                    ]
+                  ]
+                },
+                "y": 544
+              }
+            ]
+          }
+        },
+        {
+          "desde": "54:salió",
+          "dibujo": {
+            "fondo": "relato-egipto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.3449999999999704,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "egipcio",
+                "pelo": "#3a2416",
+                "x": 960,
+                "escala": 1.8,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brillo": 0.6,
+                "y": 482
+              },
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 360,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 700,
+                "capa": -1,
+                "opacidad": 0.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 55,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.7520000000000095,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "celular",
+                "x": 960,
+                "y": 540,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mensajes": [
+                  {
+                    "de": "otro",
+                    "texto": "Miren lo que conseguí"
+                  }
+                ],
+                "escala": 1.6,
+                "archivo": "parcial_farmacologia.pdf",
+                "params": {
+                  "borrado": [
+                    [
+                      "55:borró",
+                      0
+                    ],
+                    [
+                      "55:abrirlo",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": "55:estudió",
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.0049999999999955,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 760,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "libros",
+                "x": 1350,
+                "y": 900,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "dato",
+                "x": 1350,
+                "y": 200,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "3:00 a. m.",
+                "en": "55:tres"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 56,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.191000000000031,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 560,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "pupitre",
+                "x": 960,
+                "y": 860,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 180,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "el mismo examen",
+                "tamano": 46,
+                "en": "56:exactamente"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 57,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.038999999999987,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Notas · Farmacología",
+                "lineas": [
+                  "Andrea ........ 19",
+                  "Luis ............. 20",
+                  "Sofía ........... 19",
+                  "Pedro ........... 20",
+                  "Julián .......... 20"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      "57:notas",
+                      0
+                    ],
+                    [
+                      "57:altísimas",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 58,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.295999999999992,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Notas · Farmacología",
+                "lineas": [
+                  "Andrea ........ 19",
+                  "Luis ............. 20",
+                  "Sofía ........... 19",
+                  "Pedro ........... 20",
+                  "Julián .......... 20",
+                  "Mateo ........... 12"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2
+              },
+              {
+                "pieza": "dato",
+                "x": 1500,
+                "y": 860,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "aprobó",
+                "en": "58:aprobó"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 59,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.850999999999999,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1300,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "feliz",
+                "pose": "senala"
+              },
+              {
+                "pieza": "globo",
+                "x": 760,
+                "y": 200,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«¿Ves? Tu santo no te ayudó mucho»",
+                "tamano": 40,
+                "en": "59:ves",
+                "halo": "#ff7a5a"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 60,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.309000000000026,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 534,
+                "cara": "preocupada"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 61,
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.317999999999984,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "pose": "celular",
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "globo",
+                "x": 1450,
+                "y": 260,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Abuela",
+                "tamano": 40,
+                "en": "61:abuela"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 62,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.25,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 900,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "feliz",
+                "brillo": 0.4
+              }
+            ],
+            "fondoOpts": {
+              "chimenea": 0.15,
+              "ventana": 0.82
+            }
+          }
+        },
+        {
+          "desde": "62:mijo",
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.468999999999994,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "",
+                "lineas": [
+                  "Dios no te pidió",
+                  "que ganes todas.",
+                  "",
+                  "Te pidió que",
+                  "no te pierdas tú."
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": 1,
+                "params": {
+                  "progreso": [
+                    [
+                      "62:mijo",
+                      0
+                    ],
+                    [
+                      "62:tú",
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "cruz",
+                "x": 1450,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 63,
+          "dibujo": {
+            "fondo": "relato-babilonia",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.45799999999997,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "barba": "blanca",
+                "pelo": "#dcd8d0",
+                "color": "#6a5a8a",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena",
+                "y": 479
+              }
+            ]
+          }
+        },
+        {
+          "desde": 64,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.092000000000041,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "rey",
+                "x": 600,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 460,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "documento",
+                "x": 1300,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Ley del rey",
+                "lineas": [
+                  "Nadie ore a nadie",
+                  "más que al rey."
+                ],
+                "escala": 0.75,
+                "ancho": 640,
+                "alto": 760,
+                "rot": 3,
+                "params": {
+                  "progreso": [
+                    [
+                      "64:ley",
+                      0
+                    ],
+                    [
+                      "64:rey#2",
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "dato",
+                "x": 1300,
+                "y": 900,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "30 días",
+                "en": "64:treinta"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 65,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.185000000000002,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "barba": "blanca",
+                "pelo": "#dcd8d0",
+                "color": "#6a5a8a",
+                "x": 1000,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 507,
+                "pose": "reza",
+                "params": {
+                  "brillo": [
+                    [
+                      "65:ventanas",
+                      0
+                    ],
+                    [
+                      "65:día",
+                      0.9
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "dato",
+                "x": 560,
+                "y": 160,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 70,
+                "texto": "3 veces al día",
+                "en": "65:tres"
+              }
+            ],
+            "fondoOpts": {
+              "chimenea": 0.05,
+              "ventana": 0.72
+            }
+          }
+        },
+        {
+          "desde": "65:provocar",
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.379000000000019,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "barba": "blanca",
+                "pelo": "#dcd8d0",
+                "color": "#6a5a8a",
+                "x": 760,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "serena",
+                "brillo": 0.6
+              }
+            ],
+            "fondoOpts": {
+              "chimenea": 0.05,
+              "ventana": 0.72
+            }
+          }
+        },
+        {
+          "desde": 66,
+          "dibujo": {
+            "fondo": "relato-foso",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 470
+                }
+              ],
+              [
+                2.7509999999999764,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 610
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "leon",
+                "x": 440,
+                "y": 900,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "leon",
+                "x": 1500,
+                "y": 920,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1,
+                "mira": "derecha"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "barba": "blanca",
+                "pelo": "#dcd8d0",
+                "color": "#6a5a8a",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 500,
+                "pose": "reza",
+                "cara": "serena"
+              }
+            ]
+          }
+        },
+        {
+          "desde": "66:mañana",
+          "dibujo": {
+            "fondo": "relato-foso",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.366999999999962,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "leon",
+                "x": 440,
+                "y": 900,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "leon",
+                "x": 1500,
+                "y": 920,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1,
+                "mira": "derecha"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "barba": "blanca",
+                "pelo": "#dcd8d0",
+                "color": "#6a5a8a",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 500,
+                "cara": "feliz",
+                "brillo": 0.8,
+                "brazos": 0.6
+              }
+            ],
+            "fondoOpts": {
+              "amanecer": 1
+            }
+          }
+        },
+        {
+          "desde": 67,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.7000000000000455,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "jesus",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 470,
+                "pose": "bendice"
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 950,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«Bienaventurados sois cuando por mi causa os vituperen»",
+                "tamano": 36,
+                "en": "67:bienaventurados",
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 68,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.036000000000001,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globo",
+                "x": 640,
+                "y": 480,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "si",
+                "tamano": 90,
+                "en": "68:si",
+                "halo": "#8a8aa0"
+              },
+              {
+                "pieza": "globo",
+                "x": 1240,
+                "y": 480,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "cuando",
+                "tamano": 120,
+                "en": "68:cuando",
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 69,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.862000000000023,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 600,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 414
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brillo": 0.5,
+                "y": 414
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 1320,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 414
+              }
+            ]
+          }
+        },
+        {
+          "desde": 70,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.979999999999961,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 700,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta",
+                "mueve": [
+                  [
+                    "70:hospital",
+                    {
+                      "x": 960,
+                      "escala": 1.6,
+                      "rot": 0,
+                      "y": 522
+                    }
+                  ]
+                ],
+                "y": 522
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 150,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 70,
+                "texto": "2 años después",
+                "en": "70:años"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 71,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.270000000000039,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 960,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "feliz",
+                "pose": "senala"
+              },
+              {
+                "pieza": "globo",
+                "x": 1450,
+                "y": 220,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Julián",
+                "tamano": 46,
+                "en": "71:julián"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 72,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.513999999999953,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1000,
+                "escala": 0.9,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 470,
+                "pose": "cabeza",
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 420,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "sorprendida",
+                "en": "72:encontró",
+                "y": 522
+              }
+            ]
+          }
+        },
+        {
+          "desde": 73,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.7410000000000423,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 960,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "pose": "cabeza",
+                "cara": "llora"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 74,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.478999999999928,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 700,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "cabeza",
+                "cara": "llora",
+                "y": 522
+              },
+              {
+                "pieza": "dato",
+                "x": 1300,
+                "y": 300,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 64,
+                "texto": "Cuidados intensivos",
+                "en": "74:cuidados"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 75,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.268000000000029,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1100,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "y": 522
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena",
+                "y": 522
+              },
+              {
+                "pieza": "cafe",
+                "x": 900,
+                "y": 600,
+                "entra": "aparece",
+                "dura": 0.8,
+                "escala": 0.6,
+                "en": "75:café"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 76,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.0880000000000223,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1250,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "globo",
+                "x": 700,
+                "y": 200,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«Mateo… ¿tú todavía rezas?»",
+                "tamano": 46,
+                "en": "76:rezas"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 77,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.021000000000015,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 700,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "serena"
+              },
+              {
+                "pieza": "globo",
+                "x": 1250,
+                "y": 260,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«Sí»",
+                "tamano": 80,
+                "en": "77:sí",
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 78,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.039999999999964,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 960,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 800,
+                "cara": "llora"
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 140,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«¿Puedes rezar por mi papá?»",
+                "tamano": 46,
+                "en": "78:puedes"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 79,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.757000000000005,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 800,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "reza",
+                "brillo": 0.6,
+                "y": 522
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1120,
+                "escala": 1.6,
+                "entra": "aparece",
+                "dura": 0.8,
+                "pose": "reza",
+                "en": "79:inclinaron",
+                "params": {
+                  "brillo": [
+                    [
+                      "79:inclinaron",
+                      0
+                    ],
+                    [
+                      "79:cabeza",
+                      0.6
+                    ]
+                  ]
+                },
+                "y": 522
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 150,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "3:00 a. m.",
+                "en": "79:tres"
+              }
+            ]
+          }
+        },
+        {
+          "desde": "79:gesto",
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.02,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 700,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 560,
+                "pose": "reza",
+                "opacidad": 0.8
+              },
+              {
+                "pieza": "pupitre",
+                "x": 700,
+                "y": 860,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1350,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 520,
+                "cara": "feliz",
+                "opacidad": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 80,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.478000000000009,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1080,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 540,
+                "cara": "serena"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 780,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 540,
+                "cara": "feliz"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 81,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.512999999999977,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1350,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "serena"
+              },
+              {
+                "pieza": "globo",
+                "x": 700,
+                "y": 170,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«Siempre me burlé de ti.",
+                "tamano": 40,
+                "en": "81:siempre"
+              },
+              {
+                "pieza": "globo",
+                "x": 700,
+                "y": 300,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Pero tú fuiste el primero en quien pensé»",
+                "tamano": 36,
+                "en": "81:primero"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 82,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.336999999999989,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "multitud",
+                "x": 960,
+                "y": 620,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 2300,
+                "alto": 460,
+                "luces": 0,
+                "densidad": 0.6,
+                "banderas": 0
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 960,
+                "escala": 1.4,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 420,
+                "brillo": 0.9,
+                "en": "82:necesita"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 83,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.222000000000037,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "jesus",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 470,
+                "pose": "bendice"
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 950,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«Así alumbre vuestra luz delante de los hombres»",
+                "tamano": 38,
+                "en": "83:alumbre",
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 84,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.536000000000001,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "vela",
+                "x": 960,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": "84:oscuridad",
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.6820000000000164,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "vela",
+                "x": 960,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.3
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "silueta",
+                "x": 380,
+                "escala": 1.2,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 494,
+                "en": 0.3
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "silueta",
+                "x": 640,
+                "escala": 1.2,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 494,
+                "en": 0.6
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "silueta",
+                "x": 1280,
+                "escala": 1.2,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 494,
+                "en": 0.8999999999999999
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "silueta",
+                "x": 1540,
+                "escala": 1.2,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 494,
+                "en": 1.2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 85,
+          "dibujo": {
+            "fondo": "relato-pergamino",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.127999999999986,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Cinco claves",
+                "lineas": [
+                  "1. Decide antes",
+                  "2. Sé excelente",
+                  "3. Mansedumbre",
+                  "4. No camines solo",
+                  "5. Acepta el costo"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": 0
+              }
+            ]
+          }
+        },
+        {
+          "desde": 86,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.045999999999992,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 140,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 70,
+                "texto": "1 · Decide antes",
+                "en": "86:primera"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 560,
+                "pose": "reza",
+                "brillo": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": "86:noche",
+          "dibujo": {
+            "fondo": "relato-cuarto",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.40300000000002,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "pose": "celular",
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "dato",
+                "x": 1450,
+                "y": 200,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "11:00 p. m.",
+                "en": "86:once"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 87,
+          "dibujo": {
+            "fondo": "relato-aula",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.293000000000006,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 140,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 70,
+                "texto": "2 · Sé excelente",
+                "en": "87:segunda"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 560,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "pupitre",
+                "x": 960,
+                "y": 860,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1
+              },
+              {
+                "pieza": "libros",
+                "x": 1450,
+                "y": 900,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 88,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                9.985000000000014,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Colosenses 3, 23",
+                "lineas": [
+                  "Todo lo que hagan,",
+                  "háganlo de corazón,",
+                  "como para el Señor."
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      "88:todo",
+                      0
+                    ],
+                    [
+                      "88:señor",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 89,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.2719999999999345,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 140,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 70,
+                "texto": "3 · Mansedumbre",
+                "en": "89:tercera"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 520,
+                "cara": "serena"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 90,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.221000000000004,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "1 Pedro 3, 15",
+                "lineas": [
+                  "Siempre listos",
+                  "para explicar",
+                  "su esperanza…",
+                  "con mansedumbre",
+                  "y reverencia."
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      "90:listos",
+                      0
+                    ],
+                    [
+                      "90:reverencia",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 91,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.8139999999999645,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "rey",
+                "x": 1300,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 460,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 650,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 480,
+                "pose": "reza",
+                "cara": "serena"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 92,
+          "dibujo": {
+            "fondo": "relato-babilonia",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.420000000000073,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 140,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 70,
+                "texto": "4 · No camines solo",
+                "en": "92:cuarta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "x": 600,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#7a9a5a",
+                "x": 840,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#5a7aaa",
+                "x": 1080,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 479
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#aa6a5a",
+                "x": 1320,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 479
+              }
+            ]
+          }
+        },
+        {
+          "desde": "92:busca",
+          "dibujo": {
+            "fondo": "relato-terminal",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.249000000000024,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "pose": "reza",
+                "y": 501
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 1100,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "pose": "reza",
+                "y": 501
+              }
+            ]
+          }
+        },
+        {
+          "desde": 93,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.947999999999979,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 140,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 70,
+                "texto": "5 · Acepta el costo",
+                "en": "93:quinta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 520,
+                "pose": "esconde",
+                "cara": "preocupada"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 94,
+          "dibujo": {
+            "fondo": "relato-carcel",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.727999999999952,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "joven",
+                "color": "#c98a4a",
+                "pelo": "#3a2416",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena",
+                "pose": "reza",
+                "y": 544
+              }
+            ]
+          }
+        },
+        {
+          "desde": "94:mateo",
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.4638569999999618,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Notas · Farmacología",
+                "lineas": [
+                  "Mateo ........... 12"
+                ],
+                "escala": 0.9,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 95,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.94399999999996,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 610,
+                "cara": "serena",
+                "params": {
+                  "brillo": [
+                    [
+                      "95:ganar",
+                      0
+                    ],
+                    [
+                      "95:mismo",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 96,
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.23599999999999,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena",
+                "pose": "reza",
+                "brillo": 0.5,
+                "y": 522
+              },
+              {
+                "pieza": "globo",
+                "x": 1450,
+                "y": 220,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Hoy",
+                "tamano": 46,
+                "en": "96:hoy"
+              }
+            ]
+          }
+        },
+        {
+          "desde": "96:nadie",
+          "dibujo": {
+            "fondo": "relato-hospital",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.4600000000000364,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 522
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "color": "#4a8a5a",
+                "pelo": "#7a4a24",
+                "x": 1350,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 482,
+                "cara": "serena"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "pelo": "#141010",
+                "largo": true,
+                "x": 560,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 482,
+                "cara": "feliz"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 97,
+          "dibujo": {
+            "fondo": "relato-terminal",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.281000000000063,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 760,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "bendice",
+                "cara": "serena",
+                "y": 501
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 1100,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "reza",
+                "cara": "serena",
+                "y": 501
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 160,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«No te avergüences de quién eres»",
+                "tamano": 42,
+                "en": "97:avergüences"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 98,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.270999999999958,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Romanos 1, 16",
+                "lineas": [
+                  "No me avergüenzo",
+                  "del evangelio."
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      "98:avergüenzo",
+                      0
+                    ],
+                    [
+                      "98:evangelio",
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "cruz",
+                "x": 1460,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 99,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.325000000000045,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "color": "#5a6a7a",
+                "x": 480,
+                "escala": 1.2,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 494,
+                "en": "99:trabajo"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "estudiante",
+                "x": 960,
+                "escala": 1.2,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 494,
+                "en": "99:universidad"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "x": 1440,
+                "escala": 1.2,
+                "entra": "aparece",
+                "dura": 0.8,
+                "y": 494,
+                "en": "99:familia"
+              },
+              {
+                "pieza": "globo",
+                "x": 480,
+                "y": 180,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "trabajo",
+                "tamano": 36,
+                "en": "99:trabajo"
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 180,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "universidad",
+                "tamano": 36,
+                "en": "99:universidad"
+              },
+              {
+                "pieza": "globo",
+                "x": 1440,
+                "y": 180,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "familia",
+                "tamano": 36,
+                "en": "99:familia"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 100,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.185999999999922,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 600,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 540
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 960,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brillo": 0.7,
+                "y": 540
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "companero",
+                "x": 1320,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "y": 540
+              }
+            ]
+          }
+        },
+        {
+          "desde": 101,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                9.76400000000001,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globos",
+                "x": 960,
+                "y": 440,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 1600,
+                "alto": 640,
+                "tamano": 34,
+                "textos": [
+                  "A mí me pasó en el trabajo",
+                  "Me dijeron fanático",
+                  "En mi familia",
+                  "Seguí firme",
+                  "Yo también",
+                  "Gracias por esto",
+                  "En la universidad",
+                  "Dios es fiel"
+                ],
+                "desde": [
+                  0,
+                  400
+                ],
+                "params": {
+                  "progreso": [
+                    [
+                      "101:cuéntame",
+                      0
+                    ],
+                    [
+                      "101:necesita",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 102,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.175000000000068,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 900,
+                "opacidad": 0.25,
+                "capa": -1
+              },
+              {
+                "pieza": "suscribir",
+                "x": 960,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.8,
+                "canal": "@dulcepatriarca",
+                "lema": "Historias de fe para tu día a día",
+                "escala": 1.25,
+                "params": {
+                  "pulsa": [
+                    [
+                      "102:suscríbete",
+                      0
+                    ],
+                    [
+                      "102:hoy",
+                      1
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 103,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.836999999999989,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 420,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1,
+                "material": "oro",
+                "brillo": 1
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "medico",
+                "x": 560,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 560,
+                "cara": "feliz"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "abuela",
+                "x": 1360,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "y": 560,
+                "cara": "feliz",
+                "pose": "bendice"
+              }
+            ]
+          }
+        },
+        {
+          "desde": "fin",
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.02,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "suscribir",
+                "x": 960,
+                "y": 190,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "canal": "@dulcepatriarca",
+                "lema": "Historias de fe para tu día a día",
+                "escala": 0.9,
+                "pulsa": 1
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 330,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Gracias por acompañarnos",
+                "tamano": 40,
+                "en": 0.6,
+                "halo": "#fff1c4"
+              }
+            ]
           }
         }
       ]
