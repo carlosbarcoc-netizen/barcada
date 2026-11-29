@@ -1,0 +1,675 @@
+{
+  "titulo": "Por qué Dios calla cuando más necesitas escuchar su voz",
+  "estilo": "2d",
+  "formato": "16:9",
+  "look": "relato",
+  "frases": [
+    {
+      "texto": "Son las tres de la mañana. No puedes dormir.",
+      "clave": "tres"
+    },
+    {
+      "texto": "Le has pedido a Dios una respuesta. Una señal. Una sola palabra.",
+      "clave": "palabra"
+    },
+    {
+      "texto": "Y lo único que oyes… es silencio.",
+      "clave": "silencio"
+    },
+    {
+      "texto": "Si estás ahí ahora mismo, quiero que sepas algo: no eres el primero.",
+      "clave": "primero"
+    },
+    {
+      "texto": "Los discípulos lo vivieron en medio del mar. Un profeta lo vivió escondido en una cueva.",
+      "clave": "cueva"
+    },
+    {
+      "texto": "Dos hermanas lo vivieron junto a la tumba de su hermano.",
+      "clave": "hermanas"
+    },
+    {
+      "texto": "Y el mismo Jesús, en la cruz, gritó la pregunta que tú no te atreves a decir en voz alta.",
+      "clave": "cruz"
+    },
+    {
+      "texto": "Hoy vamos a recorrer esas tormentas, una por una, con la Biblia abierta.",
+      "clave": "Biblia"
+    },
+    {
+      "texto": "Y al final vas a descubrir algo que cambia por completo la forma de entender ese silencio.",
+      "clave": "silencio"
+    },
+    {
+      "texto": "Porque a veces Dios calla… pero nunca se va.",
+      "clave": "nunca"
+    },
+    {
+      "texto": "Si estas palabras te acompañan en tu noche, suscríbete a Tiempo para Dios. Es gratis, y nos ayuda a llegar a más personas que lo necesitan.",
+      "clave": "suscríbete"
+    },
+    {
+      "texto": "Empecemos en el mar.",
+      "clave": "mar"
+    },
+    {
+      "texto": "Mar de Galilea. Cae la tarde.",
+      "clave": "Galilea"
+    },
+    {
+      "texto": "Jesús les dice a sus discípulos una frase muy sencilla: «Pasemos al otro lado».",
+      "clave": "otro"
+    },
+    {
+      "texto": "Guarda esa frase. Es la más importante de esta historia.",
+      "clave": "frase"
+    },
+    {
+      "texto": "Suben a la barca. Varios de ellos son pescadores. Conocen ese mar como la palma de su mano.",
+      "clave": "pescadores"
+    },
+    {
+      "texto": "Y de repente, se levanta una gran tempestad de viento.",
+      "clave": "tempestad"
+    },
+    {
+      "texto": "Las olas golpean la barca. El agua empieza a entrar. Esto no es una lluvia cualquiera. Es de las que hunden barcos.",
+      "clave": "olas"
+    },
+    {
+      "texto": "Hombres que habían pasado la vida en el agua… tienen miedo de morir.",
+      "clave": "miedo"
+    },
+    {
+      "texto": "¿Y Jesús?",
+      "clave": "Jesús"
+    },
+    {
+      "texto": "El evangelio de Marcos lo cuenta con un detalle que casi duele: estaba en la popa, durmiendo sobre un cabezal.",
+      "clave": "durmiendo"
+    },
+    {
+      "texto": "Durmiendo. En medio de la tormenta.",
+      "clave": "tormenta"
+    },
+    {
+      "texto": "Y los discípulos lo despiertan con la pregunta que tú y yo hemos hecho tantas veces:",
+      "clave": "pregunta"
+    },
+    {
+      "texto": "«Maestro, ¿no te importa que nos estemos hundiendo?»",
+      "clave": "importa"
+    },
+    {
+      "texto": "Fíjate bien. No le preguntan si puede salvarlos. Le preguntan si le importan.",
+      "clave": "importan"
+    },
+    {
+      "texto": "Esa es la herida del silencio de Dios. No es solo el dolor. Es pensar que a Él le da igual.",
+      "clave": "igual"
+    },
+    {
+      "texto": "Jesús se levanta. Le habla al viento y al mar: «Calla, enmudece».",
+      "clave": "enmudece"
+    },
+    {
+      "texto": "Y se hace una gran calma.",
+      "clave": "calma"
+    },
+    {
+      "texto": "Pero luego se vuelve hacia ellos y les pregunta algo muy suave: «¿Por qué tienen tanto miedo?»",
+      "clave": "miedo"
+    },
+    {
+      "texto": "¿Recuerdas la frase del principio? «Pasemos al otro lado».",
+      "clave": "lado"
+    },
+    {
+      "texto": "Antes de que empezara la tormenta, Jesús ya había dicho a dónde iban a llegar.",
+      "clave": "llegar"
+    },
+    {
+      "texto": "Y lo más importante: Él nunca se bajó de la barca.",
+      "clave": "barca"
+    },
+    {
+      "texto": "Dormía, sí. Callaba, sí. Pero estaba ahí. En la misma barca, en la misma tormenta, mojándose con ellos.",
+      "clave": "ahí"
+    },
+    {
+      "texto": "Tu silencio de hoy puede ser exactamente eso: Dios en tu barca, tranquilo, porque Él ya sabe cómo termina el viaje.",
+      "clave": "termina"
+    },
+    {
+      "texto": "Ahora quiero llevarte a un lugar más difícil.",
+      "clave": "difícil"
+    },
+    {
+      "texto": "Un monte a las afueras de Jerusalén. Es mediodía, pero el cielo se ha puesto oscuro.",
+      "clave": "oscuro"
+    },
+    {
+      "texto": "Jesús lleva horas clavado en una cruz.",
+      "clave": "cruz"
+    },
+    {
+      "texto": "Y entonces grita con fuerte voz, en su propio idioma: «Elí, Elí, ¿lama sabactani?»",
+      "clave": "Elí"
+    },
+    {
+      "texto": "Que significa: «Dios mío, Dios mío, ¿por qué me has abandonado?»",
+      "clave": "abandonado"
+    },
+    {
+      "texto": "Piénsalo un momento. El Hijo de Dios… preguntando por qué.",
+      "clave": "preguntando"
+    },
+    {
+      "texto": "Si alguna vez te sentiste culpable por hacerle esa pregunta a Dios, mira quién la hizo primero.",
+      "clave": "primero"
+    },
+    {
+      "texto": "Pero hay algo más. Esas palabras no las inventó Jesús en ese momento.",
+      "clave": "palabras"
+    },
+    {
+      "texto": "Son el comienzo de un canto antiguo. El Salmo veintidós.",
+      "clave": "veintidós"
+    },
+    {
+      "texto": "Un salmo que sigue diciendo: «Dios mío, clamo de día, y no respondes; y de noche, y no hay para mí descanso».",
+      "clave": "respondes"
+    },
+    {
+      "texto": "La Biblia no esconde el silencio de Dios. Lo pone por escrito. Le da palabras.",
+      "clave": "escrito"
+    },
+    {
+      "texto": "El Salmo trece dice: «¿Hasta cuándo, Señor? ¿Me olvidarás para siempre?»",
+      "clave": "cuándo"
+    },
+    {
+      "texto": "El profeta Habacuc se queja: «¿Hasta cuándo gritaré, y no oirás?»",
+      "clave": "Habacuc"
+    },
+    {
+      "texto": "Dios dejó esas quejas dentro de su propio libro. Para que tú las uses.",
+      "clave": "uses"
+    },
+    {
+      "texto": "Y aquí está lo que casi nadie te cuenta del Salmo veintidós.",
+      "clave": "veintidós"
+    },
+    {
+      "texto": "Empieza con un grito de abandono… pero no termina ahí.",
+      "clave": "termina"
+    },
+    {
+      "texto": "Termina con alabanza. Con un pueblo entero que todavía no ha nacido, escuchando lo que Dios hizo.",
+      "clave": "alabanza"
+    },
+    {
+      "texto": "Y la historia de Jesús tampoco terminó en ese viernes oscuro.",
+      "clave": "viernes"
+    },
+    {
+      "texto": "Hubo un sábado de silencio absoluto. Una tumba cerrada. Nadie entendía nada.",
+      "clave": "sábado"
+    },
+    {
+      "texto": "Y después llegó el domingo.",
+      "clave": "domingo"
+    },
+    {
+      "texto": "A veces estamos viviendo el sábado. Y se nos olvida que el domingo ya está escrito.",
+      "clave": "sábado"
+    },
+    {
+      "texto": "Vamos ahora mucho más atrás, al tiempo de los profetas.",
+      "clave": "profetas"
+    },
+    {
+      "texto": "Elías acababa de vivir el día más grande de su vida. Había visto caer fuego del cielo.",
+      "clave": "fuego"
+    },
+    {
+      "texto": "Y al día siguiente, una reina poderosa jura matarlo.",
+      "clave": "matarlo"
+    },
+    {
+      "texto": "Elías huye. Camina un día entero por el desierto, se sienta debajo de un arbusto… y le pide a Dios morirse.",
+      "clave": "morirse"
+    },
+    {
+      "texto": "«Basta ya, Señor», le dice. Está agotado. Se acuesta y se queda dormido.",
+      "clave": "agotado"
+    },
+    {
+      "texto": "Y fíjate en lo primero que hace Dios.",
+      "clave": "primero"
+    },
+    {
+      "texto": "No le da un sermón. No le explica nada. Le manda un ángel que lo toca y le dice: «Levántate, y come».",
+      "clave": "come"
+    },
+    {
+      "texto": "Pan cocido sobre unas brasas y una vasija de agua. Elías come, bebe… y vuelve a dormir.",
+      "clave": "pan"
+    },
+    {
+      "texto": "Antes de hablarle, Dios lo deja descansar.",
+      "clave": "descansar"
+    },
+    {
+      "texto": "Después, Elías camina cuarenta días y cuarenta noches hasta el monte Horeb. Y allí se mete en una cueva.",
+      "clave": "cueva"
+    },
+    {
+      "texto": "Y Dios le dice: «Sal fuera, y ponte en el monte delante de mí».",
+      "clave": "monte"
+    },
+    {
+      "texto": "Entonces pasa un viento tan fuerte que rompe las montañas y parte las rocas. Pero Dios no estaba en el viento.",
+      "clave": "viento"
+    },
+    {
+      "texto": "Después, un terremoto. Pero Dios no estaba en el terremoto.",
+      "clave": "terremoto"
+    },
+    {
+      "texto": "Después, un fuego. Pero Dios tampoco estaba en el fuego.",
+      "clave": "fuego"
+    },
+    {
+      "texto": "Y después del fuego… un silbo apacible y delicado.",
+      "clave": "silbo"
+    },
+    {
+      "texto": "Otras traducciones lo dicen así: un susurro. Una brisa suave. Casi un silencio.",
+      "clave": "susurro"
+    },
+    {
+      "texto": "Y cuando Elías lo escucha, se cubre la cara con su manto y sale a la entrada de la cueva.",
+      "clave": "manto"
+    },
+    {
+      "texto": "Elías esperaba a Dios en el estruendo. Y Dios llegó en lo más bajito.",
+      "clave": "bajito"
+    },
+    {
+      "texto": "Tal vez por eso no lo oyes. Porque estás esperando un trueno… y Él te está hablando en un susurro.",
+      "clave": "susurro"
+    },
+    {
+      "texto": "En un versículo que vuelves a leer. En alguien que te llama justo ese día. En el pan y el descanso que llegan cuando ya no puedes más.",
+      "clave": "descanso"
+    },
+    {
+      "texto": "Esta es, quizá, la historia que más se parece a la tuya.",
+      "clave": "tuya"
+    },
+    {
+      "texto": "En un pueblo llamado Betania vivían tres hermanos: Marta, María y Lázaro. Eran amigos muy cercanos de Jesús.",
+      "clave": "Betania"
+    },
+    {
+      "texto": "Un día, Lázaro se enferma. Gravemente.",
+      "clave": "enferma"
+    },
+    {
+      "texto": "Y las hermanas le mandan a Jesús un mensaje corto: «Señor, el que tú amas está enfermo».",
+      "clave": "amas"
+    },
+    {
+      "texto": "No le piden nada. Solo le recuerdan cuánto lo quiere. Ya está. Saben que va a venir.",
+      "clave": "quiere"
+    },
+    {
+      "texto": "El evangelio de Juan dice: «Jesús amaba a Marta, a su hermana y a Lázaro».",
+      "clave": "amaba"
+    },
+    {
+      "texto": "Y en la frase siguiente dice algo que no tiene sentido:",
+      "clave": "sentido"
+    },
+    {
+      "texto": "«Cuando oyó que estaba enfermo, se quedó dos días más en el lugar donde estaba».",
+      "clave": "días"
+    },
+    {
+      "texto": "Los amaba… y por eso esperó.",
+      "clave": "esperó"
+    },
+    {
+      "texto": "Imagina esos dos días en la casa de Betania. Mirando el camino. Cada ruido en la puerta.",
+      "clave": "camino"
+    },
+    {
+      "texto": "Y Jesús no llega. Y Lázaro muere.",
+      "clave": "muere"
+    },
+    {
+      "texto": "Cuando por fin Jesús aparece, Lázaro lleva cuatro días en el sepulcro.",
+      "clave": "cuatro"
+    },
+    {
+      "texto": "Marta sale a su encuentro y le dice lo que tú también le has dicho: «Señor, si hubieras estado aquí, mi hermano no habría muerto».",
+      "clave": "aquí"
+    },
+    {
+      "texto": "María le dice exactamente lo mismo, llorando a sus pies.",
+      "clave": "llorando"
+    },
+    {
+      "texto": "Y entonces ocurre algo que es, para mí, el versículo más corto y más grande de toda la Biblia.",
+      "clave": "corto"
+    },
+    {
+      "texto": "«Jesús lloró».",
+      "clave": "lloró"
+    },
+    {
+      "texto": "Él sabía lo que iba a hacer. Sabía que en unos minutos Lázaro iba a salir de esa tumba.",
+      "clave": "sabía"
+    },
+    {
+      "texto": "Y aun así, lloró con ellas.",
+      "clave": "lloró"
+    },
+    {
+      "texto": "Su silencio no era frialdad. Su silencio no era castigo. Le dolía lo mismo que a ellas.",
+      "clave": "dolía"
+    },
+    {
+      "texto": "Luego se pone frente a la tumba y grita: «¡Lázaro, ven fuera!»",
+      "clave": "fuera"
+    },
+    {
+      "texto": "Y el que estaba muerto, sale.",
+      "clave": "sale"
+    },
+    {
+      "texto": "Las hermanas pedían una curación. Dios les tenía preparada una resurrección.",
+      "clave": "resurrección"
+    },
+    {
+      "texto": "A veces el silencio de Dios es el espacio donde está preparando algo más grande que lo que tú le pediste.",
+      "clave": "preparando"
+    },
+    {
+      "texto": "Quizá piensas: eso era en tiempos de la Biblia. A la gente de hoy, Dios no la deja tan sola.",
+      "clave": "hoy"
+    },
+    {
+      "texto": "Déjame contarte de una mujer muy conocida del siglo veinte.",
+      "clave": "mujer"
+    },
+    {
+      "texto": "Una monja pequeña, con un sari blanco de bordes azules, que pasó su vida cuidando a los más pobres en Calcuta.",
+      "clave": "Calcuta"
+    },
+    {
+      "texto": "La conocemos como la Madre Teresa.",
+      "clave": "Teresa"
+    },
+    {
+      "texto": "Diez años después de su muerte, en dos mil siete, se publicaron sus cartas privadas.",
+      "clave": "cartas"
+    },
+    {
+      "texto": "Y el mundo descubrió algo que casi nadie sabía.",
+      "clave": "sabía"
+    },
+    {
+      "texto": "Durante cerca de cincuenta años, ella casi no sintió la presencia de Dios. Silencio. Oscuridad. Sequedad.",
+      "clave": "cincuenta"
+    },
+    {
+      "texto": "En una carta llega a escribir que sentía un dolor terrible, como si Dios no la quisiera.",
+      "clave": "dolor"
+    },
+    {
+      "texto": "Cincuenta años. Y en todo ese tiempo, no dejó de rezar. Ni un solo día dejó de servir.",
+      "clave": "servir"
+    },
+    {
+      "texto": "Con el tiempo, escribió que había aprendido a amar esa oscuridad. Porque en ella se sentía unida a Jesús en la cruz.",
+      "clave": "amar"
+    },
+    {
+      "texto": "En dos mil dieciséis, la Iglesia la proclamó santa.",
+      "clave": "santa"
+    },
+    {
+      "texto": "Una santa que vivió buena parte de su vida… en el silencio de Dios.",
+      "clave": "silencio"
+    },
+    {
+      "texto": "Y hay otro. Un escritor inglés, Clive Staples Lewis, el autor de Narnia.",
+      "clave": "Lewis"
+    },
+    {
+      "texto": "En mil novecientos sesenta murió su esposa, Joy. Él la amaba profundamente.",
+      "clave": "Joy"
+    },
+    {
+      "texto": "Y escribió un pequeño libro sobre su duelo, «Una pena observada».",
+      "clave": "pena"
+    },
+    {
+      "texto": "Ahí cuenta que, cuando más necesitaba a Dios, sintió que le cerraban una puerta en la cara. Oyó los cerrojos por dentro. Y después… silencio.",
+      "clave": "puerta"
+    },
+    {
+      "texto": "Pero el libro no termina así.",
+      "clave": "termina"
+    },
+    {
+      "texto": "Poco a poco, escribe que siente que esa puerta ya no está cerrada con cerrojo.",
+      "clave": "cerrojo"
+    },
+    {
+      "texto": "Y se pregunta si no fue su propia desesperación la que no le dejaba oír.",
+      "clave": "desesperación"
+    },
+    {
+      "texto": "Personas de una fe enorme pasaron por la misma noche que tú. No porque Dios las abandonara… sino porque la noche también es parte del camino.",
+      "clave": "noche"
+    },
+    {
+      "texto": "Entonces, ¿qué hacemos mientras dura el silencio?",
+      "clave": "hacemos"
+    },
+    {
+      "texto": "La Biblia no da una fórmula mágica. Pero sí deja algunas luces encendidas en el camino.",
+      "clave": "luces"
+    },
+    {
+      "texto": "La primera: dile la verdad.",
+      "clave": "verdad"
+    },
+    {
+      "texto": "Si estás enojado, díselo. Si estás cansado, díselo. Los salmos están llenos de gente que le habló así a Dios. Y Dios no se ofendió: los guardó en su libro.",
+      "clave": "díselo"
+    },
+    {
+      "texto": "La segunda: quédate quieto.",
+      "clave": "quieto"
+    },
+    {
+      "texto": "El Salmo cuarenta y seis dice: «Estad quietos, y conoced que yo soy Dios».",
+      "clave": "quietos"
+    },
+    {
+      "texto": "A veces el silencio de Dios es una invitación a dejar de correr para que, por fin, puedas escuchar.",
+      "clave": "escuchar"
+    },
+    {
+      "texto": "La tercera: espera.",
+      "clave": "espera"
+    },
+    {
+      "texto": "El libro de Lamentaciones, escrito sobre las ruinas de una ciudad destruida, dice: «Bueno es esperar en silencio la salvación del Señor».",
+      "clave": "esperar"
+    },
+    {
+      "texto": "Esperar no es no hacer nada. Es seguir caminando, aunque todavía no veas la orilla.",
+      "clave": "orilla"
+    },
+    {
+      "texto": "La cuarta: no camines solo.",
+      "clave": "solo"
+    },
+    {
+      "texto": "Elías tuvo un ángel con pan. Las hermanas de Betania se tenían la una a la otra.",
+      "clave": "pan"
+    },
+    {
+      "texto": "Busca a alguien con quien rezar. Y si la tormenta es muy oscura, busca también ayuda. Pedir ayuda no es falta de fe.",
+      "clave": "ayuda"
+    },
+    {
+      "texto": "Y la quinta, la más importante: recuerda la promesa.",
+      "clave": "promesa"
+    },
+    {
+      "texto": "Dios no prometió que no habría tormentas. Prometió otra cosa.",
+      "clave": "otra"
+    },
+    {
+      "texto": "En el libro de Isaías dice: «Cuando pases por las aguas, yo estaré contigo; y si por los ríos, no te anegarán».",
+      "clave": "contigo"
+    },
+    {
+      "texto": "Fíjate que no dice «si pasas». Dice «cuando pases». Y lo que promete es estar contigo.",
+      "clave": "cuando"
+    },
+    {
+      "texto": "Vuelve conmigo al mar una última vez.",
+      "clave": "mar"
+    },
+    {
+      "texto": "Otra noche, otra tormenta. Los discípulos reman contra el viento durante horas.",
+      "clave": "viento"
+    },
+    {
+      "texto": "Y Jesús no aparece hasta la cuarta vigilia de la noche. Entre las tres y las seis de la mañana. La hora más oscura.",
+      "clave": "vigilia"
+    },
+    {
+      "texto": "Llega caminando sobre el agua y les dice: «Tengan ánimo; soy yo, no tengan miedo».",
+      "clave": "ánimo"
+    },
+    {
+      "texto": "Pedro baja de la barca, camina hacia él… pero mira el viento, se asusta y empieza a hundirse.",
+      "clave": "hundirse"
+    },
+    {
+      "texto": "Solo alcanza a gritar tres palabras: «Señor, sálvame».",
+      "clave": "sálvame"
+    },
+    {
+      "texto": "Y el evangelio dice que al momento, Jesús extendió la mano y lo sujetó.",
+      "clave": "mano"
+    },
+    {
+      "texto": "Al momento.",
+      "clave": "momento"
+    },
+    {
+      "texto": "Puede que hoy estés en tu cuarta vigilia. En la hora más oscura de tu noche.",
+      "clave": "oscura"
+    },
+    {
+      "texto": "Puede que Dios esté callado. Pero callado no es lo mismo que ausente.",
+      "clave": "ausente"
+    },
+    {
+      "texto": "El que dormía en la barca, el que lloró en Betania, el que habló en un susurro… es el mismo que está contigo ahora.",
+      "clave": "contigo"
+    },
+    {
+      "texto": "Y su mano está más cerca de lo que crees.",
+      "clave": "cerca"
+    },
+    {
+      "texto": "Si este mensaje llegó a ti hoy, quizá no fue casualidad. Quizá fue ese susurro.",
+      "clave": "susurro"
+    },
+    {
+      "texto": "Escribe en los comentarios «Aquí estoy», para que otros que están en su tormenta sepan que no están solos. Y oremos los unos por los otros.",
+      "clave": "Aquí"
+    },
+    {
+      "texto": "Suscríbete a Tiempo para Dios y comparte este video con alguien que esté pasando por su noche.",
+      "clave": "comparte"
+    },
+    {
+      "texto": "Que Dios te guarde. Y recuerda: la tormenta pasa. Él se queda.",
+      "clave": "queda"
+    }
+  ],
+  "escenas": [
+    {
+      "nombre": "gancho",
+      "tomas": [
+        {
+          "desde": 0,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "elementos": []
+          }
+        }
+      ]
+    }
+  ],
+  "canal": "@tiempoparaDios",
+  "subtitulos": false,
+  "efectos": false,
+  "marcaAgua": {
+    "texto": "@tiempoparaDios",
+    "opacidad": 0.14
+  },
+  "capitulos": [
+    {
+      "nombre": "El gancho",
+      "desde": 1
+    },
+    {
+      "nombre": "1. El que dormía en la barca",
+      "desde": 13
+    },
+    {
+      "nombre": "2. Cuando hasta Jesús preguntó por qué",
+      "desde": 35
+    },
+    {
+      "nombre": "3. No estaba en el viento",
+      "desde": 56
+    },
+    {
+      "nombre": "4. Dos días de silencio",
+      "desde": 76
+    },
+    {
+      "nombre": "5. Los que también lo sintieron",
+      "desde": 99
+    },
+    {
+      "nombre": "6. Qué hacer mientras Dios calla",
+      "desde": 119
+    },
+    {
+      "nombre": "El cierre",
+      "desde": 136
+    }
+  ],
+  "voz": {
+    "id": "uwa7x2cEPjh6UUDdIkTj",
+    "nombre": "Philemon - Natural Storyteller",
+    "estabilidad": 0.5,
+    "estilo": 0.25,
+    "velocidad": 1.1
+  },
+  "pantallaFinal": 15
+}
