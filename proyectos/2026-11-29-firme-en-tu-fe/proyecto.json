@@ -1,0 +1,483 @@
+{
+  "titulo": "Firme en tu fe cuando tu entorno no la entiende",
+  "estilo": "2d",
+  "formato": "16:9",
+  "look": "relato",
+  "frases": [
+    {
+      "texto": "Te ha pasado. Inclinas la cabeza para bendecir la comida… y alguien en la mesa se ríe.",
+      "clave": "Inclinas"
+    },
+    {
+      "texto": "O dices que no a algo que todos hacen, y de pronto eres «el raro», «el santurrón», «el fanático».",
+      "clave": "santurrón"
+    },
+    {
+      "texto": "Y por dentro te preguntas: ¿vale la pena?",
+      "clave": "preguntas"
+    },
+    {
+      "texto": "¿No sería más fácil guardar la fe para el domingo, y ser como los demás el resto de la semana?",
+      "clave": "guardar"
+    },
+    {
+      "texto": "Hoy te voy a contar la historia de Mateo. Un estudiante de Medicina como tantos.",
+      "clave": "estudiante"
+    },
+    {
+      "texto": "Mateo es un personaje. Pero lo que vive le pasa a muchísima gente de verdad. Y al lado de su historia, vamos a abrir la Biblia en dos jóvenes que pasaron por lo mismo.",
+      "clave": "personaje"
+    },
+    {
+      "texto": "Al final te voy a dejar cinco claves sencillas para mantenerte firme, sin volverte duro, ni amargado, ni orgulloso.",
+      "clave": "mantenerte"
+    },
+    {
+      "texto": "Si estas historias te hacen bien, suscríbete a Dulce Patriarca. Es gratis, y nos ayuda a llegar a más personas.",
+      "clave": "suscríbete"
+    },
+    {
+      "texto": "Empecemos.",
+      "clave": "Empecemos"
+    },
+    {
+      "texto": "Mateo tenía dieciocho años cuando entró a la facultad de Medicina.",
+      "clave": "dieciocho"
+    },
+    {
+      "texto": "Venía de un pueblo pequeño. De una casa donde se rezaba antes de comer y antes de salir.",
+      "clave": "pequeño"
+    },
+    {
+      "texto": "Su abuela, al despedirlo en la terminal de buses, le hizo la señal de la cruz en la frente.",
+      "clave": "despedirlo"
+    },
+    {
+      "texto": "Y le dijo una sola cosa: «No te avergüences de quién eres, mijo».",
+      "clave": "avergüences"
+    },
+    {
+      "texto": "Y llegó el primer examen de Anatomía.",
+      "clave": "Anatomía"
+    },
+    {
+      "texto": "Mateo se sentó, respiró hondo… y se persignó. Como lo había hecho toda la vida.",
+      "clave": "persignó"
+    },
+    {
+      "texto": "Detrás de él, alguien soltó una risa.",
+      "clave": "alguien"
+    },
+    {
+      "texto": "«¿Y eso qué? ¿Le vas a pedir las respuestas a un santo?»",
+      "clave": "respuestas"
+    },
+    {
+      "texto": "Mateo sintió la cara caliente. Bajó la mirada y empezó el examen.",
+      "clave": "caliente"
+    },
+    {
+      "texto": "Esa noche, en su cuartito, no podía dormir.",
+      "clave": "cuartito"
+    },
+    {
+      "texto": "No era la burla en sí. Era la pregunta que le dejó: ¿y si mi fe aquí no cabe?",
+      "clave": "pregunta"
+    },
+    {
+      "texto": "¿Y si para ser un buen médico tengo que dejar de ser el muchacho que crió mi abuela?",
+      "clave": "muchacho"
+    },
+    {
+      "texto": "Hace unos dos mil seiscientos años, un muchacho judío llamado Daniel fue llevado lejos de su tierra.",
+      "clave": "seiscientos"
+    },
+    {
+      "texto": "Jerusalén había caído, y el rey de Babilonia se llevó a varios jóvenes de familias importantes.",
+      "clave": "importantes"
+    },
+    {
+      "texto": "¿Y sabes para qué? Para educarlos. Lo cuenta el primer capítulo del libro de Daniel.",
+      "clave": "educarlos"
+    },
+    {
+      "texto": "Tres años de estudio en la lengua y las letras de los caldeos. Algo así como la universidad del imperio.",
+      "clave": "universidad"
+    },
+    {
+      "texto": "Les cambiaron hasta el nombre, y les servían comida de la mesa del rey.",
+      "clave": "cambiaron"
+    },
+    {
+      "texto": "Era como decirles: olvídense de dónde vienen. Ahora son de aquí.",
+      "clave": "olvídense"
+    },
+    {
+      "texto": "Y la Biblia dice algo precioso: Daniel «propuso en su corazón» no contaminarse.",
+      "clave": "contaminarse"
+    },
+    {
+      "texto": "Fíjate en el orden. Primero lo decidió por dentro. Después lo vivió por fuera.",
+      "clave": "Primero"
+    },
+    {
+      "texto": "Pero no armó un escándalo. Habló con respeto con el encargado, y le propuso una prueba: diez días comiendo legumbres y tomando agua.",
+      "clave": "escándalo"
+    },
+    {
+      "texto": "A los diez días, Daniel y sus tres amigos se veían más sanos que todos los demás.",
+      "clave": "Daniel"
+    },
+    {
+      "texto": "Y cuando terminaron los estudios, el rey los encontró diez veces mejores que todos los sabios de su reino.",
+      "clave": "terminaron"
+    },
+    {
+      "texto": "Daniel no fue firme a pesar de estudiar. Fue firme mientras estudiaba. Y estudió mejor que nadie.",
+      "clave": "estudiaba"
+    },
+    {
+      "texto": "Esa es la primera lección: la fe no te pide que seas menos excelente. Te pide que seas excelente de otra manera.",
+      "clave": "excelente"
+    },
+    {
+      "texto": "Volvamos con Mateo. Pasaron los meses, y las burlas se volvieron costumbre.",
+      "clave": "volvieron"
+    },
+    {
+      "texto": "Le decían «el padrecito». Le mandaban stickers de santos al grupo del curso.",
+      "clave": "padrecito"
+    },
+    {
+      "texto": "Él aprendió a sonreír y a seguir. Pero un viernes en la noche llegó una prueba distinta.",
+      "clave": "aprendió"
+    },
+    {
+      "texto": "Faltaban dos días para el parcial más difícil del semestre. Farmacología.",
+      "clave": "Farmacología"
+    },
+    {
+      "texto": "Y en el grupo de WhatsApp apareció un archivo. Las preguntas del examen. Filtradas.",
+      "clave": "preguntas"
+    },
+    {
+      "texto": "En minutos, todos lo habían descargado. Todos.",
+      "clave": "descargado"
+    },
+    {
+      "texto": "Un compañero le escribió en privado: «Ábrelo, Mateo. Nadie se va a enterar. Todos lo tienen».",
+      "clave": "compañero"
+    },
+    {
+      "texto": "Mateo se quedó mirando el celular un buen rato.",
+      "clave": "mirando"
+    },
+    {
+      "texto": "Necesitaba esa nota. Su familia hacía sacrificios enormes para pagarle la carrera.",
+      "clave": "sacrificios"
+    },
+    {
+      "texto": "Y ahí, esa noche, se acordó de otro joven de la Biblia: José.",
+      "clave": "acordó"
+    },
+    {
+      "texto": "José era esclavo en Egipto, en la casa de un hombre llamado Potifar.",
+      "clave": "esclavo"
+    },
+    {
+      "texto": "Y la mujer de Potifar lo buscaba, día tras día, para que se acostara con ella.",
+      "clave": "acostara"
+    },
+    {
+      "texto": "Un día en que no había nadie más en la casa, ella lo agarró de la ropa.",
+      "clave": "agarró"
+    },
+    {
+      "texto": "Y José le respondió con una frase que está en el capítulo treinta y nueve del Génesis:",
+      "clave": "respondió"
+    },
+    {
+      "texto": "«¿Cómo, pues, haría yo este grande mal, y pecaría contra Dios?»",
+      "clave": "pecaría"
+    },
+    {
+      "texto": "¿Te das cuenta? José no dijo «me pueden descubrir». Dijo «sería pecar contra Dios».",
+      "clave": "descubrir"
+    },
+    {
+      "texto": "La integridad no es lo que haces cuando te miran. Es lo que haces cuando solo Dios te mira.",
+      "clave": "integridad"
+    },
+    {
+      "texto": "José salió corriendo. Y por hacer lo correcto, lo acusaron falsamente, y terminó en la cárcel.",
+      "clave": "falsamente"
+    },
+    {
+      "texto": "Ser fiel no siempre te sale bien de inmediato. A veces cuesta. A José le costó años.",
+      "clave": "inmediato"
+    },
+    {
+      "texto": "Pero la Biblia repite que Dios estaba con él, incluso en la cárcel. Y de esa cárcel salió para gobernar Egipto.",
+      "clave": "gobernar"
+    },
+    {
+      "texto": "Mateo borró el archivo sin abrirlo. Y estudió hasta las tres de la mañana, el sábado y el domingo.",
+      "clave": "archivo"
+    },
+    {
+      "texto": "El lunes, el examen fue exactamente el que se había filtrado.",
+      "clave": "exactamente"
+    },
+    {
+      "texto": "Cuando llegaron las notas, casi todo el curso tenía notas altísimas.",
+      "clave": "altísimas"
+    },
+    {
+      "texto": "Mateo sacó una nota normal. Aprobó, pero raspando.",
+      "clave": "raspando"
+    },
+    {
+      "texto": "Y alguien le dijo, riéndose: «¿Ves? Tu santo no te ayudó mucho».",
+      "clave": "riéndose"
+    },
+    {
+      "texto": "Esa semana fue de las más solitarias de su vida.",
+      "clave": "solitarias"
+    },
+    {
+      "texto": "Llamó a su abuela. No le contó todo. Solo le dijo que estaba cansado.",
+      "clave": "cansado"
+    },
+    {
+      "texto": "Ella le dijo algo que él anotó en su cuaderno: «Mijo, Dios no te pidió que ganes todas. Te pidió que no te pierdas tú».",
+      "clave": "cuaderno"
+    },
+    {
+      "texto": "¿Sabes que Daniel también tuvo que volver a elegir, ya de viejo?",
+      "clave": "también"
+    },
+    {
+      "texto": "Sus enemigos lograron que el rey firmara una ley: durante treinta días, nadie podía orarle a nadie más que al rey.",
+      "clave": "enemigos"
+    },
+    {
+      "texto": "¿Y qué hizo Daniel? Abrió sus ventanas hacia Jerusalén, y oró tres veces al día. Como siempre. No para provocar: simplemente no dejó de ser quien era.",
+      "clave": "simplemente"
+    },
+    {
+      "texto": "Lo echaron al foso de los leones. Y a la mañana siguiente, Daniel seguía vivo.",
+      "clave": "siguiente"
+    },
+    {
+      "texto": "Jesús lo había avisado: «Bienaventurados sois cuando por mi causa os vituperen».",
+      "clave": "Bienaventurados"
+    },
+    {
+      "texto": "Fíjate que no dijo «si». Dijo «cuando». Y añadió que así trataron antes a los profetas.",
+      "clave": "trataron"
+    },
+    {
+      "texto": "Así que, si hoy te sientes raro por tu fe, no estás fallando. Estás en muy buena compañía.",
+      "clave": "fallando"
+    },
+    {
+      "texto": "Pasaron dos años. Mateo ya hacía sus prácticas en el hospital.",
+      "clave": "prácticas"
+    },
+    {
+      "texto": "Y el compañero que más se burlaba de él, el del comentario del santo, se llamaba Julián.",
+      "clave": "comentario"
+    },
+    {
+      "texto": "Una madrugada, en plena guardia, Mateo lo encontró sentado en el pasillo de urgencias.",
+      "clave": "madrugada"
+    },
+    {
+      "texto": "Solo. Con la cabeza entre las manos.",
+      "clave": "cabeza"
+    },
+    {
+      "texto": "Su papá había llegado en ambulancia. Un infarto. Estaba en cuidados intensivos.",
+      "clave": "ambulancia"
+    },
+    {
+      "texto": "Mateo se sentó a su lado sin decir nada. Le trajo un café. Y Julián, sin mirarlo, le preguntó en voz bajita:",
+      "clave": "preguntó"
+    },
+    {
+      "texto": "«Mateo… ¿tú todavía rezas?»",
+      "clave": "todavía"
+    },
+    {
+      "texto": "«Sí», le dijo Mateo.",
+      "clave": "Mateo"
+    },
+    {
+      "texto": "«¿Puedes rezar por mi papá? Yo ya no sé cómo».",
+      "clave": "Puedes"
+    },
+    {
+      "texto": "Y ahí, en un pasillo de hospital, a las tres de la mañana, los dos inclinaron la cabeza. El mismo gesto del que Julián se había reído.",
+      "clave": "inclinaron"
+    },
+    {
+      "texto": "El papá de Julián se fue recuperando, poco a poco. Pero lo más importante es lo que Julián le dijo una semana después:",
+      "clave": "recuperando"
+    },
+    {
+      "texto": "«Siempre me burlé de ti. Pero cuando todo se me vino abajo, tú fuiste el primero en quien pensé».",
+      "clave": "Siempre"
+    },
+    {
+      "texto": "Esa es la paradoja. El mundo se burla de la fe… hasta el día en que necesita a alguien que la tenga.",
+      "clave": "paradoja"
+    },
+    {
+      "texto": "Jesús lo dijo así: «Así alumbre vuestra luz delante de los hombres, para que vean vuestras buenas obras».",
+      "clave": "vuestras"
+    },
+    {
+      "texto": "No dijo que discutiéramos mejor. Dijo que vieran. La luz no hace ruido. Pero en la oscuridad, todos la buscan.",
+      "clave": "discutiéramos"
+    },
+    {
+      "texto": "Entonces, ¿cómo te mantienes firme cuando tu entorno no entiende tu fe? Aquí van cinco claves.",
+      "clave": "mantienes"
+    },
+    {
+      "texto": "Primera: decide por dentro antes de que llegue la prueba. Como Daniel, propón en tu corazón. No a las once de la noche con el celular en la mano.",
+      "clave": "Primera"
+    },
+    {
+      "texto": "Segunda: sé excelente. Tu fe nunca es excusa para hacer las cosas a medias.",
+      "clave": "excelente"
+    },
+    {
+      "texto": "San Pablo lo escribió así: todo lo que hagan, háganlo de corazón, como para el Señor. El mejor argumento de tu fe es un trabajo bien hecho.",
+      "clave": "argumento"
+    },
+    {
+      "texto": "Tercera: responde con mansedumbre, no con orgullo.",
+      "clave": "mansedumbre"
+    },
+    {
+      "texto": "San Pedro escribió que estemos siempre listos para explicar nuestra esperanza… pero «con mansedumbre y reverencia».",
+      "clave": "mansedumbre"
+    },
+    {
+      "texto": "Firme no es duro, ni creerte mejor que los demás. Daniel fue respetuoso hasta con el rey que lo tenía cautivo.",
+      "clave": "respetuoso"
+    },
+    {
+      "texto": "Cuarta: no camines solo. Daniel tenía a sus tres amigos. Mateo tenía a su abuela. Busca a alguien con quien orar, aunque sea una sola persona.",
+      "clave": "camines"
+    },
+    {
+      "texto": "Y quinta: acepta que a veces te va a costar.",
+      "clave": "quinta"
+    },
+    {
+      "texto": "José fue a la cárcel por hacer lo correcto. Mateo sacó una nota más baja.",
+      "clave": "correcto"
+    },
+    {
+      "texto": "Ser fiel no siempre te hace ganar hoy. Pero nunca te hace perderte a ti mismo.",
+      "clave": "perderte"
+    },
+    {
+      "texto": "Hoy Mateo es médico. Y antes de cada turno, todavía se persigna. Ya nadie se ríe. Y si alguien lo hace, ya no le importa.",
+      "clave": "persigna"
+    },
+    {
+      "texto": "Porque aprendió lo que le dijo su abuela en aquella terminal: no te avergüences de quién eres.",
+      "clave": "avergüences"
+    },
+    {
+      "texto": "San Pablo lo dijo con otras palabras: «No me avergüenzo del evangelio».",
+      "clave": "avergüenzo"
+    },
+    {
+      "texto": "Si hoy tu fe no se entiende en tu trabajo, en tu universidad o en tu familia: no estás solo. Y no eres el primero.",
+      "clave": "universidad"
+    },
+    {
+      "texto": "Haz lo correcto aunque nadie mire. Sé amable aunque se burlen. Y deja que tu luz hable por ti.",
+      "clave": "correcto"
+    },
+    {
+      "texto": "Cuéntame en los comentarios: ¿alguna vez se burlaron de ti por tu fe? ¿Qué hiciste? Tu historia le puede dar fuerza a alguien que hoy la necesita.",
+      "clave": "comentarios"
+    },
+    {
+      "texto": "Y si esta historia te tocó el corazón, suscríbete a Dulce Patriarca, y compártela con alguien que necesite oírla hoy.",
+      "clave": "suscríbete"
+    },
+    {
+      "texto": "Que Dios te bendiga. Nos vemos en la próxima historia.",
+      "clave": "historia"
+    }
+  ],
+  "canal": "@dulcepatriarca",
+  "subtitulos": false,
+  "portada": false,
+  "marcaAgua": {
+    "texto": "@dulcepatriarca",
+    "opacidad": 0.14
+  },
+  "capitulos": [
+    {
+      "nombre": "El gancho",
+      "desde": 1
+    },
+    {
+      "nombre": "1. El primer examen",
+      "desde": 10
+    },
+    {
+      "nombre": "2. Un estudiante en Babilonia",
+      "desde": 22
+    },
+    {
+      "nombre": "3. La prueba que nadie ve",
+      "desde": 35
+    },
+    {
+      "nombre": "4. El precio de no ser como los demás",
+      "desde": 56
+    },
+    {
+      "nombre": "5. La noche del hospital",
+      "desde": 70
+    },
+    {
+      "nombre": "6. Cinco claves para mantenerte firme",
+      "desde": 85
+    },
+    {
+      "nombre": "El cierre",
+      "desde": 96
+    }
+  ],
+  "voz": {
+    "id": "uwa7x2cEPjh6UUDdIkTj",
+    "nombre": "Philemon - Natural Storyteller",
+    "estabilidad": 0.5,
+    "estilo": 0.25,
+    "velocidad": 1.1
+  },
+  "pantallaFinal": 15,
+  "escenas": [
+    {
+      "nombre": "gancho",
+      "tomas": [
+        {
+          "desde": 0,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "elementos": []
+          }
+        }
+      ]
+    }
+  ]
+}
