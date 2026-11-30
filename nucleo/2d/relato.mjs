@@ -204,8 +204,63 @@ export const FONDOS_RELATO = {
       + `<path d="M -20 ${n1(suelo + H * 0.12)} Q ${n1(W * 0.35)} ${n1(suelo + H * 0.06)} ${n1(W * 0.68)} ${n1(suelo + H * 0.03)}" stroke="#d9cf9a" stroke-width="4" stroke-dasharray="30 26" fill="none" opacity="0.7"/>`
       + `<path d="M ${n1(W * 0.7)} ${n1(suelo)} L ${n1(W * 0.74)} ${H} L ${W + 20} ${H} L ${W + 20} ${n1(suelo + H * 0.02)} Z" fill="#05060e"/>`;
   },
+  // la tormenta en el mar de noche: nubes, lluvia, relámpagos y olas grandes. calma 0-1 (se anima: el mar se aquieta,
+  // se va la lluvia y sale la luna), rayos 0-1 (cuántos relámpagos), suelo (la línea del mar)
+  "relato-tormenta": ({ t = 0, suelo = ALTO * 0.58, calma = 0, rayos = 1 }) => {
+    const W = ANCHO, H = ALTO, k = 1 - lim(calma), r = azar(41);
+    // relámpago: destellos breves cada pocos segundos (siempre los mismos para el mismo t)
+    const ciclo = (t * 0.45) % 1, flash = k * lim(rayos) * (ciclo < 0.05 ? 1 - ciclo / 0.05 : ciclo > 0.12 && ciclo < 0.15 ? 0.6 : 0);
+    const nubes = Array.from({ length: 16 }, () => luz(r() * W, r() * suelo * 0.75, 120 + r() * 200, ["#1a1d30", "#2a2e48", "#11131f"][Math.floor(r() * 3)], 0.85 * k + 0.15)).join("");
+    const rayo = flash > 0.3 ? (() => { const x0 = W * (0.25 + ((Math.floor(t * 0.45) * 0.37) % 0.5)); let d = `M ${n1(x0)} 0`, x = x0, y = 0; const rr = azar(Math.floor(t * 0.45) + 3);
+      while (y < suelo * 0.9) { x += (rr() - 0.5) * 90; y += 40 + rr() * 50; d += ` L ${n1(x)} ${n1(y)}`; }
+      return `<path d="${d}" stroke="#f4f2ff" stroke-width="5" fill="none" opacity="${n1(flash)}"/><path d="${d}" stroke="#b8c4ff" stroke-width="16" fill="none" opacity="${n1(flash * 0.35)}" style="filter:blur(6px)"/>`; })() : "";
+    const amp = 18 + 70 * k, alto = (x, j) => suelo + j * (H - suelo) * 0.2 + Math.sin(x * 0.006 + t * (0.9 + j * 0.25) + j * 1.7) * amp * (0.6 + j * 0.25) + Math.sin(x * 0.021 - t * 1.6 + j) * amp * 0.22;
+    const ola = (j, c) => { let d = `M -20 ${H}`; for (let x = -20; x <= W + 40; x += 30) d += ` L ${x} ${n1(alto(x, j))}`; return `<path d="${d} L ${W + 20} ${H} Z" fill="${c}"/>`; };
+    const espuma = (j) => Array.from({ length: 10 }, (_, i) => { const x = ((i * 211 + t * 60 * (1 + j * 0.3)) % (W + 200)) - 100;
+      return `<ellipse cx="${n1(x)}" cy="${n1(alto(x, j) + 4)}" rx="${n1(30 + i * 3)}" ry="5" fill="#dfe8f2" opacity="${n1(0.5 * k)}"/>`; }).join("");
+    const lluvia = Array.from({ length: Math.round(140 * k) }, () => { const x = (r() * W + t * 260) % W, y = (r() * H + t * 1400 * (0.8 + r() * 0.4)) % H;
+      return `<path d="M ${n1(x)} ${n1(y)} l -18 46" stroke="#c8d4ee" stroke-width="2" opacity="${n1(0.35 + r() * 0.25)}"/>`; }).join("");
+    const luna = 1 - k;
+    return cielo("rTm", [[0, tono("#0a0c1a", 1 + 0.25 * luna)], [0.6, tono("#1c2038", 1 + 0.3 * luna)], [1, "#2a3050"]])
+      + (luna > 0 ? estrellas(Math.round(90 * area() * luna), suelo * 0.8, 23) + `<circle cx="${n1(W * 0.78)}" cy="${n1(H * 0.16)}" r="${n1(Math.min(W, H) * 0.05)}" fill="#efeadc" opacity="${n1(luna)}"/>` + luz(W * 0.78, H * 0.16, Math.min(W, H) * 0.14, "#c8d0ff", 0.35 * luna) : "")
+      + nubes + `<rect width="${W}" height="${H}" fill="#cfd8ff" opacity="${n1(flash * 0.35)}"/>` + rayo
+      + ola(0, "#1a2a48") + espuma(0) + ola(1, "#142240") + espuma(1) + ola(2, "#0e1a34") + ola(3, "#0a1428") + lluvia;
+  },
+  // la cueva de Elías: roca oscura alrededor de una boca por la que se ve el monte y el cielo. luz 0-1 (una luz suave
+  // y cálida entra por la boca: el «silbo apacible»), cielo noche|alba
+  "relato-cueva": ({ t = 0, luz: L = 0, cielo: c = "noche" }) => {
+    const W = ANCHO, H = ALTO, r = azar(17), bx = W / 2, bw = Math.min(W * 0.46, H * 0.8), bh = H * 0.62, by = H * 0.14;
+    let d = ""; const n = 22; for (let i = 0; i <= n; i++) { const a = Math.PI + (i / n) * Math.PI, rr = 1 + (r() - 0.5) * 0.12; d += `${i ? "L" : "M"} ${n1(bx + Math.cos(a) * bw / 2 * rr)} ${n1(by + bh * 0.55 + Math.sin(a) * bh * 0.55 * rr)} `; }
+    d += `L ${n1(bx + bw / 2 + 30)} ${n1(H * 0.86)} L ${n1(bx - bw / 2 - 30)} ${n1(H * 0.86)} Z`;
+    const noche = c !== "alba", sky = noche ? [[0, "#0b1030"], [1, "#2e3366"]] : [[0, "#2a3266"], [0.6, "#c0708a"], [1, "#f4c49a"]];
+    const rocas = Array.from({ length: 30 }, () => luz(r() * W, r() * H, 80 + r() * 160, ["#2a2420", "#1a1512", "#3a3028"][Math.floor(r() * 3)], 0.7)).join("");
+    return `<defs>${lin("rCuC", sky)}<clipPath id="rCuB"><path d="${d}"/></clipPath>${TEXTURA}</defs><rect width="${W}" height="${H}" fill="#18130f"/>${rocas}
+      <g clip-path="url(#rCuB)"><rect width="${W}" height="${H}" fill="url(#rCuC)"/>${noche ? estrellas(80, H * 0.6, 12, t, true) : ""}
+        <path d="M ${n1(bx - bw)} ${n1(H * 0.7)} L ${n1(bx - bw * 0.2)} ${n1(H * 0.42)} L ${n1(bx + bw * 0.1)} ${n1(H * 0.55)} L ${n1(bx + bw * 0.35)} ${n1(H * 0.38)} L ${n1(bx + bw)} ${n1(H * 0.7)} L ${n1(bx + bw)} ${H} L ${n1(bx - bw)} ${H} Z" fill="${noche ? "#1e2040" : "#6a4a5a"}"/>
+        ${L > 0 ? luz(bx, H * 0.62, bw * 0.45 * lim(L), "#ffd890", 0.4 * lim(L)) : ""}</g>
+      <path d="${d}" fill="none" stroke="#0c0907" stroke-width="18" opacity="0.8"/><rect width="${W}" height="${H}" fill="url(#texRel)" opacity="0.08"/>
+      <defs>${lin("rCuS", [[0, "#2a221c"], [1, "#0e0b08"]])}</defs><rect y="${n1(H * 0.84)}" width="${W}" height="${n1(H * 0.16)}" fill="url(#rCuS)"/>
+      ${L > 0 ? `<path d="M ${n1(bx - bw * 0.3)} ${n1(H * 0.84)} L ${n1(bx + bw * 0.3)} ${n1(H * 0.84)} L ${n1(bx + bw * 0.6)} ${H} L ${n1(bx - bw * 0.6)} ${H} Z" fill="#ffe0a0" opacity="${n1(0.12 * lim(L))}" style="filter:blur(20px)"/>` : ""}`;
+  },
+  // el Calvario a mediodía oscurecido: cielo pardo y apagado, el monte con sus cruces (cruces 1|3) y la muralla lejos
+  "relato-calvario": ({ t = 0, cruces = 3 }) => {
+    const W = ANCHO, H = ALTO, s = Math.min(W, H) / 1080;
+    const cr = (x, y, k) => `<path d="M ${n1(x - 9 * k)} ${n1(y)} v ${n1(-230 * k)} h ${n1(18 * k)} v ${n1(230 * k)} Z M ${n1(x - 70 * k)} ${n1(y - 180 * k)} h ${n1(140 * k)} v ${n1(16 * k)} h ${n1(-140 * k)} Z" fill="#120a08"/>`;
+    const lista = cruces === 1 ? [[0.5, 1.15]] : [[0.36, 0.85], [0.5, 1.15], [0.64, 0.85]];
+    return cielo("rCv2", [[0, "#120a0c"], [0.55, "#3a1c14"], [1, "#6a3a1e"]]) + luz(W * 0.5, H * 0.32, Math.min(W, H) * 0.25, "#a0502a", 0.35 + 0.04 * Math.sin(t))
+      + `<path d="M -20 ${n1(H * 0.74)} h ${n1(W * 0.25)} v ${n1(-H * 0.05)} h 40 v ${n1(H * 0.05)} h ${n1(W * 0.2)} v ${n1(-H * 0.04)} h 30 v ${n1(H * 0.04)} L ${W + 20} ${n1(H * 0.74)} V ${H} H -20 Z" fill="#2a160e"/>`
+      + `<path d="M -20 ${H} L -20 ${n1(H * 0.86)} Q ${n1(W * 0.3)} ${n1(H * 0.8)} ${n1(W * 0.5)} ${n1(H * 0.62)} Q ${n1(W * 0.7)} ${n1(H * 0.8)} ${W + 20} ${n1(H * 0.86)} L ${W + 20} ${H} Z" fill="#1a0e0a"/>`
+      + lista.map(([fx, k]) => cr(W * fx, H * (fx === 0.5 ? 0.64 : 0.7), k * s)).join("");
+  },
+  // el desierto con el sol bajo (Elías huyendo): dunas en capas
+  "relato-desierto": ({ suelo = ALTO * 0.66 }) => {
+    const W = ANCHO, H = ALTO, duna = (y, c, a, f) => `<path d="M -20 ${n1(y)} Q ${n1(W * 0.25)} ${n1(y - a)} ${n1(W * 0.5)} ${n1(y - a * f)} T ${W + 20} ${n1(y - a * 0.4)} L ${W + 20} ${H} L -20 ${H} Z" fill="${c}"/>`;
+    return cielo("rDs", [[0, "#3a4a7a"], [0.5, "#d08a5a"], [1, "#f6d29a"]]) + luz(W * 0.7, suelo - H * 0.12, Math.min(W, H) * 0.12, "#fff0c0", 0.9)
+      + `<circle cx="${n1(W * 0.7)}" cy="${n1(suelo - H * 0.12)}" r="${n1(Math.min(W, H) * 0.06)}" fill="#fff4d6"/>`
+      + duna(suelo - H * 0.04, "#c88a52", H * 0.08, 0.3) + duna(suelo + H * 0.04, "#b0703e", H * 0.06, 0.7) + duna(suelo + H * 0.14, "#8a5430", H * 0.05, 0.2);
+  },
 };
-export const VIVOS_RELATO = new Set(["relato-sagrado", "relato-mar", "relato-casa", "relato-callejon", "relato-fuego"]);
+export const VIVOS_RELATO = new Set(["relato-sagrado", "relato-mar", "relato-casa", "relato-callejon", "relato-fuego", "relato-tormenta", "relato-cueva", "relato-calvario"]);
 
 // ================================================================== PIEZAS
 // Cada una en coordenadas locales, centrada en (0, 0), unos 400 px de alto a escala 1 (salvo las grandes, que lo
@@ -238,6 +293,10 @@ const VESTUARIOS = {
   nina: { tunica: ["#d0704e", "#7a3a26"], manga: "#bf6446", velo: "#e2d4b4", veloBorde: "#8a6a3e", nino: true },
   angel: { tunica: ["#ffffff", "#d9e2ee"], manga: "#f2f5fa", pelo: "#e7c35c", alas: true, aureola: true, brilla: true },
   virgen: { tunica: ["#ffffff", "#dfe8f3"], manga: "#f6f9fc", velo: "#f3f7fc", veloBorde: "#e8c25a", brilla: true },
+  sari: { tunica: ["#fbfbf6", "#d6dbe4"], manga: "#f4f5f1", velo: "#f7f8f4", veloBorde: "#2f5fb8", cinto: "#2f5fb8" },
+  profeta: { tunica: ["#a8844e", "#5e4222"], manga: "#97753f", pelo: "#8a8a8a", barba: "gris", cinto: "#3a2414" },
+  escritor: { tunica: ["#7a6650", "#3e3022"], manga: "#6a5844", pelo: "#9a9a94", cinto: "#2a2018" },
+  pescador: { tunica: ["#6f8fb8", "#3a5478"], manga: "#6383ac", pelo: "#3a2416", barba: "oscura", cinto: "#4a2c18" },
   jesus: { tunica: ["#fbf8f1", "#d6cebf"], manga: "#f1ece2", pelo: "#6a4428", largo: true, barba: "castaña", brilla: true, rayos: true },
 };
 const PIEL = ["#f6cfa8", "#d99a70"];
@@ -347,6 +406,7 @@ export const PIEZAS_RELATO = {
     if (o.color) v.tunica = [tono(o.color, 1.15), tono(o.color, 0.7)];
     if (o.pelo) v.pelo = o.pelo;
     if (o.capucha === false) delete v.capucha;
+    if (o.rayos === false) delete v.rayos;
     const sil = v.silueta, tun = sil ? ["#4a2a5e", "#22102c"] : v.tunica, borde = sil ? "#140818" : tono(tun[1], 0.55);
     const manga = sil ? "#3a1f4a" : v.manga || tun[0], piel = sil ? ["#3a1f4a", "#22102c"] : PIEL, pose = o.pose || "quieta";
     const barba = o.barba ?? v.barba ?? "no", cara = o.cara || (o.ojos === "abiertos" ? "atenta" : "serena"), K = v.nino ? 0.72 : 1;
@@ -571,6 +631,53 @@ export const PIEZAS_RELATO = {
       ${luz(0, -60, 220 * br, oro ? "#ffd66a" : "#ffc27a", 0.5 * br)}<path d="${d}" fill="url(#${id})"/>
       ${oro ? [[-0, -200], [100, -80], [-100, -80], [0, 190]].map(([x, y], i) => `<circle cx="${x}" cy="${y}" r="16" fill="${["#c42a2a", "#2a6ac4", "#2a9a5a", "#c42a2a"][i]}"/>`).join("") : `<path d="M -20 -200 v 380 M 14 -180 v 360" stroke="#3a200e" stroke-width="3" opacity="0.4"/>`}`;
   },
+  barca(o) { // la barca de pescadores (≈ 950 de ancho): balanceo (grados), gente [colores de túnica], dormido (Jesús en la popa), vela false, t
+    const t = o.t || 0, LN = TINTA_R, id = uid("bc"), B = o.balanceo ?? 6, bal = B * Math.sin(t * 1.3), sube = B * 2.2 * Math.sin(t * 1.3 + 1);
+    const gente = (o.gente || ["#7f9fcc", "#b07a4a", "#6a8a5a", "#a05a5a", "#8a7ab0"]).map((c, i, a) => { const x = -300 + (i * 480) / Math.max(1, a.length - 1), y = -50 - (i % 2) * 10, mira = Math.sin(t * 2 + i) * 6;
+      const cara = o.miedo ? `<circle cx="-10" cy="-48" r="5" fill="${LN}"/><circle cx="10" cy="-48" r="5" fill="${LN}"/><ellipse cx="0" cy="-28" rx="6" ry="8" fill="#5a1e1e"/>` : `<circle cx="-10" cy="-48" r="4" fill="${LN}"/><circle cx="10" cy="-48" r="4" fill="${LN}"/><path d="M -7 -30 q 7 5 14 0" stroke="${LN}" stroke-width="3" fill="none"/>`;
+      return `<g transform="translate(${n1(x)} ${n1(y)}) rotate(${n1(mira)})"><path d="M -42 70 Q -40 -10 0 -16 Q 40 -10 42 70 Z" fill="${c}" stroke="${LN}" stroke-width="4"/><circle cx="0" cy="-46" r="30" fill="${PIEL[0]}" stroke="${LN}" stroke-width="4"/>
+        <path d="M -30 -50 Q -28 -82 0 -80 Q 28 -82 30 -50 Q 20 -64 0 -64 Q -20 -64 -30 -50 Z" fill="#3a2416"/>${cara}</g>`; }).join("");
+    const dormido = o.dormido ? `<g transform="translate(330 -34)">${luz(20, -20, 110, "#fff1c4", 0.4)}<ellipse cx="44" cy="-8" rx="46" ry="22" fill="#c8a878" stroke="${LN}" stroke-width="4"/><path d="M -130 22 Q -120 -30 10 -26 Q 34 -20 34 12 Z" fill="#f6f2e8" stroke="${LN}" stroke-width="4"/>
+      <circle cx="44" cy="-34" r="28" fill="${PIEL[0]}" stroke="${LN}" stroke-width="4"/><path d="M 18 -46 Q 40 -74 72 -46 Q 68 -20 74 -6 Q 56 -30 30 -40 Z" fill="#6a4428" stroke="${LN}" stroke-width="3"/>
+      <path d="M 28 -36 q 7 6 14 0" stroke="${LN}" stroke-width="3" fill="none"/></g>` : "";
+    return `<g transform="translate(0 ${n1(sube)}) rotate(${n1(bal)})"><defs>${lin(id, [[0, "#8a5a32"], [1, "#4a2a14"]])}${TEXTURA}</defs>
+      <path d="M -20 -40 V -380" stroke="#5a3a1e" stroke-width="16"/>${o.vela === false ? "" : `<path d="M -20 -360 L 170 -330 L -20 -100 Z" fill="#e6dcc4" stroke="${LN}" stroke-width="4"/>`}
+      ${gente}${dormido}
+      <path d="M -480 -40 Q -440 90 -300 110 L 320 110 Q 460 80 490 -60 Q 0 -10 -480 -40 Z" fill="url(#${id})" stroke="${LN}" stroke-width="5"/>
+      <path d="M -480 -40 Q -440 90 -300 110 L 320 110 Q 460 80 490 -60 Q 0 -10 -480 -40 Z" fill="url(#texRel)" opacity="0.15"/>
+      <path d="M -460 -20 Q 0 20 480 -40" stroke="#c8925a" stroke-width="10" fill="none"/>${[-300, -100, 100, 300].map((x) => `<path d="M ${x} 0 Q ${x + 10} 60 ${x} 104" stroke="#3a200e" stroke-width="3" opacity="0.5" fill="none"/>`).join("")}</g>`;
+  },
+  olas(o) { // olas de primer plano que tapan el casco: ancho, alto, fuerza 0-1, t
+    const t = o.t || 0, w = o.ancho ?? 2200, h = o.alto ?? 300, f = o.fuerza ?? 1;
+    const y = (x, j) => j * 40 + Math.sin(x * 0.008 + t * (1.4 + j * 0.3) + j * 2) * 50 * f + Math.sin(x * 0.025 - t * 2) * 14 * f;
+    const capa = (j, c) => { let d = `M ${-w / 2} ${h}`; for (let x = -w / 2; x <= w / 2; x += 30) d += ` L ${x} ${n1(y(x, j))}`; return `<path d="${d} L ${w / 2} ${h} Z" fill="${c}"/>`; };
+    const sp = Array.from({ length: 14 }, (_, i) => { const x = -w / 2 + ((i * 167 + t * 90) % w); return `<ellipse cx="${n1(x)}" cy="${n1(y(x, 0) - 4)}" rx="${26 + (i % 4) * 8}" ry="6" fill="#e6eef8" opacity="${n1(0.55 * f)}"/>`; }).join("");
+    return capa(0, "#1c3052") + sp + capa(1, "#12223e") + capa(2, "#0a1428");
+  },
+  lluvia(o) { // lluvia por encima de la escena: ancho, alto, fuerza 0-1, t
+    const t = o.t || 0, w = o.ancho ?? 1920, h = o.alto ?? 1080, r = azar(5), n = Math.round(160 * (o.fuerza ?? 1));
+    return Array.from({ length: n }, () => { const x = ((r() * w + t * 240) % w) - w / 2, y = ((r() * h + t * 1300 * (0.8 + r() * 0.4)) % h) - h / 2;
+      return `<path d="M ${n1(x)} ${n1(y)} l -16 44" stroke="#c8d4ee" stroke-width="2" opacity="${n1(0.3 + r() * 0.3)}"/>`; }).join("");
+  },
+  tumba(o) { // el sepulcro excavado en la roca con su piedra redonda (≈ 1040 de ancho): abierta 0-1 (se anima: la piedra rueda), luz 0-1 (sale de dentro)
+    const LN = TINTA_R, a = lim(o.abierta ?? 0), L = lim(o.luz ?? 0), id = uid("tb"), px = -10 + suave(a) * 330, rot = suave(a) * 160;
+    return `<defs>${lin(id, [[0, "#b8a488"], [1, "#6e5e4a"]])}${TEXTURA}</defs><ellipse cx="0" cy="232" rx="520" ry="30" fill="#000" opacity="0.3" style="filter:blur(10px)"/>
+      <path d="M -520 230 Q -540 -120 -300 -230 Q 0 -320 300 -230 Q 540 -120 520 230 Z" fill="url(#${id})" stroke="${LN}" stroke-width="5"/><path d="M -520 230 Q -540 -120 -300 -230 Q 0 -320 300 -230 Q 540 -120 520 230 Z" fill="url(#texRel)" opacity="0.08"/>
+      <path d="M -130 230 V 0 A 130 130 0 0 1 130 0 V 230 Z" fill="#0c0806" stroke="${LN}" stroke-width="5"/>${L > 0 ? luz(0, 60, 220 * L, "#fff1c4", 0.75 * L) : ""}
+      <g transform="translate(${n1(px)} 90) rotate(${n1(rot)})"><circle r="150" fill="#9a8a72" stroke="${LN}" stroke-width="5"/><circle r="150" fill="url(#texRel)" opacity="0.1"/><circle r="110" fill="none" stroke="#7a6a54" stroke-width="6"/><path d="M -60 -40 l 40 20" stroke="#6a5a46" stroke-width="5"/></g>`;
+  },
+  pan(o) { // la torta cocida sobre unas brasas y la vasija de agua (Elías): t
+    const t = o.t || 0, LN = TINTA_R, id = uid("pn"), br = Array.from({ length: 9 }, (_, i) => `<ellipse cx="${-150 + i * 30}" cy="${70 + (i % 2) * 8}" rx="22" ry="12" fill="${i % 3 ? "#ff7a1c" : "#ffb03a"}" opacity="${n1(0.75 + 0.25 * Math.sin(t * 4 + i))}"/>`).join("");
+    return `<defs>${lin(id, [[0, "#9ac0d8"], [1, "#4a6a8a"]])}</defs>${luz(-30, 60, 160, "#ff8a2a", 0.45)}<ellipse cx="-30" cy="80" rx="150" ry="30" fill="#2a1a10"/>${br}
+      <ellipse cx="-30" cy="40" rx="110" ry="40" fill="#d89a52" stroke="${LN}" stroke-width="4"/><ellipse cx="-40" cy="30" rx="70" ry="18" fill="#eab874" opacity="0.8"/>
+      <path d="M 150 100 Q 120 40 150 -10 L 150 -40 L 210 -40 L 210 -10 Q 240 40 210 100 Z" fill="#b8643a" stroke="${LN}" stroke-width="4"/><ellipse cx="180" cy="-40" rx="30" ry="8" fill="url(#${id})" stroke="${LN}" stroke-width="3"/>`;
+  },
+  cama(o) { // una cama sencilla de frente (≈ 720 de ancho), con su almohada y su manta: color
+    const LN = TINTA_R, c = o.color ?? "#4a5a8a";
+    return `<defs>${TEXTURA}</defs><ellipse cx="0" cy="150" rx="380" ry="20" fill="#000" opacity="0.3" style="filter:blur(8px)"/><rect x="-360" y="-160" width="40" height="310" fill="#5a3a22" stroke="${LN}" stroke-width="4"/><rect x="320" y="-80" width="40" height="230" fill="#5a3a22" stroke="${LN}" stroke-width="4"/>
+      <rect x="-330" y="10" width="660" height="80" rx="16" fill="#ece4d4" stroke="${LN}" stroke-width="4"/><ellipse cx="-230" cy="0" rx="90" ry="36" fill="#f6f0e2" stroke="${LN}" stroke-width="4"/>
+      <path d="M -130 6 Q 100 -10 330 10 L 330 100 L -130 100 Z" fill="${c}" stroke="${LN}" stroke-width="4"/><path d="M -130 6 Q 100 -10 330 10 L 330 100 L -130 100 Z" fill="url(#texRel)" opacity="0.15"/>`;
+  },
   aureola(o) { // el halo dorado: radio
     const R = o.radio ?? 90;
     return `${luz(0, 0, R * 1.3, "#ffd36a", 0.5)}<circle r="${R}" fill="none" stroke="#ffe08a" stroke-width="${n1(R * 0.12)}"/><circle r="${R}" fill="none" stroke="#fff6d0" stroke-width="${n1(R * 0.04)}"/>`;
@@ -600,6 +707,8 @@ export const PARAMETROS_RELATO = {
   avion: "colores [..], rumbo izquierda|derecha, estela", vela: "alto, brillo 0-1", resplandor: "radio, rayos, color, velocidad",
   documento: "titulo, lineas [..], progreso 0-1 (se anima), trazo cruz|ninguno, pie, ancho, alto", mapa: "puntos [[x, y]..] (-1 a 1), progreso 0-1 (se anima), rutas, etiqueta, ancho, alto, semilla",
   senalar: "manga (color); la punta del dedo en (0, 0), usar rot para orientarla", cruz: "material madera|oro, brillo 0-1", aureola: "radio",
+  barca: "≈ 950 de ancho: balanceo (grados), gente [colores], dormido (Jesús en la popa), miedo, vela false", olas: "primer plano: ancho, alto, fuerza 0-1",
+  lluvia: "ancho, alto, fuerza 0-1", tumba: "abierta 0-1 (se anima: la piedra rueda), luz 0-1", pan: "la torta sobre brasas y la vasija", cama: "color (de la manta)",
 };
 
 // ================================================================== ACABADO Y SUBTÍTULOS
