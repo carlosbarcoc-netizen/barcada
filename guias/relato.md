@@ -137,6 +137,9 @@ blanco, la clave de cada frase en la caja azul) salen solos. Para ver todo: `nod
 | `relato-mar` | barcos, travesías (sol bajo y olas que se mueven) | 62 % |
 | `relato-puerta` | el portón de madera con herrajes en su arco de piedra, para un personaje delante | 88 % |
 | `relato-casa` | interior en penumbra: ventana con luna e iglesia en el monte (`ventana` 0-1, dónde), chimenea encendida (`chimenea` 0-1) | 84 % |
+| `relato-hospital` | la habitación de terapia intensiva de noche: pared fría, ventana con la ciudad (`ventana`, `cupula`), lámpara cálida (`lampara`) | 82 % |
+| `relato-pasillo` | el pasillo del hospital en perspectiva, con la puerta doble encendida al fondo (`puerta`) | — |
+| `relato-ciudad` | ciudad italiana con cúpula, campanario y faroles (`hora` noche/tarde) | 74 % |
 
 `fondoOpts.suelo` cambia la altura del suelo (en 16:9, la plaza de `relato-noche` queda bien hacia y 700).
 
@@ -150,7 +153,7 @@ blanco, la clave de cada frase en la caja azul) salen solos. Para ver todo: `nod
 | `multitud` | cientos de siluetas con luces de celular y banderas | **grande**: y 0 es la fila del fondo y crece hacia abajo hasta `alto`; `ancho`, `alto`, `luces` 0-1, `brazos` 0-1, `banderas` (n), `densidad` |
 | `fachada` | edificio clásico con columnas, cúpula y balcón encendido | **grande**: y 0 es la base; `ancho` (1500), `alto` (520), `cupula`, `columnas`, `luz` 0-1, `emblema` llaves/cruz/ninguno, `figura` (vestuario en el balcón), `brazos` |
 | `balcon` | primer plano del balcón con tapiz rojo | `figura` (vestuario), `brazos` 0-1 (se anima), `luz`, `emblema`; ≈ 1040 × 1200 a escala 1 |
-| `figura` | el personaje (contorno fino, textura, pliegues, mano redonda) | `vestuario` monje/papa/reina/rey/campesino/mujer/soldado/nino/silueta; `cara` serena (ojos cerrados)/atenta/preocupada/llora/feliz/sorprendida; `pose` quieta/senala/reza/carga (abraza a un bebé)/abraza/esconde (brazos cruzados); `brazos` 0-1 (se anima: los levanta); `barba` no/oscura/blanca/castaña/gris; `color` (la túnica), `pelo`, `capucha` false, `corona`, `brillo` 0-1 (luz cálida en el pecho), `aureola`. Mide ≈ 400 de alto a escala 1: para un plano medio, escala 1,6-2,2 |
+| `figura` | el personaje (contorno fino, textura, pliegues, mano redonda) | `vestuario` medico (bata y estetoscopio)/enfermera/joven/monje/papa/reina/rey/campesino/mujer/soldado/nino/silueta; `cara` serena (ojos cerrados)/atenta/preocupada/llora/feliz/sorprendida; `pose` quieta/senala/reza/carga (abraza a un bebé)/abraza/esconde (brazos cruzados); `brazos` 0-1 (se anima: los levanta); `barba` no/oscura/blanca/castaña/gris; `color` (la túnica), `pelo`, `capucha` false, `corona`, `brillo` 0-1 (luz cálida en el pecho), `aureola`. Mide ≈ 400 de alto a escala 1: para un plano medio, escala 1,6-2,2 |
 | `bebe` | la cara del bebé en primerísimo primer plano | `cara` duerme/llora (lágrimas que caen)/sonrie; ≈ 600 de alto a escala 1 |
 | `avion` | avión sin marcas | `colores` [..] (franjas y cola), `rumbo` izquierda/derecha, `estela` |
 | `vela` | vela con llama que tiembla y su luz | `alto`, `brillo` |
@@ -160,6 +163,12 @@ blanco, la clave de cada frase en la caja azul) salen solos. Para ver todo: `nod
 | `senalar` | la mano que acusa | la punta del dedo en (0, 0) y el brazo hacia la izquierda; `rot` para orientarla; `manga` (color) |
 | `cruz` | cruz de madera u oro con piedras | `material` madera/oro, `brillo` |
 | `aureola` | el halo dorado | `radio` |
+| `camilla` | la cama de terapia intensiva con la paciente acostada | `despierta` 0-1 (se anima: abre los ojos), `vendaje`, `tubo`, `pelo`, `manta`; ≈ 900 de ancho |
+| `signos` | el monitor de signos vitales con su línea que late | `ritmo`, `plano` 0-1, `color` |
+| `telefono` | el celular que suena, con quién llama | `texto` («Hospital\|llamando…»), `suena` 0-1 |
+| `escaner` | la tomografía de la cabeza en su caja de luz | `mancha` 0-1 (se anima: la hemorragia), `marca` |
+| `sepulcro` | la tumba con frente de vidrio que brilla (sin dibujar a nadie), flores, velas y cartas | `luz`, `cartas` |
+| `bicicleta` · `computadora` · `iglesia` | la bici de lado (`gira`), la computadora de los 2000, la iglesia con rosetón y campanario (`luz`) | |
 
 ### Una escena de ejemplo (16:9)
 

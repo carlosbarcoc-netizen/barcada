@@ -252,6 +252,68 @@ export const FONDOS_RELATO = {
       + `<path d="M -20 ${H} L -20 ${n1(H * 0.86)} Q ${n1(W * 0.3)} ${n1(H * 0.8)} ${n1(W * 0.5)} ${n1(H * 0.62)} Q ${n1(W * 0.7)} ${n1(H * 0.8)} ${W + 20} ${n1(H * 0.86)} L ${W + 20} ${H} Z" fill="#1a0e0a"/>`
       + lista.map(([fx, k]) => cr(W * fx, H * (fx === 0.5 ? 0.64 : 0.7), k * s)).join("");
   },
+  // la habitación de terapia intensiva de noche: pared fría en penumbra, ventana con la ciudad dormida (ventana 0-1:
+  // dónde; cupula: la silueta de una cúpula al fondo) y una lámpara cálida en la pared (lampara 0-1: dónde)
+  "relato-hospital": ({ t = 0, suelo = ALTO * 0.82, ventana = 0.74, lampara = 0.16, cupula = true }) => {
+    const W = ANCHO, H = ALTO, r = azar(61), vw = Math.min(W, H) * 0.42, vh = vw * 0.95, vx = W * ventana - vw / 2, vy = H * 0.12;
+    const edif = Array.from({ length: 9 }, (_, i) => { const bw = vw / 7, bx = vx + i * bw * 0.9 - bw * 0.3, bh = vh * (0.16 + r() * 0.2), by = vy + vh - bh;
+      const vent = Array.from({ length: 4 }, (_, k) => r() < 0.45 ? `<rect x="${n1(bx + bw * 0.2 + (k % 2) * bw * 0.36)}" y="${n1(by + bh * 0.2 + Math.floor(k / 2) * bh * 0.3)}" width="${n1(bw * 0.18)}" height="${n1(bh * 0.14)}" fill="#ffd88a" opacity="0.8"/>` : "").join("");
+      return `<rect x="${n1(bx)}" y="${n1(by)}" width="${n1(bw * 0.85)}" height="${n1(bh)}" fill="#1a1c34"/>${vent}`; }).join("");
+    const cup = cupula ? `<path d="M ${n1(vx + vw * 0.36)} ${n1(vy + vh * 0.7)} Q ${n1(vx + vw * 0.36)} ${n1(vy + vh * 0.38)} ${n1(vx + vw * 0.5)} ${n1(vy + vh * 0.36)} Q ${n1(vx + vw * 0.64)} ${n1(vy + vh * 0.38)} ${n1(vx + vw * 0.64)} ${n1(vy + vh * 0.7)} Z" fill="#232540"/><rect x="${n1(vx + vw * 0.485)}" y="${n1(vy + vh * 0.29)}" width="${n1(vw * 0.03)}" height="${n1(vh * 0.07)}" fill="#232540"/>` : "";
+    const lx = W * lampara, ly = H * 0.3, est = Array.from({ length: 30 }, () => `<circle cx="${n1(vx + r() * vw)}" cy="${n1(vy + r() * vh * 0.5)}" r="${n1(0.8 + r() * 1.6)}" fill="#fff" opacity="${n1(0.3 + 0.4 * Math.abs(Math.sin(t * 1.3 + r() * 6)))}"/>`).join("");
+    return `<defs>${lin("rHp", [[0, "#1a2e36"], [1, "#0d181e"]])}${lin("rHv", [[0, "#0e1230"], [1, "#30305e"]])}<clipPath id="rHvc"><rect x="${n1(vx)}" y="${n1(vy)}" width="${n1(vw)}" height="${n1(vh)}"/></clipPath></defs>
+      <rect width="${W}" height="${H}" fill="url(#rHp)"/>${vetas(0, 0, W, suelo, 30, "#000", 62, 0.12)}
+      ${Array.from({ length: 7 }, (_, i) => `<rect x="${n1((i + 0.5) * W / 7)}" y="0" width="3" height="${n1(suelo)}" fill="#000" opacity="0.18"/>`).join("")}
+      <rect y="${n1(suelo - H * 0.12)}" width="${W}" height="${n1(H * 0.012)}" fill="#2c4650" opacity="0.8"/>
+      <rect x="${n1(vx - 16)}" y="${n1(vy - 16)}" width="${n1(vw + 32)}" height="${n1(vh + 32)}" rx="6" fill="#c8d2d4" opacity="0.18"/>
+      <g clip-path="url(#rHvc)"><rect x="${n1(vx)}" y="${n1(vy)}" width="${n1(vw)}" height="${n1(vh)}" fill="url(#rHv)"/>${est}
+        <circle cx="${n1(vx + vw * 0.8)}" cy="${n1(vy + vh * 0.2)}" r="${n1(vw * 0.06)}" fill="#efeadc"/>${luz(vx + vw * 0.8, vy + vh * 0.2, vw * 0.14, "#c8d0ff", 0.35)}${cup}${edif}</g>
+      <path d="M ${n1(vx + vw / 2)} ${n1(vy)} V ${n1(vy + vh)} M ${n1(vx)} ${n1(vy + vh * 0.55)} H ${n1(vx + vw)}" stroke="#5a6a70" stroke-width="10"/>
+      ${luz(lx, ly, Math.min(W, H) * 0.4, "#ffb860", 0.42 + 0.02 * Math.sin(t * 1.3))}<path d="M ${n1(lx - 50)} ${n1(ly - 10)} h 100 l -20 -50 h -60 Z" fill="#e8d2a8"/><rect x="${n1(lx - 6)}" y="${n1(ly - 10)}" width="12" height="40" fill="#3a3a3a"/>
+      ${luz(vx + vw / 2, suelo, vw * 0.6, "#6a8cff", 0.12)}
+      <defs>${lin("rHs", [[0, "#2a3a40"], [1, "#0c1418"]])}</defs><rect y="${n1(suelo)}" width="${W}" height="${n1(H - suelo)}" fill="url(#rHs)"/>
+      ${Array.from({ length: 10 }, (_, i) => `<path d="M ${n1(W / 2 + (i - 4.5) * W * 0.05)} ${n1(suelo)} L ${n1(W / 2 + (i - 4.5) * W * 0.16)} ${H}" stroke="#000" stroke-width="2" opacity="0.2"/>`).join("")}`;
+  },
+  // el pasillo del hospital: largo, en perspectiva, luces del techo que se pierden y una puerta doble al fondo con luz cálida
+  "relato-pasillo": ({ fondo = 0.5, puerta = 1 }) => {
+    const W = ANCHO, H = ALTO, fx = W * fondo, fy = H * 0.48, fw = Math.min(W, H) * 0.16, fh = fw * 1.05, P = (a, b) => `${n1(a)} ${n1(b)}`;
+    const lamp = Array.from({ length: 7 }, (_, i) => { const u = Math.pow((i + 1) / 8, 1.7), y = (fy - fh) * (1 - u), w = (W * 0.18) * (1 - u) + fw * 0.4 * u;
+      return `<rect x="${n1(fx - w / 2)}" y="${n1(y + 6)}" width="${n1(w)}" height="${n1(Math.max(4, 26 * (1 - u)))}" rx="4" fill="#eef6f2" opacity="0.9"/>${luz(fx, y + 20, w * 0.6, "#d8f0ea", 0.25)}`; }).join("");
+    const pd = puerta ? `<rect x="${n1(fx - fw * 0.8)}" y="${n1(fy - fh * 0.8)}" width="${n1(fw * 1.6)}" height="${n1(fh * 1.8)}" fill="#3a5a5e"/><rect x="${n1(fx - fw * 0.78)}" y="${n1(fy - fh * 0.78)}" width="${n1(fw * 0.76)}" height="${n1(fh * 1.78)}" fill="#c8d8d4"/><rect x="${n1(fx + fw * 0.02)}" y="${n1(fy - fh * 0.78)}" width="${n1(fw * 0.76)}" height="${n1(fh * 1.78)}" fill="#c0d0cc"/>
+      <circle cx="${n1(fx - fw * 0.4)}" cy="${n1(fy - fh * 0.35)}" r="${n1(fw * 0.16)}" fill="#ffd890"/><circle cx="${n1(fx + fw * 0.4)}" cy="${n1(fy - fh * 0.35)}" r="${n1(fw * 0.16)}" fill="#ffd890"/>${luz(fx, fy - fh * 0.35, fw * 0.9, "#ffcf7a", 0.5)}` : "";
+    return `<rect width="${W}" height="${H}" fill="#0e1a1c"/>
+      <path d="M 0 0 L ${P(fx - fw, fy - fh)} L ${P(fx - fw, fy + fh)} L 0 ${H} Z" fill="#26403e"/><path d="M ${W} 0 L ${P(fx + fw, fy - fh)} L ${P(fx + fw, fy + fh)} L ${W} ${H} Z" fill="#203836"/>
+      <path d="M 0 0 L ${W} 0 L ${P(fx + fw, fy - fh)} L ${P(fx - fw, fy - fh)} Z" fill="#b8c8c4"/><path d="M 0 ${H} L ${W} ${H} L ${P(fx + fw, fy + fh)} L ${P(fx - fw, fy + fh)} Z" fill="#5a6e68"/>
+      <path d="M 0 ${n1(H * 0.62)} L ${P(fx - fw, fy + fh * 0.3)} M ${W} ${n1(H * 0.62)} L ${P(fx + fw, fy + fh * 0.3)}" stroke="#6aa0a0" stroke-width="10" opacity="0.6"/>
+      ${[0.2, 0.45].map((u) => `<path d="M ${P((fx - fw) * u, (fy - fh) * u)} L ${P((fx - fw) * u, H - (H - fy - fh) * u)}" stroke="#0a1414" stroke-width="${n1(40 * (1 - u))}" opacity="0.5"/><path d="M ${P(W - (W - fx - fw) * u, (fy - fh) * u)} L ${P(W - (W - fx - fw) * u, H - (H - fy - fh) * u)}" stroke="#0a1414" stroke-width="${n1(40 * (1 - u))}" opacity="0.5"/>`).join("")}
+      ${lamp}<rect x="${n1(fx - fw)}" y="${n1(fy - fh)}" width="${n1(fw * 2)}" height="${n1(fh * 2)}" fill="#1a2a2a"/>${pd}
+      <path d="M 0 ${H} L ${W} ${H} L ${P(fx + fw, fy + fh)} L ${P(fx - fw, fy + fh)} Z" fill="#fff" opacity="0.06"/>${luz(fx, fy + fh * 1.4, fw * 2, "#ffcf7a", 0.12)}
+      <defs>${rad("rPsv", [[0.5, "#000", 0], [1, "#000", 0.55]], 0.5, 0.5, 0.7)}</defs><rect width="${W}" height="${H}" fill="url(#rPsv)"/>`;
+  },
+  // la ciudad italiana: tejados de teja, una gran cúpula con su linterna, un campanario y la calle de piedra con faroles.
+  // hora noche|tarde
+  "relato-ciudad": ({ t = 0, suelo = ALTO * 0.74, hora = "noche" }) => {
+    const W = ANCHO, H = ALTO, r = azar(73), noche = hora !== "tarde", s = Math.min(W, H) / 1080;
+    const sky = noche ? [[0, "#070a22"], [0.55, "#1a1c44"], [1, "#3a2a50"]] : [[0, "#2a2a5e"], [0.4, "#7a4a74"], [0.75, "#e27a58"], [1, "#f6c08a"]];
+    const tejados = (y0, c, semilla, amp) => { const rr = azar(semilla); let d = `M -20 ${H}`, x = -20;
+      while (x < W + 40) { const w = 70 + rr() * 140, h = y0 - rr() * amp; d += ` L ${n1(x)} ${n1(h)} L ${n1(x + w * 0.5)} ${n1(h - 30 - rr() * 20)} L ${n1(x + w)} ${n1(h)}`; x += w; }
+      return `<path d="${d} L ${W + 20} ${H} Z" fill="${c}"/>`; };
+    const ventanas = (y0, y1) => Array.from({ length: 70 }, () => { const x = r() * W, y = y0 + r() * (y1 - y0); return r() < 0.5 ? `<rect x="${n1(x)}" y="${n1(y)}" width="10" height="14" fill="#ffcf7a" opacity="${noche ? 0.85 : 0.35}"/>` : ""; }).join("");
+    const cx = W * 0.56, cb = suelo - H * 0.22, cr = 190 * s, claro = noche ? "#d8c8b0" : "#f6ecda";
+    const cupula = `<rect x="${n1(cx - cr * 1.05)}" y="${n1(cb - 10)}" width="${n1(cr * 2.1)}" height="${n1(H * 0.2)}" fill="${noche ? "#3a2c2a" : "#a86a4a"}"/>
+      <rect x="${n1(cx - cr * 0.95)}" y="${n1(cb - cr * 0.32)}" width="${n1(cr * 1.9)}" height="${n1(cr * 0.34)}" fill="${noche ? "#4a3a36" : "#c8a888"}"/>${Array.from({ length: 9 }, (_, i) => `<circle cx="${n1(cx - cr * 0.8 + i * cr * 0.2)}" cy="${n1(cb - cr * 0.15)}" r="${n1(cr * 0.04)}" fill="${noche ? "#ffcf7a" : "#3a2418"}" opacity="0.7"/>`).join("")}
+      <path d="M ${n1(cx - cr)} ${n1(cb - cr * 0.3)} Q ${n1(cx - cr)} ${n1(cb - cr * 1.6)} ${n1(cx)} ${n1(cb - cr * 1.7)} Q ${n1(cx + cr)} ${n1(cb - cr * 1.6)} ${n1(cx + cr)} ${n1(cb - cr * 0.3)} Z" fill="${noche ? "#6a2e22" : "#c45a36"}"/>
+      ${[-0.6, -0.2, 0.2, 0.6].map((k) => `<path d="M ${n1(cx + k * cr)} ${n1(cb - cr * 0.3)} Q ${n1(cx + k * cr * 0.7)} ${n1(cb - cr * 1.3)} ${n1(cx)} ${n1(cb - cr * 1.68)}" stroke="${claro}" stroke-width="${n1(7 * s)}" fill="none" opacity="0.8"/>`).join("")}
+      <rect x="${n1(cx - cr * 0.12)}" y="${n1(cb - cr * 2.05)}" width="${n1(cr * 0.24)}" height="${n1(cr * 0.38)}" fill="${claro}"/><path d="M ${n1(cx - cr * 0.14)} ${n1(cb - cr * 2.05)} L ${n1(cx)} ${n1(cb - cr * 2.3)} L ${n1(cx + cr * 0.14)} ${n1(cb - cr * 2.05)} Z" fill="${claro}"/>
+      ${noche ? luz(cx, cb - cr * 0.8, cr * 1.5, "#ffb860", 0.25) : ""}`;
+    const tx = W * 0.32, torre = `<rect x="${n1(tx - 34 * s)}" y="${n1(suelo - H * 0.62)}" width="${n1(68 * s)}" height="${n1(H * 0.5)}" fill="${noche ? "#4a3e3a" : "#d8c4a4"}"/><rect x="${n1(tx - 40 * s)}" y="${n1(suelo - H * 0.64)}" width="${n1(80 * s)}" height="${n1(16 * s)}" fill="${noche ? "#5a4a44" : "#efe0c4"}"/>
+      ${[0.56, 0.48, 0.4].map((k) => `<rect x="${n1(tx - 12 * s)}" y="${n1(suelo - H * k)}" width="${n1(24 * s)}" height="${n1(40 * s)}" rx="${n1(12 * s)}" fill="${noche ? "#ffcf7a" : "#3a2a20"}" opacity="0.7"/>`).join("")}`;
+    const faroles = [0.12, 0.38, 0.66, 0.9].map((fx) => `<rect x="${n1(W * fx - 4)}" y="${n1(suelo - 10)}" width="8" height="${n1(H * 0.2)}" fill="#1a1410"/><rect x="${n1(W * fx - 14)}" y="${n1(suelo - 34)}" width="28" height="30" rx="4" fill="#ffd890"/>${luz(W * fx, suelo - 20, 120 * s, "#ffb860", noche ? 0.6 : 0.3)}`).join("");
+    return cielo("rCd", sky) + (noche ? estrellas(Math.round(120 * area()), suelo * 0.6, 74, t, true) + `<circle cx="${n1(W * 0.82)}" cy="${n1(H * 0.16)}" r="${n1(42 * s)}" fill="#efeadc"/>` + luz(W * 0.82, H * 0.16, 120 * s, "#c8d0ff", 0.3) : luz(W * 0.25, suelo - H * 0.1, W * 0.3, "#ffd9a0", 0.5))
+      + tejados(suelo - H * 0.18, noche ? "#1e1a30" : "#8a5a5a", 81, H * 0.06) + torre + cupula + tejados(suelo - H * 0.06, noche ? "#2a2030" : "#a05a40", 82, H * 0.08) + ventanas(suelo - H * 0.12, suelo)
+      + `<defs>${lin("rCds", [[0, noche ? "#3a2e28" : "#8a6a54"], [1, noche ? "#120c08" : "#4a3428"]])}</defs><rect y="${n1(suelo)}" width="${W}" height="${n1(H - suelo)}" fill="url(#rCds)"/>`
+      + Array.from({ length: 40 }, () => `<rect x="${n1(r() * W)}" y="${n1(suelo + 10 + r() * (H - suelo))}" width="${n1(40 + r() * 50)}" height="10" rx="5" fill="#000" opacity="0.14"/>`).join("") + faroles;
+  },
   // el desierto con el sol bajo (Elías huyendo): dunas en capas
   "relato-desierto": ({ suelo = ALTO * 0.66 }) => {
     const W = ANCHO, H = ALTO, duna = (y, c, a, f) => `<path d="M -20 ${n1(y)} Q ${n1(W * 0.25)} ${n1(y - a)} ${n1(W * 0.5)} ${n1(y - a * f)} T ${W + 20} ${n1(y - a * 0.4)} L ${W + 20} ${H} L -20 ${H} Z" fill="${c}"/>`;
@@ -260,7 +322,7 @@ export const FONDOS_RELATO = {
       + duna(suelo - H * 0.04, "#c88a52", H * 0.08, 0.3) + duna(suelo + H * 0.04, "#b0703e", H * 0.06, 0.7) + duna(suelo + H * 0.14, "#8a5430", H * 0.05, 0.2);
   },
 };
-export const VIVOS_RELATO = new Set(["relato-sagrado", "relato-mar", "relato-casa", "relato-callejon", "relato-fuego", "relato-tormenta", "relato-cueva", "relato-calvario"]);
+export const VIVOS_RELATO = new Set(["relato-hospital", "relato-ciudad", "relato-sagrado", "relato-mar", "relato-casa", "relato-callejon", "relato-fuego", "relato-tormenta", "relato-cueva", "relato-calvario"]);
 
 // ================================================================== PIEZAS
 // Cada una en coordenadas locales, centrada en (0, 0), unos 400 px de alto a escala 1 (salvo las grandes, que lo
@@ -297,6 +359,9 @@ const VESTUARIOS = {
   profeta: { tunica: ["#a8844e", "#5e4222"], manga: "#97753f", pelo: "#8a8a8a", barba: "gris", cinto: "#3a2414" },
   escritor: { tunica: ["#7a6650", "#3e3022"], manga: "#6a5844", pelo: "#9a9a94", cinto: "#2a2018" },
   pescador: { tunica: ["#6f8fb8", "#3a5478"], manga: "#6383ac", pelo: "#3a2416", barba: "oscura", cinto: "#4a2c18" },
+  medico: { tunica: ["#f6f8fa", "#c4ccd4"], manga: "#eef2f5", pelo: "#3a2a20", esteto: true, bata: true },
+  enfermera: { tunica: ["#7cc2c8", "#3a8a92"], manga: "#6ab4ba", pelo: "#4a2a16" },
+  joven: { tunica: ["#d84a46", "#8a2422"], manga: "#c83e3a", pelo: "#3a2416", cinto: "#2e4a7a" },
   jesus: { tunica: ["#fbf8f1", "#d6cebf"], manga: "#f1ece2", pelo: "#6a4428", largo: true, barba: "castaña", brilla: true, rayos: true },
 };
 const PIEL = ["#f6cfa8", "#d99a70"];
@@ -468,6 +533,8 @@ export const PIEZAS_RELATO = {
     if (v.cinto && !o.corte) extras.push(v.cordon
       ? `<path d="M -76 34 Q 0 46 76 34" stroke="${v.cinto}" stroke-width="9" fill="none"/><path d="M -8 40 l -4 74 M 8 40 l 6 66" stroke="${v.cinto}" stroke-width="6" stroke-linecap="round"/><circle cx="-12" cy="116" r="8" fill="${v.cinto}"/><circle cx="14" cy="108" r="8" fill="${v.cinto}"/>`
       : `<path d="M -76 26 Q 0 38 76 26 L 78 48 Q 0 60 -78 48 Z" fill="${v.cinto}"/>`);
+    if (v.bata) extras.push(`<path d="M -20 -80 L 0 -20 L 20 -80" fill="#6aa0c0" stroke="${LN}" stroke-width="3"/><path d="M 0 -20 V 190" stroke="${tono(tun[1], 0.8)}" stroke-width="4"/><rect x="24" y="0" width="34" height="40" rx="4" fill="none" stroke="${tono(tun[1], 0.8)}" stroke-width="3"/>`);
+    if (v.esteto) extras.push(`<path d="M -34 -76 Q -46 0 -6 24 M 34 -76 Q 46 0 6 24" stroke="#2a2a2e" stroke-width="5" fill="none"/><circle cx="0" cy="30" r="12" fill="#c8ccd0" stroke="${LN}" stroke-width="3"/>`);
     if (v.capa) extras.push(`<path d="M -62 -78 Q 0 -94 62 -78 L 78 -24 Q 0 -6 -78 -24 Z" fill="${v.capa}" stroke="${LN}" stroke-width="3"/>`);
     if (v.cruz) extras.push(`<path d="M 0 -48 v 34 M -10 -36 h 20" stroke="#f2c14e" stroke-width="6" stroke-linecap="round"/>`);
     if (v.armino) extras.push(`<path d="M -62 -78 Q 0 -94 62 -78 L 66 -56 Q 0 -70 -66 -56 Z" fill="#f6f2ea" stroke="${LN}" stroke-width="3"/>`);
@@ -678,6 +745,101 @@ export const PIEZAS_RELATO = {
       <rect x="-330" y="10" width="660" height="80" rx="16" fill="#ece4d4" stroke="${LN}" stroke-width="4"/><ellipse cx="-230" cy="0" rx="90" ry="36" fill="#f6f0e2" stroke="${LN}" stroke-width="4"/>
       <path d="M -130 6 Q 100 -10 330 10 L 330 100 L -130 100 Z" fill="${c}" stroke="${LN}" stroke-width="4"/><path d="M -130 6 Q 100 -10 330 10 L 330 100 L -130 100 Z" fill="url(#texRel)" opacity="0.15"/>`;
   },
+  camilla(o) { // la cama de terapia intensiva con la paciente acostada (≈ 900 de ancho, base en y 160): despierta 0-1 (se anima: abre
+    // los ojos), vendaje (false: sin la cabeza vendada), tubo (el tubo de oxígeno), pelo (color), manta (color), t
+    const LN = TINTA_R, d = lim(o.despierta ?? 0), t = o.t || 0, id = uid("cm"), pelo = o.pelo ?? "#2a1810", manta = o.manta ?? "#7aa0b8", resp = 1 + 0.02 * Math.sin(t * 1.6);
+    const ojos = d > 0.5 ? `<circle cx="-262" cy="-58" r="6" fill="${LN}"/><circle cx="-228" cy="-60" r="6" fill="${LN}"/>` : `<path d="M -272 -58 q 9 7 18 0 M -238 -60 q 9 7 18 0" stroke="${LN}" stroke-width="3.5" fill="none" stroke-linecap="round"/>`;
+    return `<defs>${lin(id, [[0, "#e8eef0"], [1, "#a8b4b8"]])}${TEXTURA}</defs><ellipse cx="0" cy="168" rx="470" ry="22" fill="#000" opacity="0.35" style="filter:blur(10px)"/>
+      ${[-400, 400].map((x) => `<rect x="${x - 8}" y="40" width="16" height="120" fill="#8a969a" stroke="${LN}" stroke-width="3"/><circle cx="${x}" cy="160" r="14" fill="#3a3a3a"/>`).join("")}
+      <rect x="-440" y="20" width="880" height="56" rx="10" fill="url(#${id})" stroke="${LN}" stroke-width="4"/>
+      <path d="M -440 20 V -120 Q -440 -150 -410 -150 H -390 V 20" fill="#c8d2d6" stroke="${LN}" stroke-width="4"/>
+      <rect x="-420" y="-20" width="840" height="44" rx="14" fill="#f4f1ea" stroke="${LN}" stroke-width="4"/>
+      <ellipse cx="-250" cy="-40" rx="110" ry="44" fill="#fbf8f2" stroke="${LN}" stroke-width="4"/>
+      <path d="M -340 -40 Q -330 -110 -244 -112 Q -160 -110 -168 -50 Q -200 -20 -260 -22 Q -330 -20 -340 -40 Z" fill="${pelo}" stroke="${LN}" stroke-width="3"/>
+      <ellipse cx="-246" cy="-52" rx="44" ry="50" fill="${PIEL[0]}" stroke="${LN}" stroke-width="4"/>${ojos}
+      <circle cx="-272" cy="-36" r="9" fill="#e8806e" opacity="0.35"/><circle cx="-218" cy="-38" r="9" fill="#e8806e" opacity="0.35"/><path d="M -252 -22 q 8 4 16 0" stroke="${LN}" stroke-width="3" fill="none" stroke-linecap="round"/>
+      ${o.vendaje === false ? "" : `<path d="M -292 -78 Q -246 -112 -200 -80 L -198 -66 Q -246 -96 -294 -62 Z" fill="#fbfbf8" stroke="${LN}" stroke-width="3"/><path d="M -290 -70 Q -246 -100 -200 -72" stroke="#d8d4cc" stroke-width="3" fill="none"/>`}
+      ${o.tubo ? `<path d="M -258 -30 Q -300 -10 -330 30 Q -360 70 -420 60" stroke="#e8f4f8" stroke-width="8" fill="none" opacity="0.9"/><path d="M -264 -32 h 28" stroke="#bfe0ea" stroke-width="7" stroke-linecap="round"/>` : ""}
+      <g transform="translate(0 18) scale(1 ${n1(resp)}) translate(0 -28)"><path d="M -200 0 Q -170 -70 -60 -64 Q 140 -60 400 -40 L 410 28 L -200 28 Z" fill="${manta}" stroke="${LN}" stroke-width="4"/><path d="M -200 0 Q -170 -70 -60 -64 Q 140 -60 400 -40 L 410 28 L -200 28 Z" fill="url(#texRel)" opacity="0.15"/>
+      <path d="M -180 -40 Q -100 -90 -20 -60" stroke="#fbf8f2" stroke-width="22" fill="none" stroke-linecap="round"/></g>
+      ${d > 0 ? luz(-246, -60, 160, "#fff1c4", 0.35 * d) : ""}`;
+  },
+  signos(o) { // el monitor de signos vitales en su brazo (≈ 330 × 230 y el brazo hacia abajo): ritmo (latidos por minuto), plano 0-1, color, t
+    const t = o.t || 0, bpm = o.ritmo ?? 72, c = o.color ?? "#5aff9a", w = 300, h = 200, per = 60 / bpm, LN = "#0a0e10";
+    const pts = []; for (let i = 0; i <= 120; i++) { const x = -w / 2 + 20 + (i / 120) * (w - 40), ts = t - (1 - i / 120) * per * 2.5, u = (((ts % per) + per) % per) / per;
+      const pico = u > 0.42 && u < 0.46 ? -60 : u > 0.46 && u < 0.5 ? 30 : u > 0.6 && u < 0.7 ? -10 * Math.sin(((u - 0.6) * Math.PI) / 0.1) : 0; pts.push(`${n1(x)} ${n1(-10 + pico * (1 - lim(o.plano ?? 0)))}`); }
+    return `<rect x="-14" y="${h / 2}" width="28" height="200" fill="#5a6468"/><rect x="${-w / 2 - 14}" y="${-h / 2 - 14}" width="${w + 28}" height="${h + 28}" rx="18" fill="#3a4448" stroke="${LN}" stroke-width="4"/>
+      <rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="8" fill="#061012"/>${luz(0, 0, 170, c, 0.18)}
+      <polyline points="${pts.join(" ")}" fill="none" stroke="${c}" stroke-width="4" stroke-linejoin="round"/><polyline points="${pts.join(" ")}" fill="none" stroke="${c}" stroke-width="12" opacity="0.25" style="filter:blur(4px)"/>
+      <text x="${w / 2 - 22}" y="${-h / 2 + 40}" text-anchor="end" font-family="Poppins" font-weight="700" font-size="34" fill="${c}">${Math.round(bpm)}</text>
+      <path d="M ${-w / 2 + 20} ${h / 2 - 36} h ${w * 0.5}" stroke="#5ac8ff" stroke-width="3" opacity="0.7"/><text x="${w / 2 - 22}" y="${h / 2 - 22}" text-anchor="end" font-family="Poppins" font-weight="700" font-size="24" fill="#5ac8ff">98%</text>`;
+  },
+  telefono(o) { // el celular (≈ 300 × 600): suena 0-1 (vibra y se enciende), texto (quién llama, líneas con |), t
+    const t = o.t || 0, s = lim(o.suena ?? 1), LN = TINTA_R, vib = s * Math.sin(t * 60) * 4, lineas = String(o.texto ?? "Hospital").split("|");
+    return `<g transform="translate(${n1(vib)} 0) rotate(${n1(vib * 0.4)})">${luz(0, 0, 320, "#bfe4ff", 0.3 * s)}
+      <rect x="-150" y="-300" width="300" height="600" rx="44" fill="#1a1c22" stroke="${LN}" stroke-width="6"/><rect x="-132" y="-276" width="264" height="552" rx="30" fill="${s > 0 ? "#1d3a5a" : "#0c0e12"}"/>
+      ${s > 0 ? `<rect x="-132" y="-276" width="264" height="552" rx="30" fill="#5aa0ff" opacity="${n1(0.25 + 0.1 * Math.sin(t * 6))}"/>
+      <circle cx="0" cy="-120" r="56" fill="#e8eef6" opacity="0.9"/><path d="M -26 -120 h 52 M 0 -146 v 52" stroke="#c83a3a" stroke-width="14" stroke-linecap="round"/>
+      ${lineas.map((l, i) => `<text x="0" y="${-20 + i * 44}" text-anchor="middle" font-family="Poppins" font-weight="${i ? 500 : 700}" font-size="${i ? 26 : 34}" fill="#fff">${esc(l)}</text>`).join("")}
+      <circle cx="-70" cy="190" r="40" fill="#e04848"/><circle cx="70" cy="190" r="40" fill="#3ac860"/><path d="M 52 196 q 18 -26 36 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M -88 196 q 18 -16 36 0" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>` : ""}</g>
+      ${s > 0 ? [1, 2].map((k) => `<path d="M ${170 + k * 26} -60 q 20 60 0 120 M ${-170 - k * 26} -60 q -20 60 0 120" stroke="#cfe6ff" stroke-width="6" fill="none" stroke-linecap="round" opacity="${n1(s * (0.5 + 0.5 * Math.sin(t * 12 - k)))}"/>`).join("") : ""}`;
+  },
+  bicicleta(o) { // la bicicleta de lado (≈ 620 de ancho, ruedas en y 0): gira (vueltas por segundo), color, t
+    const t = o.t || 0, a = t * 360 * (o.gira ?? 0), c = o.color ?? "#3a8ac8", LN = TINTA_R;
+    const rueda = (x) => `<g transform="translate(${x} 0)"><circle r="120" fill="none" stroke="${LN}" stroke-width="14"/><circle r="112" fill="none" stroke="#6a6a6a" stroke-width="4"/>
+      <g transform="rotate(${n1(a)})">${Array.from({ length: 12 }, (_, i) => `<path d="M 0 0 L ${n1(Math.cos((i * Math.PI) / 6) * 110)} ${n1(Math.sin((i * Math.PI) / 6) * 110)}" stroke="#9aa0a4" stroke-width="2"/>`).join("")}</g><circle r="12" fill="#5a5a5a"/></g>`;
+    return `<ellipse cx="0" cy="124" rx="320" ry="12" fill="#000" opacity="0.3" style="filter:blur(6px)"/>${rueda(-200)}${rueda(200)}
+      <path d="M -200 0 L -60 0 L 40 -150 L -100 -150 Z M -60 0 L -110 -180 M 200 0 L 150 -200 L 40 -150" stroke="${c}" stroke-width="16" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M -150 -190 h 80" stroke="#2a2a2a" stroke-width="22" stroke-linecap="round"/><path d="M 150 -200 L 130 -240 h 60" stroke="#2a2a2a" stroke-width="12" fill="none" stroke-linecap="round"/><circle cx="-60" cy="0" r="24" fill="none" stroke="#5a5a5a" stroke-width="6"/>`;
+  },
+  escaner(o) { // la tomografía de la cabeza en su caja de luz (≈ 760 × 560): mancha 0-1 (se anima: la hemorragia), marca (círculo rojo), t
+    const m = lim(o.mancha ?? 1), id = uid("es"), t = o.t || 0;
+    const pliegues = Array.from({ length: 14 }, (_, i) => { const a = (i / 14) * Math.PI * 2, r1 = 150; return `<path d="M ${n1(Math.cos(a) * r1 * 0.4)} ${n1(Math.sin(a) * r1 * 0.5)} Q ${n1(Math.cos(a + 0.2) * r1 * 0.8)} ${n1(Math.sin(a + 0.2) * r1)} ${n1(Math.cos(a) * r1)} ${n1(Math.sin(a) * r1 * 1.22)}" stroke="#5a6470" stroke-width="5" fill="none" opacity="0.6"/>`; }).join("");
+    return `<defs>${rad(id, [[0, "#8a949e"], [1, "#4a525c"]])}</defs>${luz(0, 0, 420, "#bfe4ff", 0.22)}
+      <rect x="-380" y="-280" width="760" height="560" rx="22" fill="#20262c"/><rect x="-356" y="-256" width="712" height="512" rx="10" fill="#05080c"/>${luz(0, 0, 300, "#8ab0d0", 0.12)}
+      <ellipse cx="0" cy="0" rx="200" ry="236" fill="#e8eef2"/><ellipse cx="0" cy="0" rx="178" ry="214" fill="url(#${id})"/>${pliegues}<path d="M 0 -214 V 214" stroke="#2a3038" stroke-width="5"/>
+      ${m > 0 ? `<ellipse cx="80" cy="-50" rx="${n1(70 * (0.4 + 0.6 * m))}" ry="${n1(56 * (0.4 + 0.6 * m))}" fill="#fbfbff" opacity="${n1(m)}"/>${luz(80, -50, 90, "#ffffff", 0.4 * m)}` : ""}
+      ${o.marca ? `<circle cx="80" cy="-50" r="${n1(110 + 6 * Math.sin(t * 4))}" fill="none" stroke="#ff4a4a" stroke-width="7" opacity="0.9"/>` : ""}
+      <text x="-330" y="-218" font-family="Poppins" font-weight="700" font-size="26" fill="#8ab0d0">TAC</text>`;
+  },
+  sepulcro(o) { // la tumba en su capilla (≈ 980 de ancho, base en y 200): sepulcro de piedra con frente de vidrio que brilla por dentro
+    // (sin dibujar a nadie), flores, velas y cartas al pie. luz 0-1, cartas (n), t
+    const LN = TINTA_R, L = lim(o.luz ?? 0.8), id = uid("sp"), t = o.t || 0, nc = o.cartas ?? 5, r = azar(9);
+    const cartas = Array.from({ length: nc }, (_, i) => { const x = -380 + i * (760 / Math.max(1, nc - 1)) + (r() - 0.5) * 40, rot = (r() - 0.5) * 30;
+      return `<g transform="translate(${n1(x)} 214) rotate(${n1(rot)})"><rect x="-40" y="-28" width="80" height="56" fill="#f6efdc" stroke="${LN}" stroke-width="3"/><path d="M -40 -28 L 0 4 L 40 -28" fill="none" stroke="#b8a888" stroke-width="3"/></g>`; }).join("");
+    const flores = (x) => `<rect x="${x - 34}" y="70" width="68" height="110" rx="10" fill="#d8d0c0" stroke="${LN}" stroke-width="3"/>${Array.from({ length: 7 }, (_, i) => `<circle cx="${n1(x - 40 + r() * 80)}" cy="${n1(20 + r() * 60)}" r="${n1(16 + r() * 8)}" fill="${["#f2f0ea", "#e8c84a", "#e86a6a", "#f6d6e0"][i % 4]}" stroke="${LN}" stroke-width="2"/>`).join("")}<path d="M ${x - 30} 70 q 10 -30 30 -40 M ${x + 30} 70 q -10 -30 -30 -40" stroke="#4a8a3a" stroke-width="5" fill="none"/>`;
+    const vela = (x, f) => { const fl = 1 + 0.1 * Math.sin(t * 12 + f); return `<rect x="${x - 12}" y="120" width="24" height="70" rx="4" fill="#fbf6ea"/>${luz(x, 100, 60, "#ffb24a", 0.5)}<path transform="translate(${x} 118) scale(${n1(fl)})" d="M 0 -34 Q 10 -14 7 -4 Q 0 4 -7 -4 Q -10 -14 0 -34 Z" fill="#ffd27a"/>`; };
+    return `<defs>${lin(id, [[0, "#ece2d0"], [1, "#b4a68e"]])}${lin(id + "v", [[0, "#ffe6b0"], [1, "#c8904a"]])}${TEXTURA}</defs><ellipse cx="0" cy="210" rx="520" ry="26" fill="#000" opacity="0.35" style="filter:blur(10px)"/>
+      ${luz(0, -60, 520 * L, "#ffcf7a", 0.45 * L)}
+      <path d="M -360 200 V -200 A 360 200 0 0 1 360 -200 V 200 Z" fill="#3a2c22" opacity="0.65"/>
+      <rect x="-420" y="-40" width="840" height="240" rx="8" fill="url(#${id})" stroke="${LN}" stroke-width="5"/><rect x="-420" y="-40" width="840" height="240" fill="url(#texRel)" opacity="0.12"/>
+      <rect x="-460" y="-70" width="920" height="40" rx="6" fill="#d8ccb6" stroke="${LN}" stroke-width="5"/>
+      <rect x="-340" y="-10" width="680" height="150" rx="6" fill="url(#${id}v)" opacity="${n1(0.5 + 0.5 * L)}" stroke="#a8884a" stroke-width="6"/>${luz(0, 60, 300, "#fff1c4", 0.55 * L)}
+      <path d="M -300 0 L -220 130 M -120 0 L -40 130 M 80 0 L 160 130" stroke="#fff" stroke-width="10" opacity="0.25"/>
+      <path d="M 0 -150 v -100 M -40 -210 h 80" stroke="#e8c25a" stroke-width="14" stroke-linecap="round"/>${luz(0, -200, 90, "#ffd36a", 0.4)}
+      ${flores(-480)}${flores(480)}${vela(-300, 1)}${vela(-240, 2)}${vela(260, 3)}${vela(320, 4)}${cartas}`;
+  },
+  computadora(o) { // una computadora de escritorio de los años 2000 (≈ 480 × 440): la pantalla encendida con una página y su cruz, t
+    const LN = TINTA_R, t = o.t || 0, id = uid("pc");
+    return `<defs>${lin(id, [[0, "#e8e4da"], [1, "#b8b2a4"]])}</defs>${luz(0, -60, 300, "#9ad0ff", 0.3)}
+      <rect x="-210" y="-230" width="420" height="320" rx="20" fill="url(#${id})" stroke="${LN}" stroke-width="5"/><rect x="-180" y="-200" width="360" height="250" rx="8" fill="#1a3a6a"/>
+      <rect x="-170" y="-190" width="340" height="30" fill="#2a5aa0"/><rect x="-150" y="-140" width="140" height="160" rx="6" fill="#f6efdc"/><path d="M -80 -110 v 90 M -110 -80 h 60" stroke="#e8b84a" stroke-width="10" stroke-linecap="round"/>${luz(-80, -70, 70, "#ffd36a", 0.4)}
+      ${[0, 1, 2, 3, 4].map((i) => `<rect x="10" y="${-140 + i * 30}" width="${n1(150 - (i % 2) * 40)}" height="12" rx="6" fill="#bcd4f0" opacity="0.8"/>`).join("")}
+      <rect x="${n1(10 + ((t * 40) % 140))}" y="${-140 + 4 * 30 + 24}" width="10" height="20" fill="#fff" opacity="${Math.sin(t * 6) > 0 ? 1 : 0}"/>
+      <rect x="-40" y="90" width="80" height="60" fill="#b8b2a4" stroke="${LN}" stroke-width="4"/><rect x="-240" y="150" width="480" height="60" rx="10" fill="#d8d2c4" stroke="${LN}" stroke-width="4"/>
+      ${Array.from({ length: 24 }, (_, i) => `<rect x="${-224 + (i % 12) * 38}" y="${160 + Math.floor(i / 12) * 22}" width="30" height="16" rx="3" fill="#f2eee4"/>`).join("")}`;
+  },
+  iglesia(o) { // una iglesia de piedra con rosetón y campanario (≈ 540 de alto, base en y 0): luz 0-1 (puerta y rosetón encendidos), campanario
+    const LN = TINTA_R, L = lim(o.luz ?? 0.6), id = uid("ig");
+    return `<defs>${lin(id, [[0, "#f2e6cc"], [1, "#c8b08a"]])}${TEXTURA}</defs><ellipse cx="0" cy="6" rx="320" ry="18" fill="#000" opacity="0.3" style="filter:blur(8px)"/>
+      ${o.campanario === false ? "" : `<rect x="150" y="-460" width="110" height="460" fill="url(#${id})" stroke="${LN}" stroke-width="4"/><path d="M 140 -460 L 205 -540 L 270 -460 Z" fill="#c8704a" stroke="${LN}" stroke-width="4"/><rect x="185" y="-420" width="40" height="64" rx="20" fill="#2a1e16"/>`}
+      <path d="M -220 0 V -300 L 0 -420 L 220 -300 V 0 Z" fill="url(#${id})" stroke="${LN}" stroke-width="5"/><path d="M -220 0 V -300 L 0 -420 L 220 -300 V 0 Z" fill="url(#texRel)" opacity="0.12"/>
+      <path d="M -236 -296 L 0 -434 L 236 -296" stroke="#e6d8bc" stroke-width="12" fill="none"/>
+      <circle cx="0" cy="-270" r="62" fill="${L > 0 ? "#ffcf7a" : "#3a2a20"}" stroke="#8a6a4a" stroke-width="8"/>${Array.from({ length: 8 }, (_, i) => `<path d="M 0 -270 L ${n1(Math.cos((i * Math.PI) / 4) * 58)} ${n1(-270 + Math.sin((i * Math.PI) / 4) * 58)}" stroke="#8a6a4a" stroke-width="5"/>`).join("")}
+      <path d="M -60 0 V -110 A 60 60 0 0 1 60 -110 V 0 Z" fill="${L > 0 ? "#ffcf7a" : "#2a1e16"}" stroke="#8a6a4a" stroke-width="6"/>
+      ${L > 0 ? luz(0, -60, 160 * L, "#ffb860", 0.55 * L) + luz(0, -270, 110 * L, "#ffd890", 0.5 * L) : ""}
+      ${[-150, 150].map((x) => `<path d="M ${x - 20} -150 V -220 A 20 20 0 0 1 ${x + 20} -220 V -150 Z" fill="${L > 0 ? "#e8b860" : "#2a1e16"}" opacity="0.9"/>`).join("")}`;
+  },
   aureola(o) { // el halo dorado: radio
     const R = o.radio ?? 90;
     return `${luz(0, 0, R * 1.3, "#ffd36a", 0.5)}<circle r="${R}" fill="none" stroke="#ffe08a" stroke-width="${n1(R * 0.12)}"/><circle r="${R}" fill="none" stroke="#fff6d0" stroke-width="${n1(R * 0.04)}"/>`;
@@ -700,7 +862,7 @@ export const PARAMETROS_RELATO = {
   globo: "texto, tamano, halo (color), cola izq|der|ninguna, fuerza", globos: "textos [..], progreso 0-1 (se anima), ancho, alto, tamano, desde [x, y], halo",
   dato: "valor (se anima), unidad, decimales, texto, tamano", multitud: "GRANDE (y 0 = fila del fondo): ancho, alto, filas, densidad, luces 0-1, brazos 0-1, banderas",
   fachada: "GRANDE (y 0 = base): ancho, alto, cupula, columnas, luz 0-1, emblema llaves|cruz|ninguno, figura (vestuario), brazos 0-1",
-  balcon: "luz 0-1, emblema, figura (vestuario), brazos 0-1 (≈ 1040 × 1200)", figura: "vestuario monje|monja|religiosa|nina|papa|reina|rey|campesino|mujer|soldado|nino|angel|virgen|jesus|silueta, cara serena|atenta|preocupada|llora|feliz|sorprendida, pose quieta|senala|reza|carga (con bebé)|abraza|esconde (brazos cruzados)|bendice, brazos 0-1, barba no|oscura|blanca|castaña|gris, color (túnica), pelo, capucha (false: sin ella), corona, brillo 0-1 (luz cálida en el pecho), aureola, corte",
+  balcon: "luz 0-1, emblema, figura (vestuario), brazos 0-1 (≈ 1040 × 1200)", figura: "vestuario medico|enfermera|joven|monje|monja|religiosa|nina|papa|reina|rey|campesino|mujer|soldado|nino|angel|virgen|jesus|silueta, cara serena|atenta|preocupada|llora|feliz|sorprendida, pose quieta|senala|reza|carga (con bebé)|abraza|esconde (brazos cruzados)|bendice, brazos 0-1, barba no|oscura|blanca|castaña|gris, color (túnica), pelo, capucha (false: sin ella), corona, brillo 0-1 (luz cálida en el pecho), aureola, corte",
   bebe: "cara duerme|llora|sonrie (primerísimo primer plano, ≈ 600 de alto)",
   oveja: "mira izquierda|derecha", encina: "semilla (≈ 520 de alto, apoyada en y 260)", alma: "tono negra|bronceada (arde desde dentro)",
   letrero: "texto (líneas con |), brillo 0-1", convento: "(≈ 360 de alto)", suscribir: "canal, pulsa 0-1 (se anima: el cursor llega y pulsa; la campana suena)",
@@ -708,7 +870,12 @@ export const PARAMETROS_RELATO = {
   documento: "titulo, lineas [..], progreso 0-1 (se anima), trazo cruz|ninguno, pie, ancho, alto", mapa: "puntos [[x, y]..] (-1 a 1), progreso 0-1 (se anima), rutas, etiqueta, ancho, alto, semilla",
   senalar: "manga (color); la punta del dedo en (0, 0), usar rot para orientarla", cruz: "material madera|oro, brillo 0-1", aureola: "radio",
   barca: "≈ 950 de ancho: balanceo (grados), gente [colores], dormido (Jesús en la popa), miedo, vela false", olas: "primer plano: ancho, alto, fuerza 0-1",
-  lluvia: "ancho, alto, fuerza 0-1", tumba: "abierta 0-1 (se anima: la piedra rueda), luz 0-1", pan: "la torta sobre brasas y la vasija", cama: "color (de la manta)",
+  lluvia: "ancho, alto, fuerza 0-1",
+  camilla: "la cama de terapia intensiva con la paciente (≈ 900 de ancho, base en y 160): despierta 0-1 (se anima), vendaje, tubo, pelo, manta",
+  signos: "el monitor de signos vitales (≈ 330 × 230 y su brazo): ritmo, plano 0-1, color", telefono: "el celular (≈ 300 × 600): suena 0-1 (se anima), texto (líneas con |)",
+  bicicleta: "de lado (≈ 620 de ancho, ruedas en y 0): gira (vueltas/s), color", escaner: "la tomografía en su caja de luz (≈ 760 × 560): mancha 0-1 (se anima), marca",
+  sepulcro: "la tumba con frente de vidrio que brilla, flores, velas y cartas (≈ 980 de ancho, base en y 200): luz 0-1, cartas (n)",
+  computadora: "de escritorio, pantalla encendida (≈ 480 × 440)", iglesia: "de piedra con rosetón y campanario (≈ 540 de alto, base en y 0): luz 0-1, campanario", tumba: "abierta 0-1 (se anima: la piedra rueda), luz 0-1", pan: "la torta sobre brasas y la vasija", cama: "color (de la manta)",
 };
 
 // ================================================================== ACABADO Y SUBTÍTULOS

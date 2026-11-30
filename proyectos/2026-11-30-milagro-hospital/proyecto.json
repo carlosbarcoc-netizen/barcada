@@ -574,7 +574,7 @@
         {
           "desde": 2,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -595,44 +595,25 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": true
               },
               {
-                "pieza": "pulso",
+                "pieza": "signos",
                 "x": 1200,
-                "y": 330,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 0.85
               },
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 1500,
                 "y": 600,
                 "escala": 1.3,
@@ -643,8 +624,8 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
@@ -688,7 +669,7 @@
         {
           "desde": 4,
           "dibujo": {
-            "fondo": "relato-monasterio",
+            "fondo": "relato-pasillo",
             "camara": [
               [
                 0,
@@ -714,7 +695,7 @@
                 "color": "#8a5a7a",
                 "pelo": "#3a2416",
                 "x": 960,
-                "y": 560,
+                "y": 600,
                 "escala": 1.5,
                 "entra": "ninguna",
                 "dura": 0.8,
@@ -727,7 +708,7 @@
         {
           "desde": 5,
           "dibujo": {
-            "fondo": "relato-monasterio",
+            "fondo": "relato-pasillo",
             "camara": [
               [
                 0,
@@ -753,22 +734,11 @@
                 "color": "#8a5a7a",
                 "pelo": "#3a2416",
                 "x": 960,
-                "y": 560,
+                "y": 600,
                 "escala": 1.5,
                 "entra": "ninguna",
                 "dura": 0.8,
                 "cara": "atenta"
-              },
-              {
-                "pieza": "resplandor",
-                "x": 1500,
-                "y": 400,
-                "entra": "aparece",
-                "dura": 0.8,
-                "radio": 500,
-                "opacidad": 0.25,
-                "capa": -1,
-                "en": 2.5
               }
             ]
           }
@@ -797,12 +767,13 @@
             ],
             "elementos": [
               {
-                "pieza": "convento",
+                "pieza": "iglesia",
                 "x": 720,
-                "y": 600,
+                "y": 640,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1
+                "escala": 0.75,
+                "luz": 0.4
               },
               {
                 "pieza": "convento",
@@ -869,14 +840,14 @@
             ],
             "elementos": [
               {
-                "pieza": "celular",
+                "pieza": "telefono",
                 "x": 960,
-                "y": 520,
+                "y": 540,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "pantalla": "Hospital",
-                "encendida": 1,
-                "escala": 1.4
+                "texto": "Hospital Careggi|llamando…",
+                "suena": 1,
+                "escala": 1
               }
             ]
           }
@@ -1187,7 +1158,7 @@
         {
           "desde": 14,
           "dibujo": {
-            "fondo": "relato-noche",
+            "fondo": "relato-ciudad",
             "camara": [
               [
                 0,
@@ -1206,21 +1177,9 @@
                 }
               ]
             ],
-            "elementos": [
-              {
-                "pieza": "fachada",
-                "x": 960,
-                "y": 740,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.85,
-                "cupula": true,
-                "emblema": "cruz",
-                "luz": 0.5
-              }
-            ],
+            "elementos": [],
             "fondoOpts": {
-              "suelo": 734
+              "hora": "noche"
             }
           }
         },
@@ -1275,7 +1234,7 @@
         {
           "desde": 16,
           "dibujo": {
-            "fondo": "relato-noche",
+            "fondo": "relato-ciudad",
             "camara": [
               [
                 0,
@@ -1295,17 +1254,6 @@
               ]
             ],
             "elementos": [
-              {
-                "pieza": "fachada",
-                "x": 960,
-                "y": 740,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.85,
-                "cupula": true,
-                "emblema": "cruz",
-                "luz": 0.5
-              },
               {
                 "pieza": "figura",
                 "vestuario": "mujer",
@@ -1329,14 +1277,14 @@
               }
             ],
             "fondoOpts": {
-              "suelo": 734
+              "hora": "noche"
             }
           }
         },
         {
           "desde": 17,
           "dibujo": {
-            "fondo": "relato-noche",
+            "fondo": "relato-ciudad",
             "camara": [
               [
                 0,
@@ -1356,17 +1304,6 @@
               ]
             ],
             "elementos": [
-              {
-                "pieza": "fachada",
-                "x": 960,
-                "y": 740,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.85,
-                "cupula": true,
-                "emblema": "cruz",
-                "luz": 0.5
-              },
               {
                 "pieza": "figura",
                 "vestuario": "mujer",
@@ -1406,14 +1343,14 @@
               }
             ],
             "fondoOpts": {
-              "suelo": 734
+              "hora": "noche"
             }
           }
         },
         {
           "desde": 18,
           "dibujo": {
-            "fondo": "relato-noche",
+            "fondo": "relato-ciudad",
             "camara": [
               [
                 0,
@@ -1434,15 +1371,24 @@
             ],
             "elementos": [
               {
-                "pieza": "fachada",
-                "x": 960,
-                "y": 740,
+                "pieza": "bicicleta",
+                "x": 300,
+                "y": 880,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.85,
-                "cupula": true,
-                "emblema": "cruz",
-                "luz": 0.5
+                "escala": 0.55,
+                "gira": 1.2,
+                "mueve": [
+                  [
+                    4.5,
+                    {
+                      "x": 1500,
+                      "y": 880,
+                      "escala": 0.55,
+                      "rot": 0
+                    }
+                  ]
+                ]
               },
               {
                 "pieza": "figura",
@@ -1450,8 +1396,8 @@
                 "color": "#5a8ac0",
                 "pelo": "#2a1810",
                 "x": 300,
-                "y": 700,
-                "escala": 0.8,
+                "y": 760,
+                "escala": 0.7,
                 "entra": "ninguna",
                 "dura": 0.8,
                 "cara": "feliz",
@@ -1459,9 +1405,9 @@
                   [
                     4.5,
                     {
-                      "x": 1600,
-                      "y": 700,
-                      "escala": 0.8,
+                      "x": 1500,
+                      "y": 760,
+                      "escala": 0.7,
                       "rot": 0
                     }
                   ]
@@ -1469,14 +1415,14 @@
               }
             ],
             "fondoOpts": {
-              "suelo": 734
+              "hora": "noche"
             }
           }
         },
         {
           "desde": 19,
           "dibujo": {
-            "fondo": "relato-noche",
+            "fondo": "relato-ciudad",
             "camara": [
               [
                 0,
@@ -1497,15 +1443,24 @@
             ],
             "elementos": [
               {
-                "pieza": "fachada",
-                "x": 960,
-                "y": 740,
+                "pieza": "bicicleta",
+                "x": 400,
+                "y": 880,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.85,
-                "cupula": true,
-                "emblema": "cruz",
-                "luz": 0.5
+                "escala": 0.55,
+                "gira": 1.2,
+                "mueve": [
+                  [
+                    4,
+                    {
+                      "x": 1300,
+                      "y": 880,
+                      "escala": 0.55,
+                      "rot": 0
+                    }
+                  ]
+                ]
               },
               {
                 "pieza": "figura",
@@ -1513,8 +1468,8 @@
                 "color": "#5a8ac0",
                 "pelo": "#2a1810",
                 "x": 400,
-                "y": 700,
-                "escala": 0.8,
+                "y": 760,
+                "escala": 0.7,
                 "entra": "ninguna",
                 "dura": 0.8,
                 "mueve": [
@@ -1522,8 +1477,8 @@
                     4,
                     {
                       "x": 1300,
-                      "y": 700,
-                      "escala": 0.8,
+                      "y": 760,
+                      "escala": 0.7,
                       "rot": 0
                     }
                   ]
@@ -1532,7 +1487,7 @@
               {
                 "pieza": "dato",
                 "x": 960,
-                "y": 280,
+                "y": 300,
                 "entra": "rebote",
                 "dura": 0.5,
                 "tamano": 72,
@@ -1541,7 +1496,7 @@
               }
             ],
             "fondoOpts": {
-              "suelo": 734
+              "hora": "noche"
             }
           }
         },
@@ -1569,13 +1524,22 @@
             ],
             "elementos": [
               {
+                "pieza": "bicicleta",
+                "x": 1200,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8,
+                "rot": 70
+              },
+              {
                 "pieza": "figura",
                 "vestuario": "mujer",
                 "color": "#5a8ac0",
                 "pelo": "#2a1810",
-                "x": 960,
-                "y": 560,
-                "escala": 1.5,
+                "x": 700,
+                "y": 600,
+                "escala": 1.4,
                 "entra": "ninguna",
                 "dura": 0.8,
                 "cara": "sorprendida",
@@ -1734,7 +1698,7 @@
         {
           "desde": 24,
           "dibujo": {
-            "fondo": "relato-monasterio",
+            "fondo": "relato-pasillo",
             "camara": [
               [
                 0,
@@ -1756,12 +1720,9 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 760,
-                "y": 560,
+                "y": 600,
                 "escala": 1.5,
                 "entra": "ninguna",
                 "dura": 0.8,
@@ -1769,11 +1730,10 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#eef2f5",
-                "pelo": "#5a3a20",
+                "vestuario": "medico",
+                "pelo": "#6a3a1e",
                 "x": 1160,
-                "y": 560,
+                "y": 600,
                 "escala": 1.5,
                 "entra": "aparece",
                 "dura": 0.8,
@@ -1807,18 +1767,18 @@
             ],
             "elementos": [
               {
-                "pieza": "cerebro",
+                "pieza": "escaner",
                 "x": 960,
                 "y": 480,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1.6,
-                "brilla": 0.3
+                "escala": 1,
+                "marca": true
               },
               {
                 "pieza": "globo",
                 "x": 960,
-                "y": 860,
+                "y": 900,
                 "entra": "rebote",
                 "dura": 0.5,
                 "texto": "Hemorragia",
@@ -1853,13 +1813,12 @@
             ],
             "elementos": [
               {
-                "pieza": "cerebro",
+                "pieza": "escaner",
                 "x": 960,
-                "y": 520,
+                "y": 540,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1.5,
-                "brilla": 0.2
+                "escala": 1.15
               }
             ]
           }
@@ -1867,7 +1826,7 @@
         {
           "desde": 27,
           "dibujo": {
-            "fondo": "relato-monasterio",
+            "fondo": "relato-pasillo",
             "camara": [
               [
                 0,
@@ -1889,12 +1848,9 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 660,
-                "y": 560,
+                "y": 600,
                 "escala": 1.4,
                 "entra": "ninguna",
                 "dura": 0.8,
@@ -1902,26 +1858,22 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#eef2f5",
-                "pelo": "#5a3a20",
+                "vestuario": "enfermera",
                 "x": 960,
-                "y": 560,
+                "y": 600,
                 "escala": 1.4,
                 "entra": "ninguna",
                 "dura": 0.8
               },
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#8a8a8a",
+                "vestuario": "medico",
                 "x": 1260,
-                "y": 560,
+                "y": 600,
                 "escala": 1.4,
                 "entra": "ninguna",
-                "dura": 0.8
+                "dura": 0.8,
+                "pelo": "#8a8a8a"
               }
             ]
           }
@@ -2010,16 +1962,16 @@
             ],
             "elementos": [
               {
-                "pieza": "cerebro",
-                "x": 760,
+                "pieza": "escaner",
+                "x": 720,
                 "y": 520,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1.4
+                "escala": 0.9
               },
               {
                 "pieza": "globo",
-                "x": 1380,
+                "x": 1480,
                 "y": 520,
                 "entra": "rebote",
                 "dura": 0.5,
@@ -2033,7 +1985,7 @@
         {
           "desde": 30,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -2054,36 +2006,20 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": true
               },
               {
-                "pieza": "pulso",
-                "x": 1360,
-                "y": 330,
+                "pieza": "signos",
+                "x": 1380,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 0.85
               },
               {
@@ -2099,15 +2035,15 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
         {
           "desde": 31,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -2128,36 +2064,20 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": true
               },
               {
-                "pieza": "pulso",
-                "x": 1360,
-                "y": 330,
+                "pieza": "signos",
+                "x": 1380,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 0.85
               },
               {
@@ -2172,15 +2092,15 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
         {
           "desde": 32,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -2201,49 +2121,33 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": true
               },
               {
-                "pieza": "pulso",
+                "pieza": "signos",
                 "x": 1200,
                 "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 1.1
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
         {
           "desde": 33,
           "dibujo": {
-            "fondo": "relato-monasterio",
+            "fondo": "relato-pasillo",
             "camara": [
               [
                 0,
@@ -2265,12 +2169,9 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 700,
-                "y": 560,
+                "y": 600,
                 "escala": 1.5,
                 "entra": "ninguna",
                 "dura": 0.8,
@@ -2282,7 +2183,7 @@
                 "color": "#8a5a7a",
                 "pelo": "#3a2416",
                 "x": 1220,
-                "y": 560,
+                "y": 600,
                 "escala": 1.5,
                 "entra": "aparece",
                 "dura": 0.8,
@@ -2343,7 +2244,7 @@
         {
           "desde": 35,
           "dibujo": {
-            "fondo": "relato-monasterio",
+            "fondo": "relato-pasillo",
             "camara": [
               [
                 0,
@@ -2480,7 +2381,7 @@
         {
           "desde": 38,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -2501,36 +2402,20 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": true
               },
               {
-                "pieza": "pulso",
+                "pieza": "signos",
                 "x": 1180,
-                "y": 330,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 0.85
               },
               {
@@ -2538,8 +2423,8 @@
                 "vestuario": "mujer",
                 "color": "#8a5a7a",
                 "pelo": "#3a2416",
-                "x": 1450,
-                "y": 620,
+                "x": 1580,
+                "y": 640,
                 "escala": 1.3,
                 "entra": "aparece",
                 "dura": 0.8,
@@ -2548,15 +2433,15 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
         {
           "desde": 39,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -2577,36 +2462,20 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": true
               },
               {
-                "pieza": "pulso",
-                "x": 1360,
-                "y": 330,
+                "pieza": "signos",
+                "x": 1380,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 0.85
               },
               {
@@ -2641,15 +2510,15 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
         {
           "desde": 40,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -2670,42 +2539,26 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": true
               },
               {
-                "pieza": "pulso",
-                "x": 1360,
-                "y": 330,
+                "pieza": "signos",
+                "x": 1380,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 0.85
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
@@ -2763,7 +2616,7 @@
         {
           "desde": 42,
           "dibujo": {
-            "fondo": "relato-monasterio",
+            "fondo": "relato-pasillo",
             "camara": [
               [
                 0,
@@ -2785,12 +2638,9 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 760,
-                "y": 560,
+                "y": 600,
                 "escala": 1.5,
                 "entra": "ninguna",
                 "dura": 0.8,
@@ -2798,11 +2648,10 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#eef2f5",
-                "pelo": "#5a3a20",
+                "vestuario": "medico",
+                "pelo": "#6a3a1e",
                 "x": 1160,
-                "y": 560,
+                "y": 600,
                 "escala": 1.5,
                 "entra": "ninguna",
                 "dura": 0.8,
@@ -2918,12 +2767,13 @@
             ],
             "elementos": [
               {
-                "pieza": "convento",
+                "pieza": "iglesia",
                 "x": 720,
-                "y": 600,
+                "y": 640,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1
+                "escala": 0.75,
+                "luz": 0.4
               },
               {
                 "pieza": "convento",
@@ -2978,30 +2828,13 @@
             ],
             "elementos": [
               {
-                "pieza": "cruz",
+                "pieza": "sepulcro",
                 "x": 960,
-                "y": 330,
+                "y": 760,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.7,
-                "material": "oro",
-                "brillo": 0.7
-              },
-              {
-                "pieza": "vela",
-                "x": 560,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "vela",
-                "x": 1360,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
+                "escala": 0.95,
+                "cartas": 5
               },
               {
                 "pieza": "globo",
@@ -3041,10 +2874,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#d04a46",
-                "pelo": "#3a2416",
+                "vestuario": "joven",
                 "x": 960,
                 "y": 610,
                 "escala": 2.3,
@@ -3161,10 +2991,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#d04a46",
-                "pelo": "#3a2416",
+                "vestuario": "joven",
                 "x": 760,
                 "y": 600,
                 "escala": 1.4,
@@ -3183,13 +3010,12 @@
                 "en": 2.5
               },
               {
-                "pieza": "laptop",
+                "pieza": "computadora",
                 "x": 1500,
-                "y": 640,
+                "y": 620,
                 "entra": "aparece",
                 "dura": 0.8,
-                "escala": 0.8,
-                "pantalla": "</>",
+                "escala": 0.7,
                 "en": 4.5
               }
             ],
@@ -3224,10 +3050,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#d04a46",
-                "pelo": "#3a2416",
+                "vestuario": "joven",
                 "x": 700,
                 "y": 600,
                 "escala": 1.4,
@@ -3236,13 +3059,12 @@
                 "cara": "atenta"
               },
               {
-                "pieza": "laptop",
+                "pieza": "computadora",
                 "x": 1240,
-                "y": 600,
+                "y": 580,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1.1,
-                "pantalla": "</>"
+                "escala": 1
               }
             ],
             "fondoOpts": {
@@ -3290,13 +3112,12 @@
                 "rot": -2
               },
               {
-                "pieza": "laptop",
+                "pieza": "computadora",
                 "x": 1360,
-                "y": 600,
+                "y": 560,
                 "entra": "aparece",
                 "dura": 0.8,
                 "escala": 0.9,
-                "pantalla": "✚",
                 "en": 2
               }
             ]
@@ -3327,10 +3148,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#d04a46",
-                "pelo": "#3a2416",
+                "vestuario": "joven",
                 "x": 640,
                 "y": 610,
                 "escala": 2.3,
@@ -3367,7 +3185,7 @@
         {
           "desde": 53,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -3388,33 +3206,21 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#b8a080"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#d04a46",
-                "pelo": "#3a2416",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena",
-                "pose": "esconde"
+                "escala": 1,
+                "tubo": false,
+                "vendaje": false,
+                "pelo": "#3a2416",
+                "manta": "#c8a06a"
               },
               {
                 "pieza": "dato",
                 "x": 1400,
-                "y": 280,
+                "y": 300,
                 "entra": "rebote",
                 "dura": 0.5,
                 "tamano": 72,
@@ -3423,8 +3229,8 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
@@ -3452,12 +3258,13 @@
             ],
             "elementos": [
               {
-                "pieza": "convento",
+                "pieza": "iglesia",
                 "x": 720,
-                "y": 600,
+                "y": 640,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1
+                "escala": 0.75,
+                "luz": 0.4
               },
               {
                 "pieza": "convento",
@@ -3512,39 +3319,22 @@
             ],
             "elementos": [
               {
-                "pieza": "cruz",
+                "pieza": "sepulcro",
                 "x": 960,
-                "y": 330,
+                "y": 760,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.7,
-                "material": "oro",
-                "brillo": 0.7
-              },
-              {
-                "pieza": "vela",
-                "x": 560,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "vela",
-                "x": 1360,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
+                "escala": 0.95,
+                "cartas": 5
               },
               {
                 "pieza": "multitud",
                 "x": 960,
-                "y": 720,
+                "y": 880,
                 "entra": "ninguna",
                 "dura": 0.8,
                 "ancho": 2300,
-                "alto": 360,
+                "alto": 220,
                 "luces": 0.6,
                 "densidad": 0.6
               }
@@ -3694,12 +3484,13 @@
             ],
             "elementos": [
               {
-                "pieza": "convento",
+                "pieza": "iglesia",
                 "x": 720,
-                "y": 600,
+                "y": 640,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1
+                "escala": 0.75,
+                "luz": 0.4
               },
               {
                 "pieza": "convento",
@@ -3756,12 +3547,13 @@
             ],
             "elementos": [
               {
-                "pieza": "convento",
+                "pieza": "iglesia",
                 "x": 720,
-                "y": 600,
+                "y": 640,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1
+                "escala": 0.75,
+                "luz": 0.4
               },
               {
                 "pieza": "convento",
@@ -3838,39 +3630,22 @@
             ],
             "elementos": [
               {
-                "pieza": "cruz",
+                "pieza": "sepulcro",
                 "x": 960,
-                "y": 330,
+                "y": 760,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.7,
-                "material": "oro",
-                "brillo": 0.7
-              },
-              {
-                "pieza": "vela",
-                "x": 560,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "vela",
-                "x": 1360,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
+                "escala": 0.95,
+                "cartas": 5
               },
               {
                 "pieza": "figura",
                 "vestuario": "mujer",
                 "color": "#8a5a7a",
                 "pelo": "#3a2416",
-                "x": 960,
-                "y": 600,
-                "escala": 1.4,
+                "x": 400,
+                "y": 640,
+                "escala": 1.3,
                 "entra": "aparece",
                 "dura": 0.8,
                 "pose": "reza",
@@ -3905,30 +3680,13 @@
             ],
             "elementos": [
               {
-                "pieza": "cruz",
+                "pieza": "sepulcro",
                 "x": 960,
-                "y": 330,
+                "y": 760,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.7,
-                "material": "oro",
-                "brillo": 0.7
-              },
-              {
-                "pieza": "vela",
-                "x": 560,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "vela",
-                "x": 1360,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
+                "escala": 0.95,
+                "cartas": 5
               },
               {
                 "pieza": "figura",
@@ -4032,45 +3790,13 @@
             ],
             "elementos": [
               {
-                "pieza": "cruz",
-                "x": 960,
-                "y": 330,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.7,
-                "material": "oro",
-                "brillo": 0.7
-              },
-              {
-                "pieza": "vela",
-                "x": 560,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "vela",
-                "x": 1360,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "documento",
+                "pieza": "sepulcro",
                 "x": 960,
                 "y": 760,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "",
-                "lineas": [
-                  ""
-                ],
-                "escala": 0.4,
-                "ancho": 640,
-                "alto": 760,
-                "rot": -8
+                "escala": 0.95,
+                "cartas": 7
               },
               {
                 "pieza": "resplandor",
@@ -4178,12 +3904,13 @@
             ],
             "elementos": [
               {
-                "pieza": "convento",
+                "pieza": "iglesia",
                 "x": 720,
-                "y": 600,
+                "y": 640,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1
+                "escala": 0.75,
+                "luz": 0.4
               },
               {
                 "pieza": "convento",
@@ -4202,14 +3929,14 @@
                 "escala": 0.6
               },
               {
-                "pieza": "celular",
+                "pieza": "telefono",
                 "x": 1400,
-                "y": 460,
+                "y": 520,
                 "entra": "aparece",
                 "dura": 0.8,
-                "pantalla": "Hospital Careggi",
-                "encendida": 1,
-                "escala": 1.1,
+                "texto": "Hospital Careggi|llamando…",
+                "suena": 1,
+                "escala": 0.75,
                 "en": 1
               }
             ]
@@ -4239,14 +3966,14 @@
             ],
             "elementos": [
               {
-                "pieza": "celular",
+                "pieza": "telefono",
                 "x": 960,
-                "y": 520,
+                "y": 540,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "pantalla": "Hospital Careggi",
-                "encendida": 1,
-                "escala": 1.5
+                "texto": "Hospital Careggi|llamando…",
+                "suena": 1,
+                "escala": 1.1
               }
             ]
           }
@@ -4254,7 +3981,7 @@
         {
           "desde": 67,
           "dibujo": {
-            "fondo": "relato-monasterio",
+            "fondo": "relato-campo",
             "camara": [
               [
                 0,
@@ -4279,7 +4006,7 @@
                 "vestuario": "mujer",
                 "color": "#8a5a7a",
                 "pelo": "#3a2416",
-                "x": 960,
+                "x": 760,
                 "y": 800,
                 "escala": 3.2,
                 "entra": "ninguna",
@@ -4287,14 +4014,14 @@
                 "cara": "preocupada"
               },
               {
-                "pieza": "celular",
-                "x": 1460,
+                "pieza": "telefono",
+                "x": 1420,
                 "y": 560,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "pantalla": "Hospital Careggi",
-                "encendida": 1,
-                "escala": 0.9
+                "texto": "Hospital Careggi|llamando…",
+                "suena": 1,
+                "escala": 0.75
               }
             ]
           }
@@ -4340,7 +4067,7 @@
         {
           "desde": 69,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -4361,37 +4088,22 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": false
               },
               {
-                "pieza": "pulso",
-                "x": 1360,
-                "y": 330,
+                "pieza": "signos",
+                "x": 1380,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "RESPIRA SOLA",
-                "estado": "vivo",
-                "escala": 0.85
+                "escala": 0.85,
+                "ritmo": 88
               },
               {
                 "pieza": "globo",
@@ -4406,15 +4118,15 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
         {
           "desde": 70,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -4435,43 +4147,26 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena",
-                "brillo": 0.6
+                "escala": 1,
+                "tubo": false
               },
               {
-                "pieza": "pulso",
-                "x": 1360,
-                "y": 330,
+                "pieza": "signos",
+                "x": 1380,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 0.85
               },
               {
                 "pieza": "resplandor",
-                "x": 780,
-                "y": 640,
+                "x": 560,
+                "y": 680,
                 "entra": "aparece",
                 "dura": 0.8,
                 "radio": 500,
@@ -4481,15 +4176,15 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
         {
           "desde": 71,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -4510,49 +4205,33 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": false
               },
               {
-                "pieza": "pulso",
-                "x": 1360,
-                "y": 330,
+                "pieza": "signos",
+                "x": 1380,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 0.85
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
         {
           "desde": 72,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -4573,36 +4252,32 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "atenta"
+                "escala": 1,
+                "tubo": false,
+                "params": {
+                  "despierta": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                }
               },
               {
-                "pieza": "pulso",
-                "x": 1360,
-                "y": 330,
+                "pieza": "signos",
+                "x": 1380,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "UCI · VALERIA",
-                "estado": "vivo",
                 "escala": 0.85
               },
               {
@@ -4628,8 +4303,8 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
@@ -4709,7 +4384,7 @@
         {
           "desde": 75,
           "dibujo": {
-            "fondo": "relato-noche",
+            "fondo": "relato-pasillo",
             "camara": [
               [
                 0,
@@ -4730,17 +4405,18 @@
             ],
             "elementos": [
               {
-                "pieza": "cerebro",
-                "x": 760,
+                "pieza": "escaner",
+                "x": 700,
                 "y": 520,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1.4
+                "escala": 0.95,
+                "marca": true
               },
               {
                 "pieza": "dato",
-                "x": 1400,
-                "y": 300,
+                "x": 1450,
+                "y": 360,
                 "entra": "rebote",
                 "dura": 0.5,
                 "tamano": 72,
@@ -4749,7 +4425,7 @@
               },
               {
                 "pieza": "dato",
-                "x": 1400,
+                "x": 1450,
                 "y": 640,
                 "entra": "rebote",
                 "dura": 0.5,
@@ -4763,7 +4439,7 @@
         {
           "desde": 76,
           "dibujo": {
-            "fondo": "relato-monasterio",
+            "fondo": "relato-pasillo",
             "camara": [
               [
                 0,
@@ -4785,12 +4461,9 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 700,
-                "y": 560,
+                "y": 600,
                 "escala": 1.5,
                 "entra": "ninguna",
                 "dura": 0.8,
@@ -4831,13 +4504,24 @@
             ],
             "elementos": [
               {
-                "pieza": "cerebro",
+                "pieza": "escaner",
                 "x": 960,
-                "y": 500,
+                "y": 480,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1.6,
-                "brilla": 1
+                "escala": 1,
+                "params": {
+                  "mancha": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      2.5,
+                      0
+                    ]
+                  ]
+                }
               },
               {
                 "pieza": "globo",
@@ -4848,7 +4532,7 @@
                 "texto": "Hemorragia: ya no está",
                 "tamano": 52,
                 "halo": "#fff1c4",
-                "en": 1.6
+                "en": 2.6
               }
             ]
           }
@@ -4856,7 +4540,7 @@
         {
           "desde": 78,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -4877,47 +4561,29 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "atenta"
+                "escala": 1,
+                "tubo": false,
+                "despierta": 1
               },
               {
-                "pieza": "pulso",
-                "x": 1200,
-                "y": 330,
+                "pieza": "signos",
+                "x": 1300,
+                "y": 380,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "titulo": "ALTA DE UCI",
-                "estado": "vivo",
                 "escala": 0.85
               },
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
-                "x": 1520,
+                "vestuario": "medico",
+                "x": 1560,
                 "y": 620,
-                "escala": 1.3,
+                "escala": 1.25,
                 "entra": "aparece",
                 "dura": 0.8,
                 "cara": "feliz",
@@ -4925,8 +4591,8 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
@@ -5177,12 +4843,13 @@
             ],
             "elementos": [
               {
-                "pieza": "convento",
+                "pieza": "iglesia",
                 "x": 720,
-                "y": 600,
+                "y": 640,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1
+                "escala": 0.75,
+                "luz": 0.4
               },
               {
                 "pieza": "convento",
@@ -5271,39 +4938,22 @@
             ],
             "elementos": [
               {
-                "pieza": "cruz",
+                "pieza": "sepulcro",
                 "x": 960,
-                "y": 330,
+                "y": 760,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.7,
-                "material": "oro",
-                "brillo": 0.7
-              },
-              {
-                "pieza": "vela",
-                "x": 560,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "vela",
-                "x": 1360,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
+                "escala": 0.95,
+                "cartas": 5
               },
               {
                 "pieza": "figura",
                 "vestuario": "mujer",
                 "color": "#5a8ac0",
                 "pelo": "#2a1810",
-                "x": 780,
-                "y": 600,
-                "escala": 1.3,
+                "x": 360,
+                "y": 640,
+                "escala": 1.2,
                 "entra": "ninguna",
                 "dura": 0.8,
                 "pose": "reza",
@@ -5314,8 +4964,8 @@
                 "vestuario": "mujer",
                 "color": "#8a5a7a",
                 "pelo": "#3a2416",
-                "x": 1140,
-                "y": 600,
+                "x": 1560,
+                "y": 640,
                 "escala": 1.3,
                 "entra": "aparece",
                 "dura": 0.8,
@@ -5350,39 +5000,22 @@
             ],
             "elementos": [
               {
-                "pieza": "cruz",
+                "pieza": "sepulcro",
                 "x": 960,
-                "y": 330,
+                "y": 760,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.7,
-                "material": "oro",
-                "brillo": 0.7
-              },
-              {
-                "pieza": "vela",
-                "x": 560,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "vela",
-                "x": 1360,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
+                "escala": 0.95,
+                "cartas": 5
               },
               {
                 "pieza": "figura",
                 "vestuario": "mujer",
                 "color": "#5a8ac0",
                 "pelo": "#2a1810",
-                "x": 780,
-                "y": 600,
-                "escala": 1.3,
+                "x": 360,
+                "y": 640,
+                "escala": 1.2,
                 "entra": "ninguna",
                 "dura": 0.8,
                 "cara": "feliz",
@@ -5393,8 +5026,8 @@
                 "vestuario": "mujer",
                 "color": "#8a5a7a",
                 "pelo": "#3a2416",
-                "x": 1140,
-                "y": 600,
+                "x": 1560,
+                "y": 640,
                 "escala": 1.3,
                 "entra": "ninguna",
                 "dura": 0.8,
@@ -5632,10 +5265,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 560,
                 "y": 560,
                 "escala": 1.4,
@@ -5645,9 +5275,8 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#eef2f5",
-                "pelo": "#5a3a20",
+                "vestuario": "medico",
+                "pelo": "#6a3a1e",
                 "x": 960,
                 "y": 560,
                 "escala": 1.4,
@@ -5657,10 +5286,7 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 1360,
                 "y": 560,
                 "escala": 1.4,
@@ -5706,10 +5332,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 560,
                 "y": 560,
                 "escala": 1.4,
@@ -5719,9 +5342,8 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#eef2f5",
-                "pelo": "#5a3a20",
+                "vestuario": "medico",
+                "pelo": "#6a3a1e",
                 "x": 960,
                 "y": 560,
                 "escala": 1.4,
@@ -5731,10 +5353,7 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 1360,
                 "y": 560,
                 "escala": 1.4,
@@ -5779,21 +5398,33 @@
             ],
             "elementos": [
               {
-                "pieza": "cerebro",
-                "x": 700,
+                "pieza": "escaner",
+                "x": 640,
                 "y": 520,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 1.3
+                "escala": 0.85,
+                "params": {
+                  "mancha": [
+                    [
+                      0,
+                      1
+                    ],
+                    [
+                      3,
+                      0
+                    ]
+                  ]
+                }
               },
               {
                 "pieza": "globo",
-                "x": 1300,
+                "x": 1420,
                 "y": 520,
                 "entra": "rebote",
                 "dura": 0.5,
                 "texto": "¿La ciencia puede explicarlo?",
-                "tamano": 42,
+                "tamano": 40,
                 "en": 1.4
               }
             ]
@@ -5884,10 +5515,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 560,
                 "y": 560,
                 "escala": 1.4,
@@ -5897,9 +5525,8 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#eef2f5",
-                "pelo": "#5a3a20",
+                "vestuario": "medico",
+                "pelo": "#6a3a1e",
                 "x": 960,
                 "y": 560,
                 "escala": 1.4,
@@ -5909,10 +5536,7 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 1360,
                 "y": 560,
                 "escala": 1.4,
@@ -6286,10 +5910,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#d04a46",
-                "pelo": "#3a2416",
+                "vestuario": "joven",
                 "x": 960,
                 "y": 610,
                 "escala": 2.3,
@@ -6668,10 +6289,7 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 700,
                 "y": 560,
                 "escala": 1.4,
@@ -6698,7 +6316,7 @@
         {
           "desde": 111,
           "dibujo": {
-            "fondo": "relato-casa",
+            "fondo": "relato-hospital",
             "camara": [
               [
                 0,
@@ -6719,34 +6337,25 @@
             ],
             "elementos": [
               {
-                "pieza": "cama",
-                "x": 760,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 1.2,
-                "color": "#8aa8c0"
-              },
-              {
-                "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#dfe8ee",
-                "pelo": "#2a1810",
-                "pose": "esconde",
-                "x": 780,
+                "pieza": "camilla",
+                "x": 800,
                 "y": 760,
-                "escala": 1,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "rot": -90,
-                "cara": "serena"
+                "escala": 1,
+                "tubo": true
+              },
+              {
+                "pieza": "signos",
+                "x": 1260,
+                "y": 380,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.85
               },
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 1500,
                 "y": 620,
                 "escala": 1.25,
@@ -6759,9 +6368,9 @@
                 "vestuario": "mujer",
                 "color": "#8a5a7a",
                 "pelo": "#3a2416",
-                "x": 260,
-                "y": 620,
-                "escala": 1.2,
+                "x": 200,
+                "y": 640,
+                "escala": 1.1,
                 "entra": "aparece",
                 "dura": 0.8,
                 "pose": "reza",
@@ -6770,8 +6379,8 @@
               }
             ],
             "fondoOpts": {
-              "ventana": 0.76,
-              "chimenea": -0.4
+              "ventana": 0.74,
+              "lampara": 0.14
             }
           }
         },
@@ -6800,10 +6409,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 560,
                 "y": 560,
                 "escala": 1.4,
@@ -6813,9 +6419,8 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "mujer",
-                "color": "#eef2f5",
-                "pelo": "#5a3a20",
+                "vestuario": "medico",
+                "pelo": "#6a3a1e",
                 "x": 960,
                 "y": 560,
                 "escala": 1.4,
@@ -6825,10 +6430,7 @@
               },
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#eef2f5",
-                "pelo": "#3a2a20",
+                "vestuario": "medico",
                 "x": 1360,
                 "y": 560,
                 "escala": 1.4,
@@ -7027,35 +6629,18 @@
             ],
             "elementos": [
               {
-                "pieza": "cruz",
+                "pieza": "sepulcro",
                 "x": 960,
-                "y": 330,
+                "y": 760,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.7,
-                "material": "oro",
-                "brillo": 0.7
-              },
-              {
-                "pieza": "vela",
-                "x": 560,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "vela",
-                "x": 1360,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
+                "escala": 0.95,
+                "cartas": 5
               },
               {
                 "pieza": "dato",
                 "x": 960,
-                "y": 820,
+                "y": 300,
                 "entra": "rebote",
                 "dura": 0.5,
                 "tamano": 80,
@@ -7090,10 +6675,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#d04a46",
-                "pelo": "#3a2416",
+                "vestuario": "joven",
                 "x": 960,
                 "y": 420,
                 "escala": 1.2,
@@ -7233,14 +6815,14 @@
                 "cara": "atenta"
               },
               {
-                "pieza": "celular",
+                "pieza": "telefono",
                 "x": 1300,
                 "y": 560,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "pantalla": "",
-                "encendida": 0,
-                "escala": 0.8
+                "texto": "",
+                "suena": 0,
+                "escala": 0.6
               }
             ],
             "fondoOpts": {
@@ -7613,30 +7195,13 @@
             ],
             "elementos": [
               {
-                "pieza": "cruz",
+                "pieza": "sepulcro",
                 "x": 960,
-                "y": 330,
+                "y": 760,
                 "entra": "ninguna",
                 "dura": 0.8,
-                "escala": 0.7,
-                "material": "oro",
-                "brillo": 0.7
-              },
-              {
-                "pieza": "vela",
-                "x": 560,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
-              },
-              {
-                "pieza": "vela",
-                "x": 1360,
-                "y": 820,
-                "entra": "ninguna",
-                "dura": 0.8,
-                "escala": 0.9
+                "escala": 0.95,
+                "cartas": 5
               }
             ]
           }
@@ -7666,10 +7231,7 @@
             "elementos": [
               {
                 "pieza": "figura",
-                "vestuario": "campesino",
-                "barba": "no",
-                "color": "#d04a46",
-                "pelo": "#3a2416",
+                "vestuario": "joven",
                 "x": 960,
                 "y": 520,
                 "escala": 1.6,
