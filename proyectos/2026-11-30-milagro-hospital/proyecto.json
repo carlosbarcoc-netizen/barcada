@@ -513,7 +513,7218 @@
       "clave": "bendiga"
     }
   ],
-  "escenas": [],
+  "escenas": [
+    {
+      "nombre": "video",
+      "tomas": [
+        {
+          "desde": 0,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.654,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 740,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9,
+                "cupula": false,
+                "emblema": "ninguno",
+                "luz": 0.3,
+                "columnas": 8
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 560,
+                "y": 620,
+                "escala": 0.9,
+                "entra": "aparece",
+                "dura": 0.8,
+                "opacidad": 0.8,
+                "en": 0.6
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 734
+            }
+          }
+        },
+        {
+          "desde": 2,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.643000000000001,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1200,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 0.85
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 1500,
+                "y": 600,
+                "escala": 1.3,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "en": 0.4
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 3,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.0060000000000002,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 420,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Muy pocas posibilidades",
+                "tamano": 60,
+                "halo": "#ff7a5a",
+                "en": 0.3
+              }
+            ]
+          }
+        },
+        {
+          "desde": 4,
+          "dibujo": {
+            "fondo": "relato-monasterio",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.609999999999999,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "pose": "esconde"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 5,
+          "dibujo": {
+            "fondo": "relato-monasterio",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.898,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "resplandor",
+                "x": 1500,
+                "y": 400,
+                "entra": "aparece",
+                "dura": 0.8,
+                "radio": 500,
+                "opacidad": 0.25,
+                "capa": -1,
+                "en": 2.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 6,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                5.606999999999999,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 720,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "convento",
+                "x": 1180,
+                "y": 620,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              },
+              {
+                "pieza": "convento",
+                "x": 1480,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 400,
+                "y": 640,
+                "escala": 0.8,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    4.5,
+                    {
+                      "x": 640,
+                      "y": 620,
+                      "escala": 0.75,
+                      "rot": 0
+                    }
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "desde": 7,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.727000000000004,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "celular",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pantalla": "Hospital",
+                "encendida": 1,
+                "escala": 1.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 8,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.202999999999996,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Informe médico",
+                "lineas": [
+                  "Valeria V.",
+                  "Florencia, 2022",
+                  "Trauma craneal grave"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      3,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "vela",
+                "x": 1480,
+                "y": 780,
+                "entra": "ninguna",
+                "dura": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 9,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.575000000000003,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9,
+                "cupula": true,
+                "emblema": "llaves",
+                "luz": 1,
+                "figura": "papa",
+                "brazos": 1
+              },
+              {
+                "pieza": "multitud",
+                "x": 960,
+                "y": 690,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 2300,
+                "alto": 420,
+                "luces": 0.3,
+                "densidad": 0.7
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 700
+            }
+          }
+        },
+        {
+          "desde": 10,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                5.921999999999997,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 560,
+                "y": 360,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 72,
+                "texto": "2 de julio",
+                "en": 0.6
+              },
+              {
+                "pieza": "dato",
+                "x": 1360,
+                "y": 360,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 72,
+                "texto": "8 de julio",
+                "en": 2
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 720,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 60,
+                "texto": "Florencia · Asís · Roma",
+                "en": 3.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 11,
+          "dibujo": {
+            "fondo": "relato-pergamino",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.456000000000003,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 540,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 200,
+                "texto": "2022",
+                "en": 2.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 12,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.808,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 960,
+                "y": 560,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brillo": 0.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 13,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.6739999999999995,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "suscribir",
+                "x": 960,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.8,
+                "canal": "@tiempoparaDios",
+                "escala": 1.25,
+                "params": {
+                  "pulsa": [
+                    [
+                      1.5,
+                      0
+                    ],
+                    [
+                      4,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 900,
+                "opacidad": 0.25,
+                "capa": -1
+              }
+            ]
+          }
+        },
+        {
+          "desde": 14,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.1910000000000025,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 740,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.85,
+                "cupula": true,
+                "emblema": "cruz",
+                "luz": 0.5
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 734
+            }
+          }
+        },
+        {
+          "desde": 15,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.3870000000000005,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 820,
+                "y": 610,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz"
+              },
+              {
+                "pieza": "globo",
+                "x": 1360,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Valeria · Costa Rica",
+                "tamano": 44,
+                "en": 1.2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 16,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                5.7239999999999895,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 740,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.85,
+                "cupula": true,
+                "emblema": "cruz",
+                "luz": 0.5
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 420,
+                "y": 700,
+                "escala": 0.8,
+                "entra": "ninguna",
+                "dura": 0.8
+              },
+              {
+                "pieza": "dato",
+                "x": 1500,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 80,
+                "texto": "21 años",
+                "en": 0.8
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 734
+            }
+          }
+        },
+        {
+          "desde": 17,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ],
+              [
+                6.049000000000007,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 740,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.85,
+                "cupula": true,
+                "emblema": "cruz",
+                "luz": 0.5
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 520,
+                "y": 700,
+                "escala": 0.8,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#c8704a",
+                "x": 700,
+                "y": 710,
+                "escala": 0.75,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "feliz",
+                "en": 2
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#6a8a5a",
+                "x": 1380,
+                "y": 710,
+                "escala": 0.75,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "feliz",
+                "en": 3
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 734
+            }
+          }
+        },
+        {
+          "desde": 18,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                5.271000000000001,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 740,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.85,
+                "cupula": true,
+                "emblema": "cruz",
+                "luz": 0.5
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 300,
+                "y": 700,
+                "escala": 0.8,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "mueve": [
+                  [
+                    4.5,
+                    {
+                      "x": 1600,
+                      "y": 700,
+                      "escala": 0.8,
+                      "rot": 0
+                    }
+                  ]
+                ]
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 734
+            }
+          }
+        },
+        {
+          "desde": 19,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.701999999999998,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 740,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.85,
+                "cupula": true,
+                "emblema": "cruz",
+                "luz": 0.5
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 400,
+                "y": 700,
+                "escala": 0.8,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    4,
+                    {
+                      "x": 1300,
+                      "y": 700,
+                      "escala": 0.8,
+                      "rot": 0
+                    }
+                  ]
+                ]
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 72,
+                "texto": "2 de julio de 2022",
+                "en": 0.8
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 734
+            }
+          }
+        },
+        {
+          "desde": 20,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                1.8460000000000036,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 960,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "sorprendida",
+                "rot": -18
+              }
+            ]
+          }
+        },
+        {
+          "desde": 21,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.016999999999996,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 960,
+                "y": 860,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "sorprendida",
+                "rot": -40
+              }
+            ]
+          }
+        },
+        {
+          "desde": 22,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.942999999999998,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globo",
+                "x": 560,
+                "y": 360,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "No es un raspón",
+                "tamano": 44,
+                "en": 0.3
+              },
+              {
+                "pieza": "globo",
+                "x": 1360,
+                "y": 360,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "No es un susto",
+                "tamano": 44,
+                "en": 1.6
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 680,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Un segundo",
+                "tamano": 64,
+                "halo": "#ff7a5a",
+                "en": 3.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 23,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.8500000000000085,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 740,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9,
+                "cupula": false,
+                "emblema": "ninguno",
+                "luz": 0.3,
+                "columnas": 8
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 76,
+                "texto": "Hospital Careggi",
+                "en": 3
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 734
+            }
+          }
+        },
+        {
+          "desde": 24,
+          "dibujo": {
+            "fondo": "relato-monasterio",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.4949999999999903,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 760,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#eef2f5",
+                "pelo": "#5a3a20",
+                "x": 1160,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 25,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.037000000000006,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cerebro",
+                "x": 960,
+                "y": 480,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.6,
+                "brilla": 0.3
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 860,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Hemorragia",
+                "tamano": 56,
+                "halo": "#ff7a5a",
+                "en": 3
+              }
+            ]
+          }
+        },
+        {
+          "desde": 26,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.852999999999994,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cerebro",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.5,
+                "brilla": 0.2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 27,
+          "dibujo": {
+            "fondo": "relato-monasterio",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.9029999999999916,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 660,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "senala"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#eef2f5",
+                "pelo": "#5a3a20",
+                "x": 960,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#8a8a8a",
+                "x": 1260,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 28,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.076000000000022,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Craneotomía",
+                "lineas": [
+                  "urgente"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "vela",
+                "x": 1480,
+                "y": 780,
+                "entra": "ninguna",
+                "dura": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 29,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.582999999999998,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cerebro",
+                "x": 760,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.4
+              },
+              {
+                "pieza": "globo",
+                "x": 1380,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "bajar la presión",
+                "tamano": 44,
+                "en": 3
+              }
+            ]
+          }
+        },
+        {
+          "desde": 30,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.006,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1360,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 0.85
+              },
+              {
+                "pieza": "globo",
+                "x": 760,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "para salvarle la vida",
+                "tamano": 46,
+                "halo": "#fff1c4",
+                "en": 1.5
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 31,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.47799999999998,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1360,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 0.85
+              },
+              {
+                "pieza": "dato",
+                "x": 560,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "Coma",
+                "en": 2.5
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 32,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.28400000000002,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1200,
+                "y": 380,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 1.1
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 33,
+          "dibujo": {
+            "fondo": "relato-monasterio",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.015999999999991,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 700,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 1220,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "en": 1.2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 34,
+          "dibujo": {
+            "fondo": "relato-rojo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.328000000000003,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 380,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Situación crítica",
+                "tamano": 58,
+                "halo": "#ff7a5a",
+                "en": 0.8
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 640,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Podría no sobrevivir",
+                "tamano": 58,
+                "halo": "#ff7a5a",
+                "en": 2.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 35,
+          "dibujo": {
+            "fondo": "relato-monasterio",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.298000000000002,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 800,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "llora"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 36,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.5190000000000055,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 900,
+                "y": 600,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada"
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.7,
+              "chimenea": 0.12
+            }
+          }
+        },
+        {
+          "desde": 37,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                5.758999999999986,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "avion",
+                "x": 400,
+                "y": 420,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8,
+                "rumbo": "derecha",
+                "estela": true,
+                "mueve": [
+                  [
+                    5,
+                    {
+                      "x": 1500,
+                      "y": 360,
+                      "escala": 0.6,
+                      "rot": 0
+                    }
+                  ]
+                ]
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 860,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 64,
+                "texto": "Costa Rica → Italia",
+                "en": 2.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 38,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.257000000000005,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1180,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 0.85
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 1450,
+                "y": 620,
+                "escala": 1.3,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "llora",
+                "en": 0.6
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 39,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.527999999999992,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1360,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 0.85
+              },
+              {
+                "pieza": "dato",
+                "x": 460,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 64,
+                "texto": "Día 1",
+                "en": 0.4
+              },
+              {
+                "pieza": "dato",
+                "x": 760,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 64,
+                "texto": "Día 2",
+                "en": 1.6
+              },
+              {
+                "pieza": "dato",
+                "x": 1060,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 64,
+                "texto": "Día 3",
+                "en": 2.8
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 40,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.006,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1360,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 0.85
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 41,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.179000000000002,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 900,
+                "y": 600,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada",
+                "pose": "esconde"
+              },
+              {
+                "pieza": "vela",
+                "x": 1300,
+                "y": 800,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.7,
+              "chimenea": 0.12
+            }
+          }
+        },
+        {
+          "desde": 42,
+          "dibujo": {
+            "fondo": "relato-monasterio",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.900000000000006,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 760,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#eef2f5",
+                "pelo": "#5a3a20",
+                "x": 1160,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 43,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.5020000000000095,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 900,
+                "y": 600,
+                "escala": 1.4,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "serena",
+                "pose": "reza",
+                "brillo": 0.6,
+                "en": 3
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.7,
+              "chimenea": 0.12
+            }
+          }
+        },
+        {
+          "desde": 44,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.3559999999999945,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 45,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                4.806999999999988,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 720,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "convento",
+                "x": 1180,
+                "y": 620,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              },
+              {
+                "pieza": "convento",
+                "x": 1480,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "Asís",
+                "en": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 46,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.7120000000000175,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7,
+                "material": "oro",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "vela",
+                "x": 560,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "vela",
+                "x": 1360,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Carlo Acutis",
+                "tamano": 52,
+                "en": 2.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 47,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.191999999999979,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#d04a46",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 610,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 48,
+          "dibujo": {
+            "fondo": "relato-pergamino",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.7830000000000155,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "mapa",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.3,
+                "puntos": [
+                  [
+                    -0.5,
+                    -0.4
+                  ],
+                  [
+                    0.25,
+                    0.15
+                  ]
+                ],
+                "semilla": 6,
+                "params": {
+                  "progreso": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      1.5,
+                      0.5
+                    ],
+                    [
+                      3,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "globo",
+                "x": 520,
+                "y": 300,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Londres · 1991",
+                "tamano": 36,
+                "en": 0.6
+              },
+              {
+                "pieza": "globo",
+                "x": 1260,
+                "y": 560,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Milán",
+                "tamano": 36,
+                "en": 3
+              }
+            ]
+          }
+        },
+        {
+          "desde": 49,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.5,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#d04a46",
+                "pelo": "#3a2416",
+                "x": 760,
+                "y": 600,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz"
+              },
+              {
+                "pieza": "oveja",
+                "x": 1150,
+                "y": 740,
+                "entra": "aparece",
+                "dura": 0.8,
+                "escala": 0.6,
+                "mira": "izquierda",
+                "en": 2.5
+              },
+              {
+                "pieza": "laptop",
+                "x": 1500,
+                "y": 640,
+                "entra": "aparece",
+                "dura": 0.8,
+                "escala": 0.8,
+                "pantalla": "</>",
+                "en": 4.5
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": 0.08
+            }
+          }
+        },
+        {
+          "desde": 50,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.656000000000006,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#d04a46",
+                "pelo": "#3a2416",
+                "x": 700,
+                "y": 600,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "laptop",
+                "x": 1240,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1,
+                "pantalla": "</>"
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": 0.08
+            }
+          }
+        },
+        {
+          "desde": 51,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.373999999999995,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 700,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Los milagros eucarísticos",
+                "lineas": [
+                  "del mundo"
+                ],
+                "escala": 0.8,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2
+              },
+              {
+                "pieza": "laptop",
+                "x": 1360,
+                "y": 600,
+                "entra": "aparece",
+                "dura": 0.8,
+                "escala": 0.9,
+                "pantalla": "✚",
+                "en": 2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 52,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.501000000000005,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#d04a46",
+                "pelo": "#3a2416",
+                "x": 640,
+                "y": 610,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena",
+                "brillo": 0.6
+              },
+              {
+                "pieza": "globo",
+                "x": 1280,
+                "y": 380,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "«La Eucaristía es mi",
+                "tamano": 42,
+                "en": 2.6,
+                "halo": "#fff1c4"
+              },
+              {
+                "pieza": "globo",
+                "x": 1280,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "autopista al cielo»",
+                "tamano": 42,
+                "en": 4,
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 53,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.3840000000000146,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#b8a080"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#d04a46",
+                "pelo": "#3a2416",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena",
+                "pose": "esconde"
+              },
+              {
+                "pieza": "dato",
+                "x": 1400,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 72,
+                "texto": "2006 · 15 años",
+                "en": 4
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 54,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.283999999999992,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 720,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "convento",
+                "x": 1180,
+                "y": 620,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              },
+              {
+                "pieza": "convento",
+                "x": 1480,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              },
+              {
+                "pieza": "resplandor",
+                "x": 720,
+                "y": 460,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 400,
+                "opacidad": 0.3,
+                "capa": -1
+              }
+            ]
+          }
+        },
+        {
+          "desde": 55,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.608346999999981,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7,
+                "material": "oro",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "vela",
+                "x": 560,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "vela",
+                "x": 1360,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "multitud",
+                "x": 960,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 2300,
+                "alto": 360,
+                "luces": 0.6,
+                "densidad": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 56,
+          "dibujo": {
+            "fondo": "relato-pergamino",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.300999999999988,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "mapa",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.3,
+                "puntos": [
+                  [
+                    -0.55,
+                    0.35
+                  ]
+                ],
+                "semilla": 6,
+                "params": {
+                  "progreso": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 76,
+                "texto": "Beato · 2020",
+                "en": 1.4
+              },
+              {
+                "pieza": "globo",
+                "x": 560,
+                "y": 700,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Brasil",
+                "tamano": 40,
+                "en": 4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 57,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.583000000000027,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 620,
+                "y": 420,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 72,
+                "texto": "1.º milagro ✓",
+                "en": 0.6
+              },
+              {
+                "pieza": "dato",
+                "x": 1300,
+                "y": 640,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 72,
+                "texto": "2.º milagro ?",
+                "en": 3.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 58,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.041999999999973,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 720,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "convento",
+                "x": 1180,
+                "y": 620,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              },
+              {
+                "pieza": "convento",
+                "x": 1480,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 400,
+                "y": 640,
+                "escala": 0.9,
+                "entra": "aparece",
+                "dura": 0.8,
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 59,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                7.557999999999993,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 720,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "convento",
+                "x": 1180,
+                "y": 620,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              },
+              {
+                "pieza": "convento",
+                "x": 1480,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 400,
+                "y": 640,
+                "escala": 0.9,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    6,
+                    {
+                      "x": 680,
+                      "y": 620,
+                      "escala": 0.8,
+                      "rot": 0
+                    }
+                  ]
+                ]
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 72,
+                "texto": "8 de julio de 2022",
+                "en": 1.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 60,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.608000000000004,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7,
+                "material": "oro",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "vela",
+                "x": 560,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "vela",
+                "x": 1360,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 600,
+                "escala": 1.4,
+                "entra": "aparece",
+                "dura": 0.8,
+                "pose": "reza",
+                "cara": "serena",
+                "brillo": 0.6,
+                "en": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 61,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.3870000000000005,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7,
+                "material": "oro",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "vela",
+                "x": 560,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "vela",
+                "x": 1360,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 660,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "reza",
+                "cara": "llora",
+                "brillo": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 62,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.108000000000004,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Carlo:",
+                "lineas": [
+                  "intercede",
+                  "por mi hija"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "vela",
+                "x": 1480,
+                "y": 780,
+                "entra": "ninguna",
+                "dura": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 63,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.632999999999981,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7,
+                "material": "oro",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "vela",
+                "x": 560,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "vela",
+                "x": 1360,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 760,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "",
+                "lineas": [
+                  ""
+                ],
+                "escala": 0.4,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -8
+              },
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 520,
+                "entra": "aparece",
+                "dura": 0.8,
+                "radio": 700,
+                "opacidad": 0.25,
+                "capa": -1,
+                "en": 2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 64,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                9.404000000000053,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "suscribir",
+                "x": 960,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.8,
+                "canal": "@tiempoparaDios",
+                "escala": 1.25,
+                "params": {
+                  "pulsa": [
+                    [
+                      1.5,
+                      0
+                    ],
+                    [
+                      4,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 900,
+                "opacidad": 0.25,
+                "capa": -1
+              },
+              {
+                "pieza": "globo",
+                "x": 1500,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Amén",
+                "tamano": 52,
+                "halo": "#fff1c4",
+                "en": 3
+              }
+            ]
+          }
+        },
+        {
+          "desde": 65,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.527999999999963,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 720,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "convento",
+                "x": 1180,
+                "y": 620,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              },
+              {
+                "pieza": "convento",
+                "x": 1480,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              },
+              {
+                "pieza": "celular",
+                "x": 1400,
+                "y": 460,
+                "entra": "aparece",
+                "dura": 0.8,
+                "pantalla": "Hospital Careggi",
+                "encendida": 1,
+                "escala": 1.1,
+                "en": 1
+              }
+            ]
+          }
+        },
+        {
+          "desde": 66,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.4260000000000446,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "celular",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pantalla": "Hospital Careggi",
+                "encendida": 1,
+                "escala": 1.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 67,
+          "dibujo": {
+            "fondo": "relato-monasterio",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.851999999999975,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 800,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "preocupada"
+              },
+              {
+                "pieza": "celular",
+                "x": 1460,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pantalla": "Hospital Careggi",
+                "encendida": 1,
+                "escala": 0.9
+              }
+            ]
+          }
+        },
+        {
+          "desde": 68,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.5430000000000064,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 800,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "sorprendida"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 69,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.9699999999999704,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1360,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "RESPIRA SOLA",
+                "estado": "vivo",
+                "escala": 0.85
+              },
+              {
+                "pieza": "globo",
+                "x": 760,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "¡Está respirando sola!",
+                "tamano": 50,
+                "halo": "#fff1c4",
+                "en": 1.2
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 70,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.410000000000025,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena",
+                "brillo": 0.6
+              },
+              {
+                "pieza": "pulso",
+                "x": 1360,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 0.85
+              },
+              {
+                "pieza": "resplandor",
+                "x": 780,
+                "y": 640,
+                "entra": "aparece",
+                "dura": 0.8,
+                "radio": 500,
+                "opacidad": 0.3,
+                "capa": -1,
+                "en": 1.5
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 71,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                1.7069999999999936,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1360,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 0.85
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 72,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.630999999999972,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1360,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "UCI · VALERIA",
+                "estado": "vivo",
+                "escala": 0.85
+              },
+              {
+                "pieza": "globo",
+                "x": 560,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Se mueve",
+                "tamano": 46,
+                "en": 1.2
+              },
+              {
+                "pieza": "globo",
+                "x": 1000,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Habla",
+                "tamano": 46,
+                "en": 3.4,
+                "halo": "#fff1c4"
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 73,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.374000000000024,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "x": 960,
+                "y": 800,
+                "escala": 3.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta",
+                "brillo": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 74,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.8430000000000177,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "lupa",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 75,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.781999999999982,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cerebro",
+                "x": 760,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.4
+              },
+              {
+                "pieza": "dato",
+                "x": 1400,
+                "y": 300,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 72,
+                "texto": "18 de julio",
+                "en": 0.6
+              },
+              {
+                "pieza": "dato",
+                "x": 1400,
+                "y": 640,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 64,
+                "texto": "Tomografía",
+                "en": 3
+              }
+            ]
+          }
+        },
+        {
+          "desde": 76,
+          "dibujo": {
+            "fondo": "relato-monasterio",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.680000000000007,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 700,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "lupa",
+                "x": 1200,
+                "y": 480,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1
+              }
+            ]
+          }
+        },
+        {
+          "desde": 77,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.979999999999961,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cerebro",
+                "x": 960,
+                "y": 500,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.6,
+                "brilla": 1
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 900,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Hemorragia: ya no está",
+                "tamano": 52,
+                "halo": "#fff1c4",
+                "en": 1.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 78,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.724000000000046,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "pulso",
+                "x": 1200,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "ALTA DE UCI",
+                "estado": "vivo",
+                "escala": 0.85
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 1520,
+                "y": 620,
+                "escala": 1.3,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "feliz",
+                "en": 2
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 79,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.005999999999972,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 760,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brazos": 0.6
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 1180,
+                "y": 560,
+                "escala": 1.5,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "feliz",
+                "pose": "abraza",
+                "en": 2.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 80,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.4220000000000255,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 340,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 80,
+                "texto": "11 de agosto",
+                "en": 0.6
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 640,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 64,
+                "texto": "Rehabilitación",
+                "en": 2.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 81,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.850999999999999,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "reloj",
+                "x": 700,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2
+              },
+              {
+                "pieza": "dato",
+                "x": 1350,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 72,
+                "texto": "meses… años",
+                "en": 2.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 82,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.69399999999996,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "reloj",
+                "x": 700,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2
+              },
+              {
+                "pieza": "dato",
+                "x": 1350,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 96,
+                "texto": "1 semana",
+                "en": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 83,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.642000000000053,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 540,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 80,
+                "texto": "2 de septiembre de 2022",
+                "en": 1.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 84,
+          "dibujo": {
+            "fondo": "relato-campo",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                5.211999999999989,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "convento",
+                "x": 720,
+                "y": 600,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1
+              },
+              {
+                "pieza": "convento",
+                "x": 1180,
+                "y": 620,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.8
+              },
+              {
+                "pieza": "convento",
+                "x": 1480,
+                "y": 640,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.6
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 380,
+                "y": 650,
+                "escala": 0.85,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    6,
+                    {
+                      "x": 620,
+                      "y": 630,
+                      "escala": 0.8,
+                      "rot": 0
+                    }
+                  ]
+                ]
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 260,
+                "y": 650,
+                "escala": 0.85,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "mueve": [
+                  [
+                    6,
+                    {
+                      "x": 500,
+                      "y": 630,
+                      "escala": 0.8,
+                      "rot": 0
+                    }
+                  ]
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "desde": 85,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.144999999999982,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7,
+                "material": "oro",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "vela",
+                "x": 560,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "vela",
+                "x": 1360,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 780,
+                "y": 600,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "reza",
+                "cara": "serena"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 1140,
+                "y": 600,
+                "escala": 1.3,
+                "entra": "aparece",
+                "dura": 0.8,
+                "pose": "reza",
+                "cara": "feliz",
+                "en": 1.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 86,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.152000000000044,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7,
+                "material": "oro",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "vela",
+                "x": 560,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "vela",
+                "x": 1360,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 780,
+                "y": 600,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brillo": 0.6
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 1140,
+                "y": 600,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "pose": "abraza",
+                "brillo": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 87,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.9109999999999445,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "lupa",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "¿Lo sabías?",
+                "tamano": 46,
+                "en": 1
+              }
+            ]
+          }
+        },
+        {
+          "desde": 88,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.656000000000006,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Gratitud ≠ milagro",
+                "tamano": 64,
+                "en": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 89,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.886000000000024,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "lupa",
+                "x": 1200,
+                "y": 480,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1
+              },
+              {
+                "pieza": "documento",
+                "x": 720,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Expediente",
+                "lineas": [
+                  "Valeria V."
+                ],
+                "escala": 0.8,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 90,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                8.103999999999985,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 500,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Tomografías",
+                "lineas": [
+                  ""
+                ],
+                "escala": 0.6,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -6
+              },
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "aparece",
+                "dura": 0.8,
+                "titulo": "Cirugía",
+                "lineas": [
+                  ""
+                ],
+                "escala": 0.6,
+                "ancho": 640,
+                "alto": 760,
+                "rot": 2,
+                "en": 2.5
+              },
+              {
+                "pieza": "documento",
+                "x": 1420,
+                "y": 560,
+                "entra": "aparece",
+                "dura": 0.8,
+                "titulo": "Terapia intensiva",
+                "lineas": [
+                  ""
+                ],
+                "escala": 0.6,
+                "ancho": 640,
+                "alto": 760,
+                "rot": 5,
+                "en": 4.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 91,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.793000000000006,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 560,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#eef2f5",
+                "pelo": "#5a3a20",
+                "x": 960,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 1360,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 64,
+                "texto": "Consulta Médica · Roma",
+                "en": 3.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 92,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.021999999999991,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 560,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#eef2f5",
+                "pelo": "#5a3a20",
+                "x": 960,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 1360,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "¿Hay explicación?",
+                "tamano": 48,
+                "en": 4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 93,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.562999999999988,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cerebro",
+                "x": 700,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.3
+              },
+              {
+                "pieza": "globo",
+                "x": 1300,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "¿La ciencia puede explicarlo?",
+                "tamano": 42,
+                "en": 1.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 94,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.059000000000026,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "lista",
+                "x": 960,
+                "y": 540,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.1,
+                "titulo": "Revisaron",
+                "items": [
+                  "La gravedad del golpe",
+                  "La rapidez",
+                  "Que fuera justo ese día"
+                ],
+                "params": {
+                  "hechos": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2,
+                      1
+                    ],
+                    [
+                      4,
+                      2
+                    ],
+                    [
+                      6,
+                      3
+                    ]
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "desde": 95,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.1299999999999955,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 560,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#eef2f5",
+                "pelo": "#5a3a20",
+                "x": 960,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 1360,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Sin explicación médica",
+                "tamano": 52,
+                "halo": "#fff1c4",
+                "en": 2.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 96,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                4.921999999999969,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "gris",
+                "color": "#2a2a30",
+                "x": 520,
+                "y": 560,
+                "escala": 1.3,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "atenta",
+                "en": 0.3
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "gris",
+                "color": "#2a2a30",
+                "x": 820,
+                "y": 560,
+                "escala": 1.3,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "atenta",
+                "en": 0.8999999999999999
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "gris",
+                "color": "#2a2a30",
+                "x": 1120,
+                "y": 560,
+                "escala": 1.3,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "atenta",
+                "en": 1.5
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "gris",
+                "color": "#2a2a30",
+                "x": 1420,
+                "y": 560,
+                "escala": 1.3,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "atenta",
+                "en": 2.0999999999999996
+              }
+            ]
+          }
+        },
+        {
+          "desde": 97,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.805000000000064,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "¿Por la oración a Carlo?",
+                "lineas": [
+                  ""
+                ],
+                "escala": 0.8,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 98,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.23599999999999,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Decreto",
+                "lineas": [
+                  "23 de mayo de 2024",
+                  "Papa Francisco"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      4,
+                      1
+                    ]
+                  ]
+                },
+                "trazo": "cruz"
+              },
+              {
+                "pieza": "vela",
+                "x": 1480,
+                "y": 780,
+                "entra": "ninguna",
+                "dura": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 99,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.09499999999997,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 420,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 90,
+                "texto": "2.º milagro ✓",
+                "en": 3.5
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 720,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Valeria · Costa Rica",
+                "tamano": 46,
+                "en": 1.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 100,
+          "dibujo": {
+            "fondo": "relato-puerta",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.1820000000000164,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 520,
+                "entra": "aparece",
+                "dura": 0.8,
+                "radio": 700,
+                "opacidad": 0.3,
+                "capa": -1,
+                "en": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 101,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.416999999999973,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9,
+                "cupula": true,
+                "emblema": "llaves",
+                "luz": 1,
+                "figura": "papa",
+                "brazos": 1
+              },
+              {
+                "pieza": "multitud",
+                "x": 960,
+                "y": 690,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 2300,
+                "alto": 420,
+                "luces": 0.5,
+                "densidad": 0.7
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 64,
+                "texto": "7 de septiembre de 2025",
+                "en": 1
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 700
+            }
+          }
+        },
+        {
+          "desde": 102,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.782000000000039,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#d04a46",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 610,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "aureola": true
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "El primer santo millennial",
+                "tamano": 46,
+                "en": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 103,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.1,
+                  "x": 870,
+                  "y": 540
+                }
+              ],
+              [
+                5.0499999999999545,
+                {
+                  "zoom": 1.1,
+                  "x": 1050,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9,
+                "cupula": true,
+                "emblema": "llaves",
+                "luz": 1,
+                "figura": "papa",
+                "brazos": 1
+              },
+              {
+                "pieza": "multitud",
+                "x": 960,
+                "y": 690,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 2300,
+                "alto": 420,
+                "luces": 0.8,
+                "densidad": 0.7
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 700
+            }
+          }
+        },
+        {
+          "desde": 104,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.399000000000001,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9,
+                "cupula": true,
+                "emblema": "llaves",
+                "luz": 1,
+                "figura": "papa",
+                "brazos": 1
+              },
+              {
+                "pieza": "multitud",
+                "x": 960,
+                "y": 690,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 2300,
+                "alto": 420,
+                "luces": 0.6,
+                "densidad": 0.7
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 960,
+                "y": 900,
+                "escala": 0.9,
+                "entra": "aparece",
+                "dura": 0.8,
+                "brillo": 0.6,
+                "en": 2
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 700
+            }
+          }
+        },
+        {
+          "desde": 105,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                10.123000000000047,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 960,
+                "y": 610,
+                "escala": 2.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Oración universal · en español",
+                "tamano": 44,
+                "en": 4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 107,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                8.815570999999977,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#5a8ac0",
+                "pelo": "#2a1810",
+                "x": 960,
+                "y": 560,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "feliz",
+                "brazos": 0.7,
+                "brillo": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 108,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.830000000000041,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9,
+                "cupula": true,
+                "emblema": "llaves",
+                "luz": 1,
+                "figura": "papa",
+                "brazos": 1
+              },
+              {
+                "pieza": "multitud",
+                "x": 960,
+                "y": 690,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 2300,
+                "alto": 420,
+                "luces": 0.6,
+                "densidad": 0.7
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 900,
+                "escala": 0.9,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "llora",
+                "brillo": 0.5,
+                "en": 1
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 700
+            }
+          }
+        },
+        {
+          "desde": 109,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.1580000000000155,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 600,
+                "opacidad": 0.25,
+                "capa": -1
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "¿Qué nos deja?",
+                "tamano": 64,
+                "halo": "#fff1c4",
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 110,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.1809999999999263,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 300,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 110,
+                "texto": "1",
+                "en": 0.3
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 700,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 1220,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "reza",
+                "cara": "serena"
+              }
+            ]
+          }
+        },
+        {
+          "desde": 111,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.22199999999998,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cama",
+                "x": 760,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 1.2,
+                "color": "#8aa8c0"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#dfe8ee",
+                "pelo": "#2a1810",
+                "pose": "esconde",
+                "x": 780,
+                "y": 760,
+                "escala": 1,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "rot": -90,
+                "cara": "serena"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 1500,
+                "y": 620,
+                "escala": 1.25,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#8a5a7a",
+                "pelo": "#3a2416",
+                "x": 260,
+                "y": 620,
+                "escala": 1.2,
+                "entra": "aparece",
+                "dura": 0.8,
+                "pose": "reza",
+                "cara": "serena",
+                "en": 4
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.76,
+              "chimenea": -0.4
+            }
+          }
+        },
+        {
+          "desde": 112,
+          "dibujo": {
+            "fondo": "relato-piedra",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.583000000000084,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 560,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "color": "#eef2f5",
+                "pelo": "#5a3a20",
+                "x": 960,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#eef2f5",
+                "pelo": "#3a2a20",
+                "x": 1360,
+                "y": 560,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 280,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "?",
+                "tamano": 80,
+                "en": 3
+              }
+            ]
+          }
+        },
+        {
+          "desde": 113,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.992999999999938,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "dato",
+                "x": 560,
+                "y": 300,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 110,
+                "texto": "2",
+                "en": 0.3
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#5a6f9a",
+                "x": 960,
+                "y": 600,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "reza",
+                "cara": "serena",
+                "brillo": 0.6
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.7,
+              "chimenea": 0.1
+            }
+          }
+        },
+        {
+          "desde": 114,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.513000000000034,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Carlo:",
+                "lineas": [
+                  "intercede",
+                  "por mi hija"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "brillo": 1
+              },
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 560,
+                "entra": "aparece",
+                "dura": 0.8,
+                "radio": 700,
+                "opacidad": 0.3,
+                "capa": -1,
+                "en": 2
+              }
+            ]
+          }
+        },
+        {
+          "desde": 115,
+          "dibujo": {
+            "fondo": "relato-atardecer",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.3899999999999864,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 600,
+                "opacidad": 0.25,
+                "capa": -1
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 540,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 160,
+                "texto": "3",
+                "en": 0.4
+              }
+            ]
+          }
+        },
+        {
+          "desde": 116,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.95799999999997,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7,
+                "material": "oro",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "vela",
+                "x": 560,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "vela",
+                "x": 1360,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "dato",
+                "x": 960,
+                "y": 820,
+                "entra": "rebote",
+                "dura": 0.5,
+                "tamano": 80,
+                "texto": "15 años",
+                "en": 1.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 117,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.734000000000037,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#d04a46",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 420,
+                "escala": 1.2,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena",
+                "aureola": true,
+                "pose": "bendice"
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "x": 400,
+                "y": 760,
+                "escala": 0.8,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "feliz",
+                "en": 2
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "x": 760,
+                "y": 760,
+                "escala": 0.8,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "feliz",
+                "en": 2.5
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "mujer",
+                "x": 1160,
+                "y": 760,
+                "escala": 0.8,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "feliz",
+                "en": 3
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "nino",
+                "x": 1520,
+                "y": 760,
+                "escala": 0.8,
+                "entra": "aparece",
+                "dura": 0.8,
+                "cara": "feliz",
+                "en": 3.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 118,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.677999999999997,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globo",
+                "x": 640,
+                "y": 420,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Una vida corta",
+                "tamano": 52,
+                "en": 0.4
+              },
+              {
+                "pieza": "globo",
+                "x": 1280,
+                "y": 640,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "≠ una vida pequeña",
+                "tamano": 52,
+                "halo": "#fff1c4",
+                "en": 2.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 119,
+          "dibujo": {
+            "fondo": "relato-casa",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.2830000000000155,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#5a6f9a",
+                "x": 800,
+                "y": 600,
+                "escala": 1.4,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "atenta"
+              },
+              {
+                "pieza": "celular",
+                "x": 1300,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pantalla": "",
+                "encendida": 0,
+                "escala": 0.8
+              }
+            ],
+            "fondoOpts": {
+              "ventana": 0.7,
+              "chimenea": 0.1
+            }
+          }
+        },
+        {
+          "desde": 120,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                5.189999999999941,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "fachada",
+                "x": 960,
+                "y": 740,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9,
+                "cupula": false,
+                "emblema": "ninguno",
+                "luz": 0.3,
+                "columnas": 8
+              }
+            ],
+            "fondoOpts": {
+              "suelo": 734
+            }
+          }
+        },
+        {
+          "desde": 121,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.8079999999999927,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 440,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "?",
+                "tamano": 120
+              }
+            ]
+          }
+        },
+        {
+          "desde": 122,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                3.7380000000000564,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "vela",
+                "x": 360,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8
+              },
+              {
+                "pieza": "vela",
+                "x": 720,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8
+              },
+              {
+                "pieza": "vela",
+                "x": 1200,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8
+              },
+              {
+                "pieza": "vela",
+                "x": 1560,
+                "y": 720,
+                "entra": "ninguna",
+                "dura": 0.8
+              },
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#5a6f9a",
+                "x": 960,
+                "y": 560,
+                "escala": 1.3,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "pose": "reza",
+                "cara": "serena",
+                "brillo": 0.5
+              }
+            ]
+          }
+        },
+        {
+          "desde": 123,
+          "dibujo": {
+            "fondo": "relato-madera",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                7.302999999999997,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "documento",
+                "x": 960,
+                "y": 560,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "titulo": "Mi petición",
+                "lineas": [
+                  "…"
+                ],
+                "escala": 0.95,
+                "ancho": 640,
+                "alto": 760,
+                "rot": -2,
+                "params": {
+                  "progreso": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      5,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "vela",
+                "x": 1480,
+                "y": 780,
+                "entra": "ninguna",
+                "dura": 0.8
+              }
+            ]
+          }
+        },
+        {
+          "desde": 124,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                2.7859999999999445,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "globos",
+                "x": 960,
+                "y": 380,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 1500,
+                "alto": 520,
+                "textos": [
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén",
+                  "Amén"
+                ],
+                "tamano": 38,
+                "desde": [
+                  0,
+                  400
+                ],
+                "params": {
+                  "progreso": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      2.5,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "multitud",
+                "x": 960,
+                "y": 760,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "ancho": 2300,
+                "alto": 320,
+                "luces": 0.6,
+                "densidad": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": 125,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.711000000000013,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "suscribir",
+                "x": 960,
+                "y": 520,
+                "entra": "rebote",
+                "dura": 0.8,
+                "canal": "@tiempoparaDios",
+                "escala": 1.25,
+                "params": {
+                  "pulsa": [
+                    [
+                      1.5,
+                      0
+                    ],
+                    [
+                      4,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "pieza": "resplandor",
+                "x": 960,
+                "y": 520,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "radio": 900,
+                "opacidad": 0.25,
+                "capa": -1
+              }
+            ]
+          }
+        },
+        {
+          "desde": 126,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.14,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                6.920000000000073,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "cruz",
+                "x": 960,
+                "y": 330,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.7,
+                "material": "oro",
+                "brillo": 0.7
+              },
+              {
+                "pieza": "vela",
+                "x": 560,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              },
+              {
+                "pieza": "vela",
+                "x": 1360,
+                "y": 820,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "escala": 0.9
+              }
+            ]
+          }
+        },
+        {
+          "desde": 127,
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1,
+                  "x": 960,
+                  "y": 540
+                }
+              ],
+              [
+                4.953999999999951,
+                {
+                  "zoom": 1.12,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "figura",
+                "vestuario": "campesino",
+                "barba": "no",
+                "color": "#d04a46",
+                "pelo": "#3a2416",
+                "x": 960,
+                "y": 520,
+                "escala": 1.6,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "cara": "serena",
+                "aureola": true,
+                "pose": "bendice",
+                "brillo": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "desde": "fin",
+          "dibujo": {
+            "fondo": "relato-sagrado",
+            "camara": [
+              [
+                0,
+                {
+                  "zoom": 1.02,
+                  "x": 960,
+                  "y": 540
+                }
+              ]
+            ],
+            "elementos": [
+              {
+                "pieza": "suscribir",
+                "x": 960,
+                "y": 190,
+                "entra": "ninguna",
+                "dura": 0.8,
+                "canal": "@tiempoparaDios",
+                "escala": 0.9,
+                "pulsa": 1
+              },
+              {
+                "pieza": "globo",
+                "x": 960,
+                "y": 330,
+                "entra": "rebote",
+                "dura": 0.5,
+                "texto": "Gracias por acompañarnos",
+                "tamano": 40,
+                "en": 0.6,
+                "halo": "#fff1c4"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "canal": "@tiempoparaDios",
   "subtitulos": false,
   "efectos": false,
@@ -569,5 +7780,6 @@
     "estabilidad": 0.5,
     "estilo": 0.25,
     "velocidad": 1.1
-  }
+  },
+  "pantallaFinal": 15
 }
