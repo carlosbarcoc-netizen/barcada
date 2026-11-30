@@ -1,0 +1,573 @@
+{
+  "titulo": "La historia de fe real que desconcertó a los médicos en el hospital",
+  "estilo": "2d",
+  "formato": "16:9",
+  "look": "relato",
+  "frases": [
+    {
+      "texto": "Una muchacha de veintiún años llega a un hospital de Italia con la cabeza destrozada.",
+      "clave": "hospital"
+    },
+    {
+      "texto": "Los médicos la operan de urgencia. Y después le dicen a su familia algo terrible.",
+      "clave": "terrible"
+    },
+    {
+      "texto": "Que tiene muy pocas posibilidades de sobrevivir.",
+      "clave": "sobrevivir"
+    },
+    {
+      "texto": "Su mamá está sola, lejos de casa, en un país que no es el suyo.",
+      "clave": "sola"
+    },
+    {
+      "texto": "Y en vez de quedarse sentada en la sala de espera, hace algo que nadie esperaba.",
+      "clave": "esperaba"
+    },
+    {
+      "texto": "Toma un tren y se va a rezar a la tumba de un muchacho que murió a los quince años.",
+      "clave": "tumba"
+    },
+    {
+      "texto": "Ese mismo día, suena su teléfono. Es el hospital.",
+      "clave": "teléfono"
+    },
+    {
+      "texto": "Lo que le dijeron ese día terminó estudiado por médicos en el Vaticano.",
+      "clave": "Vaticano"
+    },
+    {
+      "texto": "Y casi dos años después, ese caso llegó hasta el papa.",
+      "clave": "papa"
+    },
+    {
+      "texto": "Hoy te voy a contar esta historia completa, paso a paso, con fechas y con nombres.",
+      "clave": "completa"
+    },
+    {
+      "texto": "Porque no es una leyenda de hace siglos. Pasó en el año dos mil veintidós.",
+      "clave": "veintidós"
+    },
+    {
+      "texto": "Y la protagonista está viva. Y es latinoamericana.",
+      "clave": "latinoamericana"
+    },
+    {
+      "texto": "Si te gustan estas historias de fe, suscríbete a Tiempo para Dios. Es gratis, y nos ayuda a seguir contándolas.",
+      "clave": "suscríbete"
+    },
+    {
+      "texto": "Empecemos por el principio. Por una calle de Florencia.",
+      "clave": "Florencia"
+    },
+    {
+      "texto": "Ella se llama Valeria. Valeria Valverde. Es de Costa Rica.",
+      "clave": "Valeria"
+    },
+    {
+      "texto": "Tiene veintiún años y está estudiando en Florencia, una de las ciudades más bonitas de Italia.",
+      "clave": "estudiando"
+    },
+    {
+      "texto": "Imagínate la vida que tenía. Clases, amigos nuevos, otro idioma, calles de piedra.",
+      "clave": "imagínate"
+    },
+    {
+      "texto": "Y una bicicleta. Como tantos estudiantes allá, Valeria se movía en bicicleta.",
+      "clave": "bicicleta"
+    },
+    {
+      "texto": "El dos de julio de dos mil veintidós, va en su bicicleta por la ciudad.",
+      "clave": "julio"
+    },
+    {
+      "texto": "Y tiene un accidente.",
+      "clave": "accidente"
+    },
+    {
+      "texto": "Se cae, y se golpea la cabeza con muchísima fuerza.",
+      "clave": "cabeza"
+    },
+    {
+      "texto": "No es un raspón. No es un susto. Es un golpe de los que cambian una vida en un segundo.",
+      "clave": "segundo"
+    },
+    {
+      "texto": "Valeria queda inconsciente. Y la llevan de urgencia al hospital Careggi, el gran hospital de Florencia.",
+      "clave": "Careggi"
+    },
+    {
+      "texto": "Ahí los médicos ven enseguida que esto es muy grave.",
+      "clave": "grave"
+    },
+    {
+      "texto": "Tiene un traumatismo craneal severísimo. Y dentro de la cabeza, una hemorragia.",
+      "clave": "hemorragia"
+    },
+    {
+      "texto": "El cerebro se está inflamando. Y el cráneo no deja espacio para eso.",
+      "clave": "inflamando"
+    },
+    {
+      "texto": "Los neurocirujanos tienen que actuar ya.",
+      "clave": "ya"
+    },
+    {
+      "texto": "Le hacen una operación que se llama craneotomía.",
+      "clave": "craneotomía"
+    },
+    {
+      "texto": "Le quitan una parte del hueso del cráneo, detrás de la cabeza, para que el cerebro tenga espacio y baje la presión.",
+      "clave": "presión"
+    },
+    {
+      "texto": "Escúchalo bien: le abren la cabeza para salvarle la vida.",
+      "clave": "vida"
+    },
+    {
+      "texto": "La operación termina. Pero Valeria no despierta. Está en coma, en terapia intensiva.",
+      "clave": "coma"
+    },
+    {
+      "texto": "Conectada a las máquinas. Una máquina respira por ella.",
+      "clave": "respira"
+    },
+    {
+      "texto": "Y entonces los médicos hablan con la familia. Y no les dan esperanzas falsas.",
+      "clave": "esperanzas"
+    },
+    {
+      "texto": "Les dicen que la situación es crítica. Que Valeria podría no sobrevivir.",
+      "clave": "crítica"
+    },
+    {
+      "texto": "Y si sobrevive, nadie sabe cómo va a quedar.",
+      "clave": "cómo"
+    },
+    {
+      "texto": "Ahora ponte un momento en el lugar de su mamá.",
+      "clave": "mamá"
+    },
+    {
+      "texto": "Se llama Liliana. Y cuando recibe la noticia, viaja desde Costa Rica hasta Italia.",
+      "clave": "Liliana"
+    },
+    {
+      "texto": "Llega a un hospital enorme, en otro idioma, a ver a su hija llena de vendas y de cables.",
+      "clave": "cables"
+    },
+    {
+      "texto": "Pasan los días. Uno, dos, tres. Y nada cambia.",
+      "clave": "días"
+    },
+    {
+      "texto": "Valeria sigue en coma. Sigue sin respirar sola.",
+      "clave": "sola"
+    },
+    {
+      "texto": "Hay momentos en la vida en los que ya no queda nada que tú puedas hacer.",
+      "clave": "nada"
+    },
+    {
+      "texto": "Los médicos estaban haciendo todo lo que la ciencia permite. Y no alcanzaba.",
+      "clave": "alcanzaba"
+    },
+    {
+      "texto": "Liliana lo sabía. Y por eso decidió hacer lo único que le quedaba: rezar.",
+      "clave": "rezar"
+    },
+    {
+      "texto": "Pero no rezó en cualquier parte.",
+      "clave": "parte"
+    },
+    {
+      "texto": "A unas horas de Florencia está Asís, la ciudad de san Francisco.",
+      "clave": "Asís"
+    },
+    {
+      "texto": "Y en Asís, en una iglesia, está la tumba de un muchacho llamado Carlo Acutis.",
+      "clave": "Carlo"
+    },
+    {
+      "texto": "Si no lo conoces, te lo cuento rápido, porque vale la pena.",
+      "clave": "rápido"
+    },
+    {
+      "texto": "Carlo nació en Londres en mil novecientos noventa y uno, y creció en Milán.",
+      "clave": "Milán"
+    },
+    {
+      "texto": "Era un chico normal. Le encantaban los videojuegos, los animales y, sobre todo, las computadoras.",
+      "clave": "computadoras"
+    },
+    {
+      "texto": "Aprendió a programar solo. Y usó ese talento para algo muy especial.",
+      "clave": "talento"
+    },
+    {
+      "texto": "Armó una exposición sobre los milagros eucarísticos del mundo, para que la gente conociera a Jesús en la misa.",
+      "clave": "exposición"
+    },
+    {
+      "texto": "Él decía una frase que hoy repiten millones: «La Eucaristía es mi autopista al cielo».",
+      "clave": "autopista"
+    },
+    {
+      "texto": "En octubre de dos mil seis, con solo quince años, una leucemia fulminante se lo llevó en pocos días.",
+      "clave": "leucemia"
+    },
+    {
+      "texto": "Pidió que lo enterraran en Asís, porque amaba esa ciudad.",
+      "clave": "enterraran"
+    },
+    {
+      "texto": "Y su tumba se convirtió en un lugar al que llegan peregrinos de todo el mundo.",
+      "clave": "peregrinos"
+    },
+    {
+      "texto": "En dos mil veinte, la Iglesia lo declaró beato, por la curación de un niño en Brasil que tenía una enfermedad muy rara en el páncreas.",
+      "clave": "beato"
+    },
+    {
+      "texto": "Pero para ser santo, la Iglesia pide algo más: un segundo milagro, comprobado.",
+      "clave": "segundo"
+    },
+    {
+      "texto": "Y aquí es donde vuelve a entrar Liliana.",
+      "clave": "Liliana"
+    },
+    {
+      "texto": "El ocho de julio de dos mil veintidós, seis días después del accidente, Liliana va a Asís.",
+      "clave": "ocho"
+    },
+    {
+      "texto": "Llega hasta la tumba de Carlo. Y se queda ahí, rezando, durante horas.",
+      "clave": "horas"
+    },
+    {
+      "texto": "Le pide a ese muchacho que interceda por su hija. Que le pida a Dios que la sane.",
+      "clave": "sane"
+    },
+    {
+      "texto": "Y antes de irse, deja ahí una carta, con su petición escrita a mano.",
+      "clave": "carta"
+    },
+    {
+      "texto": "Una madre, una carta y una tumba. Nada más.",
+      "clave": "madre"
+    },
+    {
+      "texto": "Antes de seguir: si esta historia te está tocando el corazón, deja un «amén» en los comentarios y suscríbete a Tiempo para Dios.",
+      "clave": "amén"
+    },
+    {
+      "texto": "Ese mismo día, el ocho de julio, suena el teléfono de Liliana.",
+      "clave": "teléfono"
+    },
+    {
+      "texto": "Es el hospital Careggi.",
+      "clave": "hospital"
+    },
+    {
+      "texto": "Imagínate lo que se siente contestar esa llamada. Puede ser la peor noticia de tu vida.",
+      "clave": "llamada"
+    },
+    {
+      "texto": "Pero no es la peor noticia.",
+      "clave": "noticia"
+    },
+    {
+      "texto": "Los médicos le dicen que Valeria ha empezado a respirar por sí sola.",
+      "clave": "respirar"
+    },
+    {
+      "texto": "La misma muchacha a la que una máquina le daba el aire, ese día empezó a respirar sola.",
+      "clave": "sola"
+    },
+    {
+      "texto": "Y no se quedó ahí.",
+      "clave": "ahí"
+    },
+    {
+      "texto": "En los días siguientes, Valeria empieza a moverse. Y empieza a hablar otra vez.",
+      "clave": "hablar"
+    },
+    {
+      "texto": "Una paciente con ese golpe, con esa operación, y con esa hemorragia... despierta y habla.",
+      "clave": "despierta"
+    },
+    {
+      "texto": "Pero lo más impresionante todavía no había llegado.",
+      "clave": "impresionante"
+    },
+    {
+      "texto": "El dieciocho de julio, le hacen una tomografía, un escáner de la cabeza.",
+      "clave": "tomografía"
+    },
+    {
+      "texto": "Los médicos buscan la hemorragia que habían visto al principio.",
+      "clave": "buscan"
+    },
+    {
+      "texto": "Y la hemorragia ya no está. Había desaparecido por completo.",
+      "clave": "desaparecido"
+    },
+    {
+      "texto": "Diez días después de la visita de su mamá a Asís, Valeria sale de terapia intensiva.",
+      "clave": "intensiva"
+    },
+    {
+      "texto": "Mueve los brazos. Habla. Reconoce a su familia.",
+      "clave": "reconoce"
+    },
+    {
+      "texto": "El once de agosto la pasan a rehabilitación, para recuperar fuerza y movimiento.",
+      "clave": "rehabilitación"
+    },
+    {
+      "texto": "Después de un golpe así, una rehabilitación puede durar meses. A veces, años.",
+      "clave": "meses"
+    },
+    {
+      "texto": "Valeria la terminó en más o menos una semana.",
+      "clave": "semana"
+    },
+    {
+      "texto": "Y el dos de septiembre de dos mil veintidós, apenas dos meses después del accidente, pasó algo precioso.",
+      "clave": "septiembre"
+    },
+    {
+      "texto": "Valeria y su mamá volvieron juntas a Asís. Las dos. Caminando.",
+      "clave": "juntas"
+    },
+    {
+      "texto": "Esta vez no fueron a pedir. Fueron a dar gracias.",
+      "clave": "gracias"
+    },
+    {
+      "texto": "Piensa en ese momento. La misma tumba, la misma madre. Pero ahora, con su hija al lado.",
+      "clave": "lado"
+    },
+    {
+      "texto": "Ahora, ojo con esto, porque aquí está lo que casi nadie sabe.",
+      "clave": "ojo"
+    },
+    {
+      "texto": "La Iglesia no declara un milagro porque alguien se sienta agradecido.",
+      "clave": "milagro"
+    },
+    {
+      "texto": "Lo que hace es lo contrario: lo investiga con lupa. Y desconfía.",
+      "clave": "desconfía"
+    },
+    {
+      "texto": "Primero se reúnen todos los informes médicos: las tomografías, la operación, cada día en terapia intensiva.",
+      "clave": "informes"
+    },
+    {
+      "texto": "Después, ese expediente pasa a una junta de médicos especialistas en Roma, la Consulta Médica.",
+      "clave": "Consulta"
+    },
+    {
+      "texto": "Médicos de verdad, expertos en su área, que no están ahí para creer, sino para buscar una explicación.",
+      "clave": "explicación"
+    },
+    {
+      "texto": "Y se preguntan una cosa: ¿la ciencia puede explicar esta curación?",
+      "clave": "ciencia"
+    },
+    {
+      "texto": "Revisaron la gravedad del golpe, la rapidez de la recuperación, y que la mejoría llegara justo ese día.",
+      "clave": "rapidez"
+    },
+    {
+      "texto": "Y su conclusión fue que, con lo que sabe hoy la medicina, esa curación no tiene explicación.",
+      "clave": "conclusión"
+    },
+    {
+      "texto": "Después, el caso pasó a los teólogos, y luego a los cardenales y obispos.",
+      "clave": "teólogos"
+    },
+    {
+      "texto": "Todos estudiaron lo mismo: si la curación llegó de verdad por la oración pedida a Carlo.",
+      "clave": "oración"
+    },
+    {
+      "texto": "Y el veintitrés de mayo de dos mil veinticuatro, el papa Francisco aprobó el milagro.",
+      "clave": "Francisco"
+    },
+    {
+      "texto": "La curación de Valeria Valverde, una joven de Costa Rica, era el segundo milagro de Carlo Acutis.",
+      "clave": "segundo"
+    },
+    {
+      "texto": "Con eso se abría la puerta para algo histórico.",
+      "clave": "histórico"
+    },
+    {
+      "texto": "El siete de septiembre de dos mil veinticinco, en la plaza de San Pedro, el papa León catorce declaró santo a Carlo Acutis.",
+      "clave": "santo"
+    },
+    {
+      "texto": "El primer santo de los millennials. Un muchacho que usaba jeans, tenis y computadora.",
+      "clave": "millennials"
+    },
+    {
+      "texto": "La plaza estaba llena. Miles de personas, muchísimos jóvenes.",
+      "clave": "jóvenes"
+    },
+    {
+      "texto": "Y entre toda esa gente, había una muchacha costarricense que tenía una tarea especial.",
+      "clave": "tarea"
+    },
+    {
+      "texto": "Valeria Valverde, la misma que tres años antes estaba en coma, leyó una de las oraciones de la misa, en español.",
+      "clave": "oraciones"
+    },
+    {
+      "texto": "Piénsalo un segundo.",
+      "clave": "segundo"
+    },
+    {
+      "texto": "La joven a la que le dijeron a su familia que tal vez no sobrevivía, estaba de pie, frente al mundo, rezando en voz alta.",
+      "clave": "pie"
+    },
+    {
+      "texto": "Y en esa misma plaza estaba su mamá. Liliana. La de la carta.",
+      "clave": "carta"
+    },
+    {
+      "texto": "Ahora, ¿qué nos deja a nosotros esta historia?",
+      "clave": "deja"
+    },
+    {
+      "texto": "Lo primero: la fe y la medicina no se pelean.",
+      "clave": "medicina"
+    },
+    {
+      "texto": "Liliana no sacó a su hija del hospital. Dejó que los médicos hicieran su trabajo. Y además, rezó.",
+      "clave": "además"
+    },
+    {
+      "texto": "Los médicos la operaron y la cuidaron. Y aun así, hubo algo que ninguno de ellos pudo explicar.",
+      "clave": "explicar"
+    },
+    {
+      "texto": "Lo segundo: Dios escucha también las oraciones pequeñas.",
+      "clave": "escucha"
+    },
+    {
+      "texto": "Una madre sola, lejos de casa, con una carta escrita a mano. No hizo falta más.",
+      "clave": "carta"
+    },
+    {
+      "texto": "Y lo tercero, quizás lo más bonito.",
+      "clave": "bonito"
+    },
+    {
+      "texto": "Carlo Acutis murió a los quince años. Su vida fue muy corta.",
+      "clave": "corta"
+    },
+    {
+      "texto": "Y sin embargo, años después, desde el cielo, sigue ayudando a familias que ni siquiera conoció.",
+      "clave": "ayudando"
+    },
+    {
+      "texto": "Una vida corta, entregada a Dios, no es una vida pequeña.",
+      "clave": "pequeña"
+    },
+    {
+      "texto": "Y tú, que estás viendo esto, quizás también estás esperando una llamada.",
+      "clave": "esperando"
+    },
+    {
+      "texto": "Quizás tienes a alguien en un hospital. O una situación que ya no depende de ti.",
+      "clave": "hospital"
+    },
+    {
+      "texto": "No sé cuál será la respuesta. Nadie lo sabe.",
+      "clave": "respuesta"
+    },
+    {
+      "texto": "Pero sí sé esto: no estás rezando solo.",
+      "clave": "solo"
+    },
+    {
+      "texto": "Hoy te invito a hacer lo que hizo Liliana. Deja tu petición en los comentarios, por escrito, como ella dejó su carta.",
+      "clave": "petición"
+    },
+    {
+      "texto": "Y que esta comunidad rece contigo.",
+      "clave": "comunidad"
+    },
+    {
+      "texto": "Si esta historia te dio esperanza, compártela con alguien que la necesite hoy. Y suscríbete a Tiempo para Dios.",
+      "clave": "compártela"
+    },
+    {
+      "texto": "Aquí cada semana te contamos una historia de fe real, con fechas, con nombres y con calma.",
+      "clave": "real"
+    },
+    {
+      "texto": "San Carlo Acutis, ruega por nosotros. Dios te bendiga.",
+      "clave": "bendiga"
+    }
+  ],
+  "escenas": [],
+  "canal": "@tiempoparaDios",
+  "subtitulos": false,
+  "efectos": false,
+  "marcaAgua": {
+    "texto": "@tiempoparaDios",
+    "opacidad": 0.14
+  },
+  "capitulos": [
+    {
+      "nombre": "El gancho",
+      "desde": 1
+    },
+    {
+      "nombre": "1. Una noche en Florencia",
+      "desde": 15
+    },
+    {
+      "nombre": "2. Lo que dijeron los médicos",
+      "desde": 27
+    },
+    {
+      "nombre": "3. Una madre en Asís",
+      "desde": 45
+    },
+    {
+      "nombre": "4. La llamada",
+      "desde": 65
+    },
+    {
+      "nombre": "5. Lo que no se podía explicar",
+      "desde": 74
+    },
+    {
+      "nombre": "6. El examen de los médicos",
+      "desde": 87
+    },
+    {
+      "nombre": "7. Roma, siete de septiembre",
+      "desde": 101
+    },
+    {
+      "nombre": "8. Lo que nos deja",
+      "desde": 109
+    },
+    {
+      "nombre": "El cierre",
+      "desde": 125
+    }
+  ],
+  "voz": {
+    "id": "uwa7x2cEPjh6UUDdIkTj",
+    "nombre": "Philemon - Natural Storyteller",
+    "estabilidad": 0.5,
+    "estilo": 0.25,
+    "velocidad": 1.1
+  }
+}
