@@ -1,0 +1,667 @@
+{
+  "titulo": "La noche que San José casi abandona a María (y los 4 sueños que salvaron la Navidad)",
+  "estilo": "2d",
+  "formato": "16:9",
+  "look": "relato",
+  "frases": [
+    {
+      "texto": "Una noche, en un pueblito de Galilea, un hombre no puede dormir.",
+      "clave": "dormir"
+    },
+    {
+      "texto": "Acaba de enterarse de algo que le rompió el corazón.",
+      "clave": "corazón"
+    },
+    {
+      "texto": "La mujer con la que se va a casar está esperando un hijo.",
+      "clave": "hijo"
+    },
+    {
+      "texto": "Y ese hijo no es suyo.",
+      "clave": "suyo"
+    },
+    {
+      "texto": "Él es un hombre bueno. Así que toma una decisión en silencio.",
+      "clave": "silencio"
+    },
+    {
+      "texto": "Se va a ir. Sin hacer escándalo. Sin que nadie se entere.",
+      "clave": "ir"
+    },
+    {
+      "texto": "Si lo hubiera hecho, la Navidad, tal como la conocemos, no habría pasado.",
+      "clave": "Navidad"
+    },
+    {
+      "texto": "Ese hombre se llama José. Y la mujer, María.",
+      "clave": "José"
+    },
+    {
+      "texto": "Pero esa noche pasó algo que cambió todo.",
+      "clave": "todo"
+    },
+    {
+      "texto": "Y no fue la única vez.",
+      "clave": "única"
+    },
+    {
+      "texto": "Cuatro veces Dios le habló a José mientras dormía.",
+      "clave": "cuatro"
+    },
+    {
+      "texto": "Y cuatro veces, ese sueño le salvó la vida a Jesús.",
+      "clave": "vida"
+    },
+    {
+      "texto": "Hoy te voy a contar esta historia completa, sueño por sueño, tal como la cuenta la Biblia.",
+      "clave": "sueño"
+    },
+    {
+      "texto": "Y al final te voy a contar lo que hacía el papa Francisco con una imagen de San José dormido.",
+      "clave": "dormido"
+    },
+    {
+      "texto": "Si te gustan estas historias, suscríbete a Dulce Patriarca. Aquí hablamos de San José y de la fe, con calma y con verdad.",
+      "clave": "suscríbete"
+    },
+    {
+      "texto": "Empecemos por el principio. Por un taller en Nazaret.",
+      "clave": "Nazaret"
+    },
+    {
+      "texto": "Nazaret era un pueblo pequeño. Casas de piedra, calles de tierra, todos se conocían.",
+      "clave": "pequeño"
+    },
+    {
+      "texto": "Ahí vivía José. Un hombre de trabajo.",
+      "clave": "trabajo"
+    },
+    {
+      "texto": "El Evangelio dice que era carpintero. La palabra original es más amplia: un artesano, alguien que construye con las manos.",
+      "clave": "carpintero"
+    },
+    {
+      "texto": "Madera, piedra, puertas, mesas, arados.",
+      "clave": "Madera"
+    },
+    {
+      "texto": "Y José venía de una familia con mucha historia: era descendiente del rey David.",
+      "clave": "David"
+    },
+    {
+      "texto": "Pero de reyes, ya no les quedaba nada. José era un trabajador sencillo, como cualquiera de nosotros.",
+      "clave": "sencillo"
+    },
+    {
+      "texto": "Y estaba comprometido con una muchacha del pueblo. María.",
+      "clave": "María"
+    },
+    {
+      "texto": "En esa época, el compromiso ya era casi un matrimonio. Se les llamaba esposos, aunque todavía no vivían juntos.",
+      "clave": "esposos"
+    },
+    {
+      "texto": "Imagínate la ilusión de José. Preparando la casa, haciendo planes, pensando en el futuro.",
+      "clave": "ilusión"
+    },
+    {
+      "texto": "Y entonces llega la noticia.",
+      "clave": "noticia"
+    },
+    {
+      "texto": "María está embarazada.",
+      "clave": "embarazada"
+    },
+    {
+      "texto": "Y José sabe una cosa con toda seguridad: él no es el padre.",
+      "clave": "padre"
+    },
+    {
+      "texto": "Ponte un segundo en sus zapatos.",
+      "clave": "zapatos"
+    },
+    {
+      "texto": "En un pueblo donde todos se conocen. Con una ley muy dura para estos casos.",
+      "clave": "ley"
+    },
+    {
+      "texto": "José podía denunciarla públicamente. Tenía todo el derecho.",
+      "clave": "denunciarla"
+    },
+    {
+      "texto": "Y eso habría sido una vergüenza enorme para María. Y un peligro.",
+      "clave": "peligro"
+    },
+    {
+      "texto": "Pero mira lo que dice la Biblia. Dice que José era un hombre justo.",
+      "clave": "justo"
+    },
+    {
+      "texto": "Y que, como no quería exponerla, decidió dejarla en secreto.",
+      "clave": "secreto"
+    },
+    {
+      "texto": "O sea: incluso dolido, incluso sin entender nada, José eligió proteger a María.",
+      "clave": "proteger"
+    },
+    {
+      "texto": "Esa decisión ya dice mucho de él.",
+      "clave": "decisión"
+    },
+    {
+      "texto": "Y con esa decisión tomada, se acuesta a dormir.",
+      "clave": "acuesta"
+    },
+    {
+      "texto": "Y en sueños se le aparece un ángel del Señor.",
+      "clave": "ángel"
+    },
+    {
+      "texto": "Y le dice: «José, hijo de David, no tengas miedo de recibir a María como tu esposa».",
+      "clave": "miedo"
+    },
+    {
+      "texto": "«Porque el niño que espera viene del Espíritu Santo».",
+      "clave": "Espíritu"
+    },
+    {
+      "texto": "«Va a dar a luz un hijo, y tú le pondrás por nombre Jesús».",
+      "clave": "Jesús"
+    },
+    {
+      "texto": "Fíjate en ese detalle. Tú le pondrás el nombre.",
+      "clave": "nombre"
+    },
+    {
+      "texto": "En ese tiempo, ponerle el nombre a un niño era lo que hacía el padre.",
+      "clave": "padre"
+    },
+    {
+      "texto": "Dios no le estaba pidiendo a José que se hiciera a un lado. Le estaba pidiendo que fuera el papá.",
+      "clave": "papá"
+    },
+    {
+      "texto": "¿Y qué hizo José al despertar?",
+      "clave": "despertar"
+    },
+    {
+      "texto": "No discutió. No pidió pruebas. No dijo nada.",
+      "clave": "nada"
+    },
+    {
+      "texto": "La Biblia solo dice que hizo lo que el ángel le había mandado. Y recibió a María en su casa.",
+      "clave": "casa"
+    },
+    {
+      "texto": "Ese fue el primer sueño. Y la Navidad seguía en pie.",
+      "clave": "primer"
+    },
+    {
+      "texto": "Pasan los meses. María ya está a punto de dar a luz.",
+      "clave": "meses"
+    },
+    {
+      "texto": "Y entonces llega una orden del emperador de Roma: un censo.",
+      "clave": "censo"
+    },
+    {
+      "texto": "Cada uno tenía que ir a inscribirse a la ciudad de su familia.",
+      "clave": "inscribirse"
+    },
+    {
+      "texto": "Y la ciudad de la familia de José era Belén. La ciudad de David.",
+      "clave": "Belén"
+    },
+    {
+      "texto": "El problema es que Belén no estaba cerca.",
+      "clave": "cerca"
+    },
+    {
+      "texto": "Por el camino más usado, el que bajaba por el valle del Jordán, eran unos ciento cuarenta y cinco kilómetros.",
+      "clave": "kilómetros"
+    },
+    {
+      "texto": "Ciento cuarenta y cinco kilómetros a pie. Más de tres maratones seguidas.",
+      "clave": "maratones"
+    },
+    {
+      "texto": "Y con una mujer embarazada de nueve meses.",
+      "clave": "nueve"
+    },
+    {
+      "texto": "Los cálculos hablan de casi una semana de camino. Durmiendo donde se pudiera.",
+      "clave": "semana"
+    },
+    {
+      "texto": "Y cuando por fin llegan a Belén, cansados, con el niño a punto de nacer, ¿qué encuentran?",
+      "clave": "encuentran"
+    },
+    {
+      "texto": "Nada.",
+      "clave": "Nada"
+    },
+    {
+      "texto": "La Biblia lo dice en una frase muy corta: no había lugar para ellos.",
+      "clave": "lugar"
+    },
+    {
+      "texto": "Ahora piensa en José.",
+      "clave": "José"
+    },
+    {
+      "texto": "Él era el responsable. El que tenía que conseguir un techo.",
+      "clave": "techo"
+    },
+    {
+      "texto": "Y tocaba puertas. Y no había lugar.",
+      "clave": "puertas"
+    },
+    {
+      "texto": "Así que María da a luz a su hijo, lo envuelve en pañales y lo acuesta en un pesebre.",
+      "clave": "pesebre"
+    },
+    {
+      "texto": "Un pesebre es el lugar donde comen los animales.",
+      "clave": "animales"
+    },
+    {
+      "texto": "El Hijo de Dios, en un comedero de animales. Y José, a su lado, cuidándolos a los dos.",
+      "clave": "cuidándolos"
+    },
+    {
+      "texto": "¿Sabes que esa escena se sigue recordando cada diciembre en toda Latinoamérica?",
+      "clave": "diciembre"
+    },
+    {
+      "texto": "Las posadas. Del dieciséis al veinticuatro de diciembre, la gente va de casa en casa cantando y pidiendo posada, como José y María.",
+      "clave": "posadas"
+    },
+    {
+      "texto": "La tradición dice que empezaron en México, en un convento de Acolman, en el año mil quinientos ochenta y siete.",
+      "clave": "Acolman"
+    },
+    {
+      "texto": "Más de cuatrocientos años pidiendo posada con José.",
+      "clave": "cuatrocientos"
+    },
+    {
+      "texto": "Pero la historia no termina en Belén. Lo más peligroso todavía no había llegado.",
+      "clave": "peligroso"
+    },
+    {
+      "texto": "En Jerusalén reinaba Herodes. Un rey celoso, cruel, que no soportaba a nadie que pudiera quitarle el trono.",
+      "clave": "Herodes"
+    },
+    {
+      "texto": "Y se entera de que en Belén ha nacido un niño al que llaman rey.",
+      "clave": "rey"
+    },
+    {
+      "texto": "Herodes decide encontrarlo. Y matarlo.",
+      "clave": "matarlo"
+    },
+    {
+      "texto": "Y otra vez, José está durmiendo.",
+      "clave": "durmiendo"
+    },
+    {
+      "texto": "Y otra vez se le aparece el ángel en sueños.",
+      "clave": "otra"
+    },
+    {
+      "texto": "Y esta vez el mensaje es urgente: «Levántate, toma al niño y a su madre, y huye a Egipto».",
+      "clave": "Egipto"
+    },
+    {
+      "texto": "«Quédate allá hasta que yo te avise. Porque Herodes va a buscar al niño para matarlo».",
+      "clave": "avise"
+    },
+    {
+      "texto": "Ahora fíjate en lo que dice la Biblia justo después.",
+      "clave": "después"
+    },
+    {
+      "texto": "José se levantó, tomó al niño y a su madre, de noche, y se fue a Egipto.",
+      "clave": "noche"
+    },
+    {
+      "texto": "De noche.",
+      "clave": "De"
+    },
+    {
+      "texto": "No esperó a que amaneciera. No dijo «mañana vemos».",
+      "clave": "amaneciera"
+    },
+    {
+      "texto": "Se despertó, y en ese mismo momento se puso en camino.",
+      "clave": "momento"
+    },
+    {
+      "texto": "Imagínate esa escena. Una familia joven, a oscuras, con un recién nacido en brazos, saliendo de su tierra.",
+      "clave": "oscuras"
+    },
+    {
+      "texto": "Hacia otro país, otro idioma, otra gente. Sin saber cuándo iban a volver.",
+      "clave": "país"
+    },
+    {
+      "texto": "José, el carpintero, convertido en migrante para salvar a su hijo.",
+      "clave": "migrante"
+    },
+    {
+      "texto": "Y llegó a tiempo.",
+      "clave": "tiempo"
+    },
+    {
+      "texto": "Porque Herodes, furioso, mandó matar a los niños pequeños de Belén y sus alrededores.",
+      "clave": "furioso"
+    },
+    {
+      "texto": "Es una de las páginas más tristes del Evangelio.",
+      "clave": "tristes"
+    },
+    {
+      "texto": "Pero el niño Jesús estaba a salvo. Porque un hombre obedeció un sueño a medianoche.",
+      "clave": "salvo"
+    },
+    {
+      "texto": "Ese fue el segundo sueño.",
+      "clave": "segundo"
+    },
+    {
+      "texto": "Pasa el tiempo en Egipto. La Biblia no dice cuánto.",
+      "clave": "Egipto"
+    },
+    {
+      "texto": "Hasta que Herodes muere.",
+      "clave": "muere"
+    },
+    {
+      "texto": "Y José, otra vez dormido, recibe el tercer sueño.",
+      "clave": "tercer"
+    },
+    {
+      "texto": "«Levántate, toma al niño y a su madre, y vuelve a la tierra de Israel. Ya murieron los que querían matar al niño».",
+      "clave": "vuelve"
+    },
+    {
+      "texto": "Y José, como siempre, se levanta. Y regresa.",
+      "clave": "regresa"
+    },
+    {
+      "texto": "Pero en el camino se entera de algo.",
+      "clave": "entera"
+    },
+    {
+      "texto": "En Judea, la región de Belén, ahora gobierna Arquelao. El hijo de Herodes.",
+      "clave": "Arquelao"
+    },
+    {
+      "texto": "Y aquí la Biblia dice algo muy humano: José tuvo miedo.",
+      "clave": "miedo"
+    },
+    {
+      "texto": "Me encanta ese detalle.",
+      "clave": "detalle"
+    },
+    {
+      "texto": "José no era un superhéroe. Tenía miedo como cualquier papá.",
+      "clave": "superhéroe"
+    },
+    {
+      "texto": "Y Dios no lo regaña por eso. Le habla otra vez.",
+      "clave": "regaña"
+    },
+    {
+      "texto": "Es el cuarto sueño.",
+      "clave": "cuarto"
+    },
+    {
+      "texto": "Y en ese sueño recibe el aviso: no vayas a Judea.",
+      "clave": "Judea"
+    },
+    {
+      "texto": "Así que José lleva a su familia al norte, a Galilea. A Nazaret. Al mismo pueblito donde empezó todo.",
+      "clave": "Galilea"
+    },
+    {
+      "texto": "Y ahí, en ese taller, entre maderas y herramientas, Jesús crece.",
+      "clave": "crece"
+    },
+    {
+      "texto": "Con José enseñándole a trabajar. A rezar. A ser hombre.",
+      "clave": "enseñándole"
+    },
+    {
+      "texto": "Cuatro sueños. Cuatro órdenes. Cuatro veces que José se levantó y obedeció.",
+      "clave": "órdenes"
+    },
+    {
+      "texto": "Y ahora viene lo que más sorprende de esta historia.",
+      "clave": "sorprende"
+    },
+    {
+      "texto": "Busca en todos los Evangelios.",
+      "clave": "Evangelios"
+    },
+    {
+      "texto": "Lee cada página donde aparece José.",
+      "clave": "página"
+    },
+    {
+      "texto": "No vas a encontrar ni una sola palabra suya.",
+      "clave": "palabra"
+    },
+    {
+      "texto": "Ni una.",
+      "clave": "Ni"
+    },
+    {
+      "texto": "El papa Francisco lo recordaba así: los Evangelios no recogen ni una sola frase de José.",
+      "clave": "Francisco"
+    },
+    {
+      "texto": "El hombre que protegió a la Virgen María, que salvó al niño Jesús, que cruzó desiertos de noche… nunca habla.",
+      "clave": "nunca"
+    },
+    {
+      "texto": "Solo actúa.",
+      "clave": "actúa"
+    },
+    {
+      "texto": "Se despierta, y hace.",
+      "clave": "hace"
+    },
+    {
+      "texto": "En el año dos mil veinte, Francisco le dedicó una carta entera a San José. Se llama «Con corazón de padre».",
+      "clave": "carta"
+    },
+    {
+      "texto": "Y en ella lo llama de muchas maneras. Padre amado. Padre en la ternura. Padre valiente.",
+      "clave": "valiente"
+    },
+    {
+      "texto": "Y una que me parece preciosa: padre en la sombra.",
+      "clave": "sombra"
+    },
+    {
+      "texto": "Porque José no buscaba ser el centro. El centro era Jesús.",
+      "clave": "centro"
+    },
+    {
+      "texto": "Y él estaba ahí, detrás, cuidando. Como tantos papás que nadie aplaude.",
+      "clave": "papás"
+    },
+    {
+      "texto": "Y ahora sí, lo que te prometí al principio.",
+      "clave": "prometí"
+    },
+    {
+      "texto": "En enero de dos mil quince, en un viaje a Filipinas, el papa Francisco contó un secreto.",
+      "clave": "Filipinas"
+    },
+    {
+      "texto": "Les dijo a las familias que tenía en su escritorio una imagen de San José dormido.",
+      "clave": "escritorio"
+    },
+    {
+      "texto": "Y que cuando tenía un problema, una preocupación, algo difícil…",
+      "clave": "problema"
+    },
+    {
+      "texto": "lo escribía en un papelito, y lo ponía debajo de la imagen.",
+      "clave": "papelito"
+    },
+    {
+      "texto": "¿Para qué? Para que San José lo soñara.",
+      "clave": "soñara"
+    },
+    {
+      "texto": "O sea, para que San José rezara por ese problema.",
+      "clave": "rezara"
+    },
+    {
+      "texto": "Es como dejarle una nota a tu papá debajo de la almohada antes de que se duerma.",
+      "clave": "almohada"
+    },
+    {
+      "texto": "Y tiene todo el sentido, ¿verdad?",
+      "clave": "sentido"
+    },
+    {
+      "texto": "Porque fue justamente dormido como José recibió las respuestas más importantes de su vida.",
+      "clave": "respuestas"
+    },
+    {
+      "texto": "Después de ese viaje, las imágenes de San José dormido se volvieron famosísimas. Muchísima gente empezó a hacer lo mismo.",
+      "clave": "famosísimas"
+    },
+    {
+      "texto": "Entonces, ¿qué nos deja a nosotros esta historia, justo ahora, que viene la Navidad?",
+      "clave": "Navidad"
+    },
+    {
+      "texto": "Lo primero: la Navidad casi no pasa. Y se salvó gracias a un hombre que supo escuchar.",
+      "clave": "escuchar"
+    },
+    {
+      "texto": "José no entendía todo. Pero confió.",
+      "clave": "confió"
+    },
+    {
+      "texto": "Lo segundo: tener miedo no te hace menos fiel.",
+      "clave": "fiel"
+    },
+    {
+      "texto": "José tuvo miedo. Y aun así, se levantó.",
+      "clave": "levantó"
+    },
+    {
+      "texto": "Y lo tercero: a veces las cosas más grandes las hace alguien en silencio.",
+      "clave": "grandes"
+    },
+    {
+      "texto": "Quizás tú eres ese papá, esa mamá, esa persona que sostiene a su familia y nadie lo nota.",
+      "clave": "nota"
+    },
+    {
+      "texto": "José te entiende. Él también vivió en la sombra.",
+      "clave": "entiende"
+    },
+    {
+      "texto": "Y quizás hoy tienes un problema que no te deja dormir. Como a José aquella primera noche.",
+      "clave": "noche"
+    },
+    {
+      "texto": "Hoy te invito a hacer lo que hacía el papa Francisco.",
+      "clave": "invito"
+    },
+    {
+      "texto": "Escribe tu petición aquí abajo, en los comentarios. Como ese papelito.",
+      "clave": "comentarios"
+    },
+    {
+      "texto": "Y deja que San José la sueñe contigo. Y que esta comunidad rece por ti.",
+      "clave": "sueñe"
+    },
+    {
+      "texto": "Si esta historia te tocó el corazón, compártela con un papá que la necesite hoy. Y suscríbete a Dulce Patriarca.",
+      "clave": "compártela"
+    },
+    {
+      "texto": "San José, padre en la sombra, ruega por nosotros. Dios te bendiga.",
+      "clave": "ruega"
+    }
+  ],
+  "escenas": [
+    {
+      "nombre": "gancho",
+      "tomas": [
+        {
+          "desde": 0,
+          "dibujo": {
+            "fondo": "relato-noche",
+            "elementos": []
+          }
+        }
+      ]
+    }
+  ],
+  "canal": "@dulcepatriarca",
+  "subtitulos": false,
+  "efectos": false,
+  "marcaAgua": {
+    "texto": "@dulcepatriarca",
+    "opacidad": 0.14
+  },
+  "capitulos": [
+    {
+      "nombre": "El gancho",
+      "desde": 1
+    },
+    {
+      "nombre": "1. Un carpintero de Nazaret",
+      "desde": 17
+    },
+    {
+      "nombre": "2. El primer sueño",
+      "desde": 27
+    },
+    {
+      "nombre": "3. Ciento cuarenta y cinco kilómetros",
+      "desde": 49
+    },
+    {
+      "nombre": "4. El segundo sueño: huir de noche",
+      "desde": 72
+    },
+    {
+      "nombre": "5. El tercero y el cuarto",
+      "desde": 92
+    },
+    {
+      "nombre": "6. El hombre que no dijo ni una palabra",
+      "desde": 109
+    },
+    {
+      "nombre": "7. El San José dormido",
+      "desde": 123
+    },
+    {
+      "nombre": "8. Lo que nos deja",
+      "desde": 134
+    },
+    {
+      "nombre": "El cierre",
+      "desde": 146
+    }
+  ],
+  "voz": {
+    "id": "uwa7x2cEPjh6UUDdIkTj",
+    "nombre": "Philemon - Natural Storyteller",
+    "estabilidad": 0.5,
+    "estilo": 0.25,
+    "velocidad": 1.1
+  },
+  "pantallaFinal": 15
+}
