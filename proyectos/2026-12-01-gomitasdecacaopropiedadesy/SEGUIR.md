@@ -7,7 +7,7 @@ Estado del proyecto (se actualiza en cada paso).
 - [x] 3. Voz (552 s · ~9 min 12 s)
 - [x] 4. Tomas aprobadas
 - [x] 5. Borrador aprobado
-- [ ] 6. Final, portada y descripciones entregados ← EN PROCESO
+- [x] 6. Final, portada y descripciones entregados ✓
 
 ## Notas especiales
 - Estilo documental: voz estable (0.60), tono neutro (0.20), velocidad 0.95
