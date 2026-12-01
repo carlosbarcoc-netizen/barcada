@@ -1,0 +1,556 @@
+{
+  "titulo": "Gomitas de Cacao: Propiedades, Ciencia y Elaboración",
+  "estilo": "documental",
+  "calidad": "normal",
+  "subtitulos": false,
+  "whoosh": false,
+  "voz": {
+    "id": "htFfPSZGJwjBv1CL0aMD",
+    "nombre": "Antonio",
+    "estabilidad": 0.60,
+    "estilo": 0.20,
+    "velocidad": 0.95
+  },
+  "sujeto": "cacao beans, cocoa powder and dark chocolate gummies on a dark slate surface, soft natural side light, macro photography style",
+  "frases": [
+    { "texto": "Una simple gomita puede concentrar todo el poder del cacao.", "clave": "poder" },
+    { "texto": "Pero para lograrlo, hay que saber exactamente cómo hacerla.", "clave": "cómo" },
+    { "texto": "El cacao es uno de los alimentos más estudiados en la ciencia de la nutrición de los últimos veinte años.", "clave": "estudiados" },
+    { "texto": "En este video vas a aprender los pasos específicos para elaborar gomitas de cacao, qué dice la ciencia sobre sus propiedades, y los datos clave que marcan la diferencia entre una gomita funcional y una que solo sabe a chocolate.", "clave": "diferencia" },
+
+    { "texto": "El Theobroma cacao, cuyo nombre en griego significa literalmente alimento de los dioses, es nativo de las selvas tropicales de América.", "clave": "América" },
+    { "texto": "Dentro de cada mazorca hay entre 20 y 50 semillas rodeadas de una pulpa blanca y aromática.", "clave": "semillas" },
+    { "texto": "Esas semillas, tras fermentación, secado y tostado, dan origen al cacao que conocemos.", "clave": "fermentación" },
+    { "texto": "El polvo de cacao que usaremos en las gomitas concentra precisamente los compuestos más activos del grano original.", "clave": "concentra" },
+
+    { "texto": "El cacao es uno de los alimentos con mayor densidad de compuestos bioactivos por gramo.", "clave": "densidad" },
+    { "texto": "Sus flavonoides principales, las epicatequinas y las procianidinas, son los responsables de la mayoría de sus efectos sobre la salud.", "clave": "epicatequinas" },
+    { "texto": "Estudios in vitro han demostrado que la capacidad antioxidante del cacao supera significativamente a la del arándano, la granada y el arándano rojo.", "clave": "antioxidante" },
+    { "texto": "Pero ojo: in vitro significa en laboratorio, no directamente en el cuerpo humano. La ciencia del cacao tiene matices importantes.", "clave": "matices" },
+    { "texto": "Además de los flavonoides, el cacao aporta magnesio en concentraciones de 2 a 4 miligramos por gramo de polvo.", "clave": "magnesio" },
+    { "texto": "Solo dos cucharadas de cacao puro aportan más magnesio que un plátano grande.", "clave": "cucharadas" },
+    { "texto": "El magnesio es cofactor de más de trescientas reacciones enzimáticas en el organismo, incluyendo la producción de energía, la transmisión nerviosa y la contracción muscular.", "clave": "trescientas" },
+    { "texto": "El cacao también aporta hierro, zinc, cobre y fósforo, minerales críticos para la función celular y el sistema inmunológico.", "clave": "hierro" },
+    { "texto": "Y luego está la teobromina, el alcaloide característico del cacao.", "clave": "teobromina" },
+    { "texto": "A diferencia de la cafeína, que tiene una vida media de tres a cinco horas, la teobromina permanece activa en el organismo entre seis y diez horas.", "clave": "vida media" },
+    { "texto": "Esto explica por qué el cacao produce una energía más sostenida, sin los picos ni las caídas abruptas del café.", "clave": "sostenida" },
+
+    { "texto": "El estudio científico más grande sobre flavanoles de cacao y salud cardiovascular en seres humanos fue el estudio COSMOS.", "clave": "COSMOS" },
+    { "texto": "Fue realizado en Estados Unidos con más de veintiún mil participantes durante una mediana de tres años y medio.", "clave": "veintiún mil" },
+    { "texto": "El resultado principal no mostró una reducción estadísticamente significativa en el total de eventos cardiovasculares.", "clave": "resultado" },
+    { "texto": "Sin embargo, uno de sus objetivos secundarios mostró una reducción del 27 por ciento en la mortalidad cardiovascular en el grupo que consumió suplementos de flavanoles de cacao.", "clave": "27 por ciento" },
+    { "texto": "El hazard ratio fue de 0.73 con un intervalo de confianza del 95 por ciento entre 0.54 y 0.98, publicado en el American Journal of Clinical Nutrition en 2022.", "clave": "0.73" },
+    { "texto": "Una revisión publicada en la revista Antioxidants en 2024 recopiló la evidencia sobre los efectos antiinflamatorios y potencialmente anticancerígenos del cacao.", "clave": "antiinflamatorios" },
+    { "texto": "Otra revisión de 2023 en cardiovascular medicine señaló efectos beneficiosos sobre la presión arterial y la función endotelial, principalmente documentados en modelos animales.", "clave": "presión arterial" },
+    { "texto": "La ciencia converge en un punto: los flavanoles del cacao, cuando se conservan durante el procesamiento, tienen efectos biológicos reales y medibles.", "clave": "conservan" },
+    { "texto": "El problema es que muchos procesos industriales destruyen estos compuestos antes de que el producto llegue al consumidor.", "clave": "destruyen" },
+    { "texto": "El proceso de alcalinización, conocido como dutching, puede eliminar hasta el 90 por ciento de los flavanoles del cacao.", "clave": "90 por ciento" },
+    { "texto": "Por eso el tipo de cacao que eliges para tus gomitas no es un detalle menor: es la decisión más importante de toda la formulación.", "clave": "decisión" },
+
+    { "texto": "Para elaborar gomitas de cacao necesitas entender primero el papel del agente gelificante.", "clave": "gelificante" },
+    { "texto": "Existen tres opciones principales: gelatina de origen animal, agar-agar de origen vegetal, y pectina.", "clave": "tres" },
+    { "texto": "La gelatina produce la textura más elástica y masticable, la más parecida a las gomitas comerciales que conoces.", "clave": "elástica" },
+    { "texto": "Su grado de fuerza se mide en Bloom. Para gomitas artesanales, el rango óptimo está entre 200 y 250 grados Bloom.", "clave": "Bloom" },
+    { "texto": "El agar-agar, derivado de algas marinas, es la opción vegana y produce una textura más firme y ligeramente quebradiza.", "clave": "vegana" },
+    { "texto": "La pectina requiere un entorno ácido para gelificar y produce una mordida limpia, la preferida en confitería de alta gama.", "clave": "pectina" },
+    { "texto": "Para formulaciones artesanales o de pequeña escala, la gelatina ofrece el mejor equilibrio entre textura, estabilidad y facilidad de trabajo.", "clave": "equilibrio" },
+
+    { "texto": "Para elaborar aproximadamente cuarenta gomitas de tamaño estándar necesitas los siguientes ingredientes.", "clave": "ingredientes" },
+    { "texto": "Dos tazas, equivalente a 480 mililitros, de leche de coco o leche entera.", "clave": "leche de coco" },
+    { "texto": "Tres cucharadas de cacao puro en polvo sin azúcar, de preferencia sin alcalinizar.", "clave": "puro" },
+    { "texto": "Dos cucharadas y media de gelatina sin sabor, que equivale a entre 22 y 25 gramos.", "clave": "gelatina" },
+    { "texto": "Dos cucharadas de miel, maple syrup u otro edulcorante de tu preferencia.", "clave": "edulcorante" },
+    { "texto": "Media cucharadita de extracto de vainilla puro y una pizca de sal.", "clave": "vainilla" },
+    { "texto": "Paso uno: hidrata la gelatina.", "clave": "hidrata" },
+    { "texto": "Vierte la gelatina sobre media taza de leche fría y deja reposar exactamente cinco minutos sin mezclar. Este proceso se llama bloom.", "clave": "bloom" },
+    { "texto": "Paso dos: calienta el resto de la leche a fuego medio-bajo hasta alcanzar aproximadamente 70 grados Celsius.", "clave": "70 grados" },
+    { "texto": "El punto correcto es cuando la leche está caliente al tacto pero no hierve, sin burbujas activas.", "clave": "caliente" },
+    { "texto": "Paso tres: incorpora el cacao en polvo, el edulcorante, la vainilla y la sal a la leche caliente.", "clave": "incorpora" },
+    { "texto": "Mezcla con un batidor de globo con movimientos constantes hasta que no quede ningún grumo.", "clave": "batidor" },
+    { "texto": "Paso cuatro: agrega la gelatina hidratada a la mezcla caliente.", "clave": "agrega" },
+    { "texto": "Revuelve de forma constante durante dos a tres minutos hasta que la gelatina se disuelva completamente.", "clave": "disuelva" },
+    { "texto": "Paso cinco: retira del fuego y deja enfriar cinco minutos.", "clave": "enfriar" },
+    { "texto": "Si usas moldes de silicona, engrásalos ligeramente con aceite de coco para facilitar el desmolde.", "clave": "silicona" },
+    { "texto": "Paso seis: vierte la mezcla en los moldes.", "clave": "vierte" },
+    { "texto": "Para mayor precisión usa una jeringa de pastelería o una jarra con pico. Llena cada cavidad dejando un pequeño margen.", "clave": "jeringa" },
+    { "texto": "Paso siete: refrigera por mínimo dos horas, o hasta que las gomitas estén completamente firmes al tacto.", "clave": "firmes" },
+    { "texto": "Paso ocho: desmolda con cuidado presionando suavemente desde abajo de cada cavidad.", "clave": "desmolda" },
+    { "texto": "Las gomitas se conservan hasta dos semanas en refrigeración y hasta tres meses en congelación.", "clave": "conservan" },
+
+    { "texto": "Ahora los datos clave que marcan la diferencia entre una gomita ordinaria y una realmente funcional.", "clave": "funcional" },
+    { "texto": "Primero: usa siempre cacao crudo o mínimamente procesado. Revisa que la etiqueta no diga 'cocoa alcalinizada' ni 'proceso holandés'.", "clave": "etiqueta" },
+    { "texto": "Segundo: el calor excesivo degrada los flavanoles. Nunca lleves la mezcla a ebullición durante la elaboración.", "clave": "ebullición" },
+    { "texto": "Tercero: puedes enriquecer la fórmula añadiendo una cucharada de pasta de cacao puro para mayor concentración de flavanoles.", "clave": "pasta" },
+    { "texto": "Cuarto: si buscas una versión más funcional, incorpora magnesio en polvo o colágeno hidrolizado al mezclar la gelatina.", "clave": "colágeno" },
+    { "texto": "Quinto: si añades frutas ácidas como maracuyá o limón, aumenta ligeramente la cantidad de gelatina, ya que el pH ácido puede interferir con la gelificación.", "clave": "pH" },
+    { "texto": "Una variación popular es la gomita de cacao con chile: una pizca de cayena o chipotle añade complejidad al perfil de sabor.", "clave": "chile" },
+    { "texto": "Y para una versión con capa crujiente, rueda las gomitas frías en una mezcla de azúcar glass con una pizca de ácido cítrico.", "clave": "capa" },
+    { "texto": "El cacao tiene más del doble de flavonoides por gramo que el té verde.", "clave": "doble" },
+    { "texto": "Pero solo cuando se elige bien, se procesa con cuidado y se formula correctamente.", "clave": "correctamente" },
+
+    { "texto": "Las gomitas de cacao son una forma precisa y deliciosa de concentrar los compuestos más valiosos de uno de los alimentos más estudiados del planeta.", "clave": "precisos" },
+    { "texto": "Síguenos en NativoTerrus para descubrir la ciencia detrás de los alimentos.", "clave": "NativoTerrus" }
+  ],
+  "escenas": [
+    {
+      "nombre": "gancho",
+      "tomas": [
+        {
+          "desde": "1:gomita",
+          "imagen": "extreme macro close-up of a dark chocolate gummy bear on rough dark slate, side-lit with warm golden light, single subject centered",
+          "movimiento": "acercar",
+          "rotulo": ""
+        },
+        {
+          "desde": "2:hacerla",
+          "imagen": "skilled hands arranging dark chocolate gummies in neat rows on marble surface, studio overhead shot",
+          "movimiento": "alejar",
+          "rotulo": ""
+        },
+        {
+          "desde": "3:estudiados",
+          "imagen": "open scientific journal with cacao botanical illustrations and microscope slides on wooden desk, natural window light",
+          "movimiento": "acercar",
+          "rotulo": ""
+        },
+        {
+          "desde": "4:diferencia",
+          "imagen": "split composition: left industrial cocoa powder in plastic bag, right artisan raw cacao in clay bowl, overhead shot",
+          "movimiento": "quieto",
+          "rotulo": "CACAO PROCESADO | vs | CACAO PURO"
+        }
+      ]
+    },
+    {
+      "nombre": "el fruto",
+      "tomas": [
+        {
+          "desde": "5:América",
+          "imagen": "ripe yellow and red cacao pods hanging directly from dark tropical tree trunk in lush green forest, natural daylight",
+          "movimiento": "alejar",
+          "rotulo": "Theobroma cacao"
+        },
+        {
+          "desde": "6:semillas",
+          "imagen": "freshly cut open cacao pod showing rows of white pulp-covered seeds inside, macro close-up, hand holding the pod",
+          "movimiento": "acercar",
+          "rotulo": ""
+        },
+        {
+          "desde": "7:fermentación",
+          "imagen": "cacao beans fermenting in wooden boxes covered with banana leaves, close aerial view, warm natural lighting",
+          "movimiento": "acercar",
+          "rotulo": "FERMENTACIÓN"
+        },
+        {
+          "desde": "8:concentra",
+          "imagen": "dark cacao powder poured from silver spoon, fine dust cloud backlit against dark background, slow motion effect",
+          "movimiento": "subir",
+          "rotulo": ""
+        }
+      ]
+    },
+    {
+      "nombre": "perfil nutricional",
+      "tomas": [
+        {
+          "desde": "9:densidad",
+          "imagen": "artfully arranged cacao beans, cacao powder, dark chocolate pieces and green leaves on black stone, overhead composition",
+          "movimiento": "alejar",
+          "rotulo": ""
+        },
+        {
+          "desde": "10:epicatequinas",
+          "imagen": "extreme macro of cacao bean cross-section showing inner structure under magnification, scientific illustration style",
+          "movimiento": "acercar",
+          "rotulo": "EPICATEQUINAS · PROCIANIDINAS"
+        },
+        {
+          "desde": "11:antioxidante",
+          "imagen": "four bowls in a row: cacao powder, blueberries, pomegranate seeds, cranberries on dark slate, overhead shot with label cards",
+          "movimiento": "derecha",
+          "rotulo": ""
+        },
+        {
+          "desde": "12:matices",
+          "imagen": "close-up of laboratory glass beakers with dark liquid on white lab bench, clean scientific environment",
+          "movimiento": "acercar",
+          "rotulo": "IN VITRO ≠ EN HUMANOS"
+        },
+        {
+          "desde": "13:magnesio",
+          "imagen": "dark cacao powder with mineral crystals arranged on black slate, macro shot with periodic table card showing Mg symbol",
+          "movimiento": "acercar",
+          "rotulo": "MAGNESIO: 2–4 mg/g"
+        },
+        {
+          "desde": "14:cucharadas",
+          "imagen": "two wooden spoons with cacao powder next to a whole banana on dark wooden table, overhead comparison shot",
+          "movimiento": "quieto",
+          "rotulo": "2 cdas CACAO > 1 PLÁTANO (Mg)"
+        },
+        {
+          "desde": "15:trescientas",
+          "imagen": "human body silhouette with energy pathways illustrated in glowing yellow-orange tones against dark background, artistic medical visualization",
+          "movimiento": "subir",
+          "rotulo": "+300 reacciones enzimáticas"
+        },
+        {
+          "desde": "16:hierro",
+          "imagen": "close-up of raw cacao beans, dark chocolate shavings and mineral supplement capsules on slate surface, macro shot",
+          "movimiento": "derecha",
+          "rotulo": "Fe · Zn · Cu · P"
+        },
+        {
+          "desde": "17:teobromina",
+          "imagen": "molecular structure of theobromine rendered in 3D style against dark background with cacao beans surrounding it",
+          "movimiento": "acercar",
+          "rotulo": "TEOBROMINA"
+        },
+        {
+          "desde": "18:vida media",
+          "imagen": "two side-by-side timeline graphs on dark chalkboard: caffeine curve sharp and fast, theobromine curve long and gradual",
+          "movimiento": "derecha",
+          "rotulo": "CAFEÍNA: 3–5h | TEOBROMINA: 6–10h"
+        },
+        {
+          "desde": "19:sostenida",
+          "imagen": "person working calmly at wooden desk with cacao-based drink steaming beside laptop, warm afternoon light from window",
+          "movimiento": "acercar",
+          "rotulo": ""
+        }
+      ]
+    },
+    {
+      "nombre": "estudios",
+      "tomas": [
+        {
+          "desde": "20:COSMOS",
+          "imagen": "open academic journal with charts and graphs visible, stethoscope placed across the pages, natural window light",
+          "movimiento": "acercar",
+          "rotulo": "Estudio COSMOS · 2022"
+        },
+        {
+          "desde": "21:veintiún mil",
+          "imagen": "top-down aerial view of large crowd of people forming the shape of a cacao bean, artistic visualization on white background",
+          "movimiento": "alejar",
+          "rotulo": "21,000+ participantes"
+        },
+        {
+          "desde": "22:resultado",
+          "imagen": "close-up of statistical bar graph printed on white paper showing non-significant result with confidence interval crossing zero",
+          "movimiento": "acercar",
+          "rotulo": "Resultado primario: no significativo"
+        },
+        {
+          "desde": "23:27 por ciento",
+          "imagen": "clean infographic showing 27 percent reduction icon: before/after heart icons on dark slate background",
+          "movimiento": "acercar",
+          "rotulo": "−27% mortalidad cardiovascular"
+        },
+        {
+          "desde": "24:0.73",
+          "imagen": "printed scientific paper with highlighted hazard ratio number and confidence interval circled in yellow pencil",
+          "movimiento": "acercar",
+          "rotulo": "HR: 0.73 (IC 95%: 0.54–0.98)"
+        },
+        {
+          "desde": "25:antiinflamatorios",
+          "imagen": "stack of scientific journals and printed review papers on wooden desk with cacao pod as paperweight",
+          "movimiento": "derecha",
+          "rotulo": "Antioxidants 2024"
+        },
+        {
+          "desde": "26:presión arterial",
+          "imagen": "blood pressure monitor next to cacao beans on white medical table, clean clinical setting",
+          "movimiento": "acercar",
+          "rotulo": "Cardiovascular Medicine 2023"
+        },
+        {
+          "desde": "27:conservan",
+          "imagen": "close-up of cacao beans in glass jar sealed with lid, label showing preservation process, dark background",
+          "movimiento": "acercar",
+          "rotulo": ""
+        },
+        {
+          "desde": "28:destruyen",
+          "imagen": "industrial factory conveyor belt with dark cocoa powder being processed under intense heat, dramatic high contrast lighting",
+          "movimiento": "derecha",
+          "rotulo": "Proceso industrial"
+        },
+        {
+          "desde": "29:90 por ciento",
+          "imagen": "split composition: left side full rich dark cacao powder, right side nearly empty faded brown powder, strong contrast",
+          "movimiento": "quieto",
+          "rotulo": "ALCALINIZACIÓN: −90% flavanoles"
+        },
+        {
+          "desde": "30:decisión",
+          "imagen": "hand reaching to pick one specific cacao pod package from grocery shelf, deliberate choosing gesture, shallow depth of field",
+          "movimiento": "acercar",
+          "rotulo": "CACAO SIN ALCALINIZAR"
+        }
+      ]
+    },
+    {
+      "nombre": "gelificantes",
+      "tomas": [
+        {
+          "desde": "31:gelificante",
+          "imagen": "three small white bowls in a row: gelatin powder, agar-agar flakes, pectin powder on dark slate, overhead shot, labeled",
+          "movimiento": "derecha",
+          "rotulo": ""
+        },
+        {
+          "desde": "32:tres",
+          "imagen": "three gummy bears in a row on dark surface: elastic one stretched slightly, firm one standing straight, clean-bite one cut in half",
+          "movimiento": "acercar",
+          "rotulo": "GELATINA · AGAR · PECTINA"
+        },
+        {
+          "desde": "33:elástica",
+          "imagen": "close-up of single chocolate gummy being stretched slightly between two fingers showing elastic texture, macro shot",
+          "movimiento": "acercar",
+          "rotulo": "Textura elástica"
+        },
+        {
+          "desde": "34:Bloom",
+          "imagen": "gelatin powder on precision digital scale reading 250, surrounded by cacao gummies on dark surface",
+          "movimiento": "acercar",
+          "rotulo": "200–250 g Bloom"
+        },
+        {
+          "desde": "35:vegana",
+          "imagen": "agar-agar flakes pouring from glass jar onto dark slate next to green seaweed, natural lighting",
+          "movimiento": "acercar",
+          "rotulo": "Agar-agar · vegano"
+        },
+        {
+          "desde": "36:pectina",
+          "imagen": "citrus fruits cut open next to white pectin powder on marble surface, bright natural daylight",
+          "movimiento": "acercar",
+          "rotulo": "Pectina · confitería fina"
+        },
+        {
+          "desde": "37:equilibrio",
+          "imagen": "artisan chocolate gummies arranged in pyramid shape on dark slate, professional food photography style, side lighting",
+          "movimiento": "alejar",
+          "rotulo": ""
+        }
+      ]
+    },
+    {
+      "nombre": "elaboracion",
+      "tomas": [
+        {
+          "desde": "38:ingredientes",
+          "imagen": "flat lay of all ingredients: coconut milk can, cacao powder, gelatin packet, honey jar, vanilla bottle on dark slate, overhead shot",
+          "movimiento": "alejar",
+          "rotulo": "≈ 40 gomitas"
+        },
+        {
+          "desde": "39:leche de coco",
+          "imagen": "close-up of coconut milk being poured from can into glass measuring cup showing 480ml mark",
+          "movimiento": "subir",
+          "rotulo": "480 ml leche de coco"
+        },
+        {
+          "desde": "40:puro",
+          "imagen": "three tablespoons of dark raw cacao powder neatly arranged on white ceramic spoon, macro close-up",
+          "movimiento": "acercar",
+          "rotulo": "3 cdas cacao SIN alcalinizar"
+        },
+        {
+          "desde": "41:gelatina",
+          "imagen": "gelatin powder poured from measuring spoon onto scale showing 23 grams, dark background, precise measurement",
+          "movimiento": "acercar",
+          "rotulo": "22–25 g gelatina"
+        },
+        {
+          "desde": "42:edulcorante",
+          "imagen": "honey dripping in golden slow stream from wooden spoon into glass bowl, macro close-up, dark background",
+          "movimiento": "subir",
+          "rotulo": "2 cdas edulcorante"
+        },
+        {
+          "desde": "43:vainilla",
+          "imagen": "vanilla extract bottle and vanilla beans next to small pinch of salt on dark wooden board, artistic overhead shot",
+          "movimiento": "acercar",
+          "rotulo": "½ cdita vainilla · pizca de sal"
+        },
+        {
+          "desde": "44:hidrata",
+          "imagen": "gelatin powder being sprinkled over cold milk in clear glass bowl, particles falling in mid-air, macro shot",
+          "movimiento": "subir",
+          "rotulo": "PASO 1"
+        },
+        {
+          "desde": "45:bloom",
+          "imagen": "close-up of bloomed gelatin showing thick swollen texture in clear bowl on dark surface, 5 minutes later",
+          "movimiento": "acercar",
+          "rotulo": "Bloom: 5 minutos en frío"
+        },
+        {
+          "desde": "46:70 grados",
+          "imagen": "kitchen thermometer reading 70 degrees Celsius dipped in steaming coconut milk in small saucepan, side view",
+          "movimiento": "acercar",
+          "rotulo": "PASO 2 · 70°C"
+        },
+        {
+          "desde": "47:caliente",
+          "imagen": "close-up of coconut milk in saucepan showing gentle steam rising without active bubbles, soft top-side lighting",
+          "movimiento": "subir",
+          "rotulo": "Caliente, sin hervir"
+        },
+        {
+          "desde": "48:incorpora",
+          "imagen": "cacao powder falling from spoon into steaming liquid in saucepan, dark brown cloud dispersing in milk",
+          "movimiento": "subir",
+          "rotulo": "PASO 3"
+        },
+        {
+          "desde": "49:batidor",
+          "imagen": "close-up of whisk mixing dark cacao mixture in saucepan, circular motion blending powder into smooth liquid",
+          "movimiento": "derecha",
+          "rotulo": "Sin grumos"
+        },
+        {
+          "desde": "50:agrega",
+          "imagen": "bloomed gelatin being slid from bowl into warm dark cacao mixture in saucepan, side close-up",
+          "movimiento": "subir",
+          "rotulo": "PASO 4"
+        },
+        {
+          "desde": "51:disuelva",
+          "imagen": "wooden spoon stirring smooth shiny chocolate mixture in saucepan showing complete dissolution, overhead close-up",
+          "movimiento": "acercar",
+          "rotulo": "2–3 min · completamente disuelto"
+        },
+        {
+          "desde": "52:enfriar",
+          "imagen": "saucepan removed from stove resting on wooden trivet with steam dissipating, kitchen counter background",
+          "movimiento": "alejar",
+          "rotulo": "PASO 5 · enfriar 5 min"
+        },
+        {
+          "desde": "53:silicona",
+          "imagen": "close-up of silicone gummy bear mold being lightly brushed with coconut oil using pastry brush",
+          "movimiento": "derecha",
+          "rotulo": "Molde de silicona + aceite de coco"
+        },
+        {
+          "desde": "54:vierte",
+          "imagen": "dark chocolate mixture being poured from saucepan into silicone gummy mold cavities, overhead slow pour",
+          "movimiento": "subir",
+          "rotulo": "PASO 6"
+        },
+        {
+          "desde": "55:jeringa",
+          "imagen": "close-up of pastry syringe filling individual gummy bear cavities with dark chocolate mixture precisely",
+          "movimiento": "acercar",
+          "rotulo": "Jeringa de pastelería"
+        },
+        {
+          "desde": "56:firmes",
+          "imagen": "refrigerator shelf with filled gummy mold, timer beside it showing 2 hours, cold condensation visible",
+          "movimiento": "acercar",
+          "rotulo": "PASO 7 · 2 horas refrigeración"
+        },
+        {
+          "desde": "57:desmolda",
+          "imagen": "close-up of thumb pressing gently from underneath silicone mold releasing perfect dark chocolate gummy bear",
+          "movimiento": "acercar",
+          "rotulo": "PASO 8"
+        },
+        {
+          "desde": "58:conservan",
+          "imagen": "dark chocolate gummies stored in glass mason jar with lid on wooden shelf next to refrigerator, label showing date",
+          "movimiento": "alejar",
+          "rotulo": "2 semanas / 3 meses en frío"
+        }
+      ]
+    },
+    {
+      "nombre": "datos clave",
+      "tomas": [
+        {
+          "desde": "59:funcional",
+          "imagen": "row of five different cacao gummy variations on dark slate: plain, with chili, with collagen powder, coated in sugar",
+          "movimiento": "derecha",
+          "rotulo": ""
+        },
+        {
+          "desde": "60:etiqueta",
+          "imagen": "close-up of product label on cacao powder package with ingredient list highlighted showing no alkalization",
+          "movimiento": "acercar",
+          "rotulo": "SIN proceso holandés"
+        },
+        {
+          "desde": "61:ebullición",
+          "imagen": "close-up of gently steaming liquid in saucepan next to boiling bubbling liquid in second pan, comparison shot",
+          "movimiento": "derecha",
+          "rotulo": "Sin ebullición"
+        },
+        {
+          "desde": "62:pasta",
+          "imagen": "dark cacao paste block being grated into fine shavings over chocolate mixture, macro close-up",
+          "movimiento": "subir",
+          "rotulo": "+ pasta de cacao puro"
+        },
+        {
+          "desde": "63:colágeno",
+          "imagen": "magnesium powder and collagen hydrolysate sachets beside gummy mold on dark kitchen counter",
+          "movimiento": "acercar",
+          "rotulo": "Magnesio · Colágeno hidrolizado"
+        },
+        {
+          "desde": "64:pH",
+          "imagen": "maracuya and lemon slices next to pH strip on dark surface showing acidic reading, overhead shot",
+          "movimiento": "acercar",
+          "rotulo": "pH ácido → más gelatina"
+        },
+        {
+          "desde": "65:chile",
+          "imagen": "dark cacao gummies with tiny red chili pepper flakes visible on surface, macro close-up on dark slate",
+          "movimiento": "acercar",
+          "rotulo": "Cacao + chile"
+        },
+        {
+          "desde": "66:capa",
+          "imagen": "chocolate gummies being rolled in sugar and citric acid mixture in white bowl, hand rolling motion",
+          "movimiento": "acercar",
+          "rotulo": "Azúcar glass + ácido cítrico"
+        },
+        {
+          "desde": "67:doble",
+          "imagen": "cacao powder bowl next to green tea bowl with flavonoid content comparison bar shown as height of content in bowls",
+          "movimiento": "derecha",
+          "rotulo": "CACAO: 2× flavonoides vs té verde"
+        },
+        {
+          "desde": "68:correctamente",
+          "imagen": "close-up of perfect dark chocolate gummies in neat arrangement on dark slate, final product photography",
+          "movimiento": "alejar",
+          "rotulo": ""
+        }
+      ]
+    },
+    {
+      "nombre": "cierre",
+      "tomas": [
+        {
+          "desde": "69:precisos",
+          "imagen": "elegant final product shot: dark chocolate cacao gummies in glass jar on dark wooden table, candle light from side, moody atmosphere",
+          "movimiento": "acercar",
+          "rotulo": ""
+        },
+        {
+          "desde": "70:NativoTerrus",
+          "imagen": "NativoTerrus logo text on dark background with subtle cacao bean texture, clean professional brand closing card",
+          "movimiento": "quieto",
+          "rotulo": "@NativoTerrus"
+        }
+      ]
+    }
+  ]
+}
