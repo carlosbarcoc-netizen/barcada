@@ -4,7 +4,7 @@ Estado del proyecto (se actualiza en cada paso).
 
 - [x] 1. Investigación → notas.md
 - [ ] 2. Guion aprobado ← PENDIENTE TU VISTO BUENO
-- [ ] 3. Voz
+- [x] 3. Voz (552 s · ~9 min 12 s)
 - [ ] 4. Tomas aprobadas (revisar/tomas.jpg)
 - [ ] 5. Borrador aprobado
 - [ ] 6. Final, portada y descripciones entregados

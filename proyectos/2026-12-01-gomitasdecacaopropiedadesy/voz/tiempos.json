@@ -1,0 +1,6826 @@
+{
+  "huella": "08170a070757",
+  "duracion": 552.446,
+  "frases": [
+    {
+      "n": 1,
+      "texto": "Una simple gomita puede concentrar todo el poder del cacao.",
+      "clave": "poder",
+      "inicio": 0,
+      "fin": 3.344,
+      "palabras": [
+        {
+          "texto": "Una",
+          "inicio": 0,
+          "fin": 0.209
+        },
+        {
+          "texto": "simple",
+          "inicio": 0.255,
+          "fin": 0.546
+        },
+        {
+          "texto": "gomita",
+          "inicio": 0.58,
+          "fin": 0.94
+        },
+        {
+          "texto": "puede",
+          "inicio": 0.987,
+          "fin": 1.207
+        },
+        {
+          "texto": "concentrar",
+          "inicio": 1.254,
+          "fin": 1.823
+        },
+        {
+          "texto": "todo",
+          "inicio": 1.95,
+          "fin": 2.229
+        },
+        {
+          "texto": "el",
+          "inicio": 2.252,
+          "fin": 2.299
+        },
+        {
+          "texto": "poder",
+          "inicio": 2.357,
+          "fin": 2.577
+        },
+        {
+          "texto": "del",
+          "inicio": 2.624,
+          "fin": 2.717
+        },
+        {
+          "texto": "cacao.",
+          "inicio": 2.763,
+          "fin": 3.344
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "texto": "Pero para lograrlo, hay que saber exactamente cómo hacerla.",
+      "clave": "cómo",
+      "inicio": 3.878,
+      "fin": 7.047,
+      "palabras": [
+        {
+          "texto": "Pero",
+          "inicio": 3.878,
+          "fin": 4.087
+        },
+        {
+          "texto": "para",
+          "inicio": 4.133,
+          "fin": 4.296
+        },
+        {
+          "texto": "lograrlo,",
+          "inicio": 4.342,
+          "fin": 5.004
+        },
+        {
+          "texto": "hay",
+          "inicio": 5.074,
+          "fin": 5.19
+        },
+        {
+          "texto": "que",
+          "inicio": 5.236,
+          "fin": 5.306
+        },
+        {
+          "texto": "saber",
+          "inicio": 5.352,
+          "fin": 5.584
+        },
+        {
+          "texto": "exactamente",
+          "inicio": 5.619,
+          "fin": 6.211
+        },
+        {
+          "texto": "cómo",
+          "inicio": 6.258,
+          "fin": 6.444
+        },
+        {
+          "texto": "hacerla.",
+          "inicio": 6.467,
+          "fin": 7.047
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "texto": "El cacao es uno de los alimentos más estudiados en la ciencia de la nutrición de los últimos veinte años.",
+      "clave": "estudiados",
+      "inicio": 7.779,
+      "fin": 13.386,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 7.779,
+          "fin": 7.918
+        },
+        {
+          "texto": "cacao",
+          "inicio": 7.976,
+          "fin": 8.266
+        },
+        {
+          "texto": "es",
+          "inicio": 8.29,
+          "fin": 8.348
+        },
+        {
+          "texto": "uno",
+          "inicio": 8.44,
+          "fin": 8.568
+        },
+        {
+          "texto": "de",
+          "inicio": 8.615,
+          "fin": 8.661
+        },
+        {
+          "texto": "los",
+          "inicio": 8.696,
+          "fin": 8.8
+        },
+        {
+          "texto": "alimentos",
+          "inicio": 8.858,
+          "fin": 9.311
+        },
+        {
+          "texto": "más",
+          "inicio": 9.369,
+          "fin": 9.543
+        },
+        {
+          "texto": "estudiados",
+          "inicio": 9.59,
+          "fin": 10.112
+        },
+        {
+          "texto": "en",
+          "inicio": 10.17,
+          "fin": 10.217
+        },
+        {
+          "texto": "la",
+          "inicio": 10.275,
+          "fin": 10.344
+        },
+        {
+          "texto": "ciencia",
+          "inicio": 10.379,
+          "fin": 10.739
+        },
+        {
+          "texto": "de",
+          "inicio": 10.774,
+          "fin": 10.82
+        },
+        {
+          "texto": "la",
+          "inicio": 10.867,
+          "fin": 10.925
+        },
+        {
+          "texto": "nutrición",
+          "inicio": 10.971,
+          "fin": 11.633
+        },
+        {
+          "texto": "de",
+          "inicio": 11.796,
+          "fin": 11.889
+        },
+        {
+          "texto": "los",
+          "inicio": 11.935,
+          "fin": 12.028
+        },
+        {
+          "texto": "últimos",
+          "inicio": 12.074,
+          "fin": 12.411
+        },
+        {
+          "texto": "veinte",
+          "inicio": 12.469,
+          "fin": 12.771
+        },
+        {
+          "texto": "años.",
+          "inicio": 12.817,
+          "fin": 13.386
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "texto": "En este video vas a aprender los pasos específicos para elaborar gomitas de cacao, qué dice la ciencia sobre sus propiedades, y los datos clave que marcan la diferencia entre una gomita funcional y una que solo sabe a chocolate.",
+      "clave": "diferencia",
+      "inicio": 14.118,
+      "fin": 28.468,
+      "palabras": [
+        {
+          "texto": "En",
+          "inicio": 14.118,
+          "fin": 14.257
+        },
+        {
+          "texto": "este",
+          "inicio": 14.315,
+          "fin": 14.489
+        },
+        {
+          "texto": "video",
+          "inicio": 14.547,
+          "fin": 14.896
+        },
+        {
+          "texto": "vas",
+          "inicio": 14.942,
+          "fin": 15.139
+        },
+        {
+          "texto": "a",
+          "inicio": 15.209,
+          "fin": 15.232
+        },
+        {
+          "texto": "aprender",
+          "inicio": 15.29,
+          "fin": 15.697
+        },
+        {
+          "texto": "los",
+          "inicio": 15.731,
+          "fin": 15.848
+        },
+        {
+          "texto": "pasos",
+          "inicio": 15.906,
+          "fin": 16.173
+        },
+        {
+          "texto": "específicos",
+          "inicio": 16.219,
+          "fin": 16.834
+        },
+        {
+          "texto": "para",
+          "inicio": 16.904,
+          "fin": 17.078
+        },
+        {
+          "texto": "elaborar",
+          "inicio": 17.101,
+          "fin": 17.543
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 17.601,
+          "fin": 18.053
+        },
+        {
+          "texto": "de",
+          "inicio": 18.1,
+          "fin": 18.158
+        },
+        {
+          "texto": "cacao,",
+          "inicio": 18.216,
+          "fin": 19.005
+        },
+        {
+          "texto": "qué",
+          "inicio": 19.54,
+          "fin": 19.656
+        },
+        {
+          "texto": "dice",
+          "inicio": 19.714,
+          "fin": 19.923
+        },
+        {
+          "texto": "la",
+          "inicio": 19.981,
+          "fin": 20.062
+        },
+        {
+          "texto": "ciencia",
+          "inicio": 20.108,
+          "fin": 20.503
+        },
+        {
+          "texto": "sobre",
+          "inicio": 20.55,
+          "fin": 20.782
+        },
+        {
+          "texto": "sus",
+          "inicio": 20.817,
+          "fin": 20.968
+        },
+        {
+          "texto": "propiedades,",
+          "inicio": 21.014,
+          "fin": 21.978
+        },
+        {
+          "texto": "y",
+          "inicio": 22.384,
+          "fin": 22.465
+        },
+        {
+          "texto": "los",
+          "inicio": 22.547,
+          "fin": 22.663
+        },
+        {
+          "texto": "datos",
+          "inicio": 22.686,
+          "fin": 22.906
+        },
+        {
+          "texto": "clave",
+          "inicio": 22.941,
+          "fin": 23.185
+        },
+        {
+          "texto": "que",
+          "inicio": 23.22,
+          "fin": 23.301
+        },
+        {
+          "texto": "marcan",
+          "inicio": 23.359,
+          "fin": 23.673
+        },
+        {
+          "texto": "la",
+          "inicio": 23.708,
+          "fin": 23.766
+        },
+        {
+          "texto": "diferencia",
+          "inicio": 23.8,
+          "fin": 24.311
+        },
+        {
+          "texto": "entre",
+          "inicio": 24.369,
+          "fin": 24.601
+        },
+        {
+          "texto": "una",
+          "inicio": 24.625,
+          "fin": 24.764
+        },
+        {
+          "texto": "gomita",
+          "inicio": 24.799,
+          "fin": 25.136
+        },
+        {
+          "texto": "funcional",
+          "inicio": 25.182,
+          "fin": 25.844
+        },
+        {
+          "texto": "y",
+          "inicio": 26.378,
+          "fin": 26.447
+        },
+        {
+          "texto": "una",
+          "inicio": 26.517,
+          "fin": 26.656
+        },
+        {
+          "texto": "que",
+          "inicio": 26.703,
+          "fin": 26.784
+        },
+        {
+          "texto": "solo",
+          "inicio": 26.842,
+          "fin": 27.086
+        },
+        {
+          "texto": "sabe",
+          "inicio": 27.144,
+          "fin": 27.504
+        },
+        {
+          "texto": "a",
+          "inicio": 27.585,
+          "fin": 27.632
+        },
+        {
+          "texto": "chocolate.",
+          "inicio": 27.701,
+          "fin": 28.468
+        }
+      ]
+    },
+    {
+      "n": 5,
+      "texto": "El Theobroma cacao, cuyo nombre en griego significa literalmente alimento de los dioses, es nativo de las selvas tropicales de América.",
+      "clave": "América",
+      "inicio": 28.804,
+      "fin": 37.558,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 28.804,
+          "fin": 29.06
+        },
+        {
+          "texto": "Theobroma",
+          "inicio": 29.245,
+          "fin": 29.756
+        },
+        {
+          "texto": "cacao,",
+          "inicio": 29.803,
+          "fin": 30.523
+        },
+        {
+          "texto": "cuyo",
+          "inicio": 30.859,
+          "fin": 31.115
+        },
+        {
+          "texto": "nombre",
+          "inicio": 31.173,
+          "fin": 31.451
+        },
+        {
+          "texto": "en",
+          "inicio": 31.475,
+          "fin": 31.533
+        },
+        {
+          "texto": "griego",
+          "inicio": 31.591,
+          "fin": 31.916
+        },
+        {
+          "texto": "significa",
+          "inicio": 31.962,
+          "fin": 32.369
+        },
+        {
+          "texto": "literalmente",
+          "inicio": 32.415,
+          "fin": 33.007
+        },
+        {
+          "texto": "alimento",
+          "inicio": 33.042,
+          "fin": 33.471
+        },
+        {
+          "texto": "de",
+          "inicio": 33.518,
+          "fin": 33.576
+        },
+        {
+          "texto": "los",
+          "inicio": 33.611,
+          "fin": 33.762
+        },
+        {
+          "texto": "dioses,",
+          "inicio": 33.797,
+          "fin": 34.435
+        },
+        {
+          "texto": "es",
+          "inicio": 34.841,
+          "fin": 35.004
+        },
+        {
+          "texto": "nativo",
+          "inicio": 35.074,
+          "fin": 35.538
+        },
+        {
+          "texto": "de",
+          "inicio": 35.596,
+          "fin": 35.654
+        },
+        {
+          "texto": "las",
+          "inicio": 35.701,
+          "fin": 35.828
+        },
+        {
+          "texto": "selvas",
+          "inicio": 35.852,
+          "fin": 36.177
+        },
+        {
+          "texto": "tropicales",
+          "inicio": 36.235,
+          "fin": 36.827
+        },
+        {
+          "texto": "de",
+          "inicio": 36.862,
+          "fin": 36.908
+        },
+        {
+          "texto": "América.",
+          "inicio": 36.943,
+          "fin": 37.558
+        }
+      ]
+    },
+    {
+      "n": 6,
+      "texto": "Dentro de cada mazorca hay entre 20 y 50 semillas rodeadas de una pulpa blanca y aromática.",
+      "clave": "semillas",
+      "inicio": 38.29,
+      "fin": 44.408,
+      "palabras": [
+        {
+          "texto": "Dentro",
+          "inicio": 38.29,
+          "fin": 38.638
+        },
+        {
+          "texto": "de",
+          "inicio": 38.673,
+          "fin": 38.731
+        },
+        {
+          "texto": "cada",
+          "inicio": 38.766,
+          "fin": 38.94
+        },
+        {
+          "texto": "mazorca",
+          "inicio": 38.986,
+          "fin": 39.555
+        },
+        {
+          "texto": "hay",
+          "inicio": 39.718,
+          "fin": 39.915
+        },
+        {
+          "texto": "entre",
+          "inicio": 39.95,
+          "fin": 40.182
+        },
+        {
+          "texto": "20",
+          "inicio": 40.217,
+          "fin": 40.449
+        },
+        {
+          "texto": "y",
+          "inicio": 40.519,
+          "fin": 40.542
+        },
+        {
+          "texto": "50",
+          "inicio": 40.67,
+          "fin": 41.169
+        },
+        {
+          "texto": "semillas",
+          "inicio": 41.25,
+          "fin": 41.773
+        },
+        {
+          "texto": "rodeadas",
+          "inicio": 41.9,
+          "fin": 42.434
+        },
+        {
+          "texto": "de",
+          "inicio": 42.458,
+          "fin": 42.504
+        },
+        {
+          "texto": "una",
+          "inicio": 42.55,
+          "fin": 42.701
+        },
+        {
+          "texto": "pulpa",
+          "inicio": 42.759,
+          "fin": 43.096
+        },
+        {
+          "texto": "blanca",
+          "inicio": 43.143,
+          "fin": 43.561
+        },
+        {
+          "texto": "y",
+          "inicio": 43.63,
+          "fin": 43.653
+        },
+        {
+          "texto": "aromática.",
+          "inicio": 43.688,
+          "fin": 44.408
+        }
+      ]
+    },
+    {
+      "n": 7,
+      "texto": "Esas semillas, tras fermentación, secado y tostado, dan origen al cacao que conocemos.",
+      "clave": "fermentación",
+      "inicio": 45.139,
+      "fin": 51.176,
+      "palabras": [
+        {
+          "texto": "Esas",
+          "inicio": 45.139,
+          "fin": 45.441
+        },
+        {
+          "texto": "semillas,",
+          "inicio": 45.464,
+          "fin": 46.207
+        },
+        {
+          "texto": "tras",
+          "inicio": 46.37,
+          "fin": 46.567
+        },
+        {
+          "texto": "fermentación,",
+          "inicio": 46.625,
+          "fin": 47.438
+        },
+        {
+          "texto": "secado",
+          "inicio": 47.473,
+          "fin": 47.937
+        },
+        {
+          "texto": "y",
+          "inicio": 47.995,
+          "fin": 48.03
+        },
+        {
+          "texto": "tostado,",
+          "inicio": 48.1,
+          "fin": 48.82
+        },
+        {
+          "texto": "dan",
+          "inicio": 49.156,
+          "fin": 49.307
+        },
+        {
+          "texto": "origen",
+          "inicio": 49.354,
+          "fin": 49.621
+        },
+        {
+          "texto": "al",
+          "inicio": 49.679,
+          "fin": 49.748
+        },
+        {
+          "texto": "cacao",
+          "inicio": 49.818,
+          "fin": 50.166
+        },
+        {
+          "texto": "que",
+          "inicio": 50.201,
+          "fin": 50.282
+        },
+        {
+          "texto": "conocemos.",
+          "inicio": 50.329,
+          "fin": 51.176
+        }
+      ]
+    },
+    {
+      "n": 8,
+      "texto": "El polvo de cacao que usaremos en las gomitas concentra precisamente los compuestos más activos del grano original.",
+      "clave": "concentra",
+      "inicio": 51.815,
+      "fin": 58.259,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 51.815,
+          "fin": 51.954
+        },
+        {
+          "texto": "polvo",
+          "inicio": 52.012,
+          "fin": 52.21
+        },
+        {
+          "texto": "de",
+          "inicio": 52.256,
+          "fin": 52.314
+        },
+        {
+          "texto": "cacao",
+          "inicio": 52.349,
+          "fin": 52.616
+        },
+        {
+          "texto": "que",
+          "inicio": 52.651,
+          "fin": 52.721
+        },
+        {
+          "texto": "usaremos",
+          "inicio": 52.744,
+          "fin": 53.127
+        },
+        {
+          "texto": "en",
+          "inicio": 53.185,
+          "fin": 53.231
+        },
+        {
+          "texto": "las",
+          "inicio": 53.255,
+          "fin": 53.359
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 53.406,
+          "fin": 53.777
+        },
+        {
+          "texto": "concentra",
+          "inicio": 53.847,
+          "fin": 54.334
+        },
+        {
+          "texto": "precisamente",
+          "inicio": 54.381,
+          "fin": 55.101
+        },
+        {
+          "texto": "los",
+          "inicio": 55.147,
+          "fin": 55.252
+        },
+        {
+          "texto": "compuestos",
+          "inicio": 55.31,
+          "fin": 55.937
+        },
+        {
+          "texto": "más",
+          "inicio": 56.471,
+          "fin": 56.738
+        },
+        {
+          "texto": "activos",
+          "inicio": 56.784,
+          "fin": 57.179
+        },
+        {
+          "texto": "del",
+          "inicio": 57.214,
+          "fin": 57.307
+        },
+        {
+          "texto": "grano",
+          "inicio": 57.353,
+          "fin": 57.608
+        },
+        {
+          "texto": "original.",
+          "inicio": 57.632,
+          "fin": 58.259
+        }
+      ]
+    },
+    {
+      "n": 9,
+      "texto": "El cacao es uno de los alimentos con mayor densidad de compuestos bioactivos por gramo.",
+      "clave": "densidad",
+      "inicio": 58.793,
+      "fin": 63.448,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 58.793,
+          "fin": 58.932
+        },
+        {
+          "texto": "cacao",
+          "inicio": 58.978,
+          "fin": 59.269
+        },
+        {
+          "texto": "es",
+          "inicio": 59.315,
+          "fin": 59.373
+        },
+        {
+          "texto": "uno",
+          "inicio": 59.466,
+          "fin": 59.605
+        },
+        {
+          "texto": "de",
+          "inicio": 59.652,
+          "fin": 59.698
+        },
+        {
+          "texto": "los",
+          "inicio": 59.733,
+          "fin": 59.849
+        },
+        {
+          "texto": "alimentos",
+          "inicio": 59.907,
+          "fin": 60.372
+        },
+        {
+          "texto": "con",
+          "inicio": 60.43,
+          "fin": 60.581
+        },
+        {
+          "texto": "mayor",
+          "inicio": 60.65,
+          "fin": 60.917
+        },
+        {
+          "texto": "densidad",
+          "inicio": 60.975,
+          "fin": 61.37
+        },
+        {
+          "texto": "de",
+          "inicio": 61.393,
+          "fin": 61.451
+        },
+        {
+          "texto": "compuestos",
+          "inicio": 61.498,
+          "fin": 61.974
+        },
+        {
+          "texto": "bioactivos",
+          "inicio": 62.032,
+          "fin": 62.659
+        },
+        {
+          "texto": "por",
+          "inicio": 62.74,
+          "fin": 62.903
+        },
+        {
+          "texto": "gramo.",
+          "inicio": 62.972,
+          "fin": 63.448
+        }
+      ]
+    },
+    {
+      "n": 10,
+      "texto": "Sus flavonoides principales, las epicatequinas y las procianidinas, son los responsables de la mayoría de sus efectos sobre la salud.",
+      "clave": "epicatequinas",
+      "inicio": 64.447,
+      "fin": 73.735,
+      "palabras": [
+        {
+          "texto": "Sus",
+          "inicio": 64.447,
+          "fin": 64.679
+        },
+        {
+          "texto": "flavonoides",
+          "inicio": 64.725,
+          "fin": 65.387
+        },
+        {
+          "texto": "principales,",
+          "inicio": 65.445,
+          "fin": 66.409
+        },
+        {
+          "texto": "las",
+          "inicio": 66.815,
+          "fin": 67.001
+        },
+        {
+          "texto": "epicatequinas",
+          "inicio": 67.059,
+          "fin": 67.941
+        },
+        {
+          "texto": "y",
+          "inicio": 68.127,
+          "fin": 68.208
+        },
+        {
+          "texto": "las",
+          "inicio": 68.29,
+          "fin": 68.417
+        },
+        {
+          "texto": "procianidinas,",
+          "inicio": 68.475,
+          "fin": 69.567
+        },
+        {
+          "texto": "son",
+          "inicio": 69.973,
+          "fin": 70.205
+        },
+        {
+          "texto": "los",
+          "inicio": 70.229,
+          "fin": 70.31
+        },
+        {
+          "texto": "responsables",
+          "inicio": 70.356,
+          "fin": 70.972
+        },
+        {
+          "texto": "de",
+          "inicio": 70.995,
+          "fin": 71.041
+        },
+        {
+          "texto": "la",
+          "inicio": 71.088,
+          "fin": 71.157
+        },
+        {
+          "texto": "mayoría",
+          "inicio": 71.204,
+          "fin": 71.599
+        },
+        {
+          "texto": "de",
+          "inicio": 71.645,
+          "fin": 71.715
+        },
+        {
+          "texto": "sus",
+          "inicio": 71.761,
+          "fin": 71.924
+        },
+        {
+          "texto": "efectos",
+          "inicio": 71.97,
+          "fin": 72.539
+        },
+        {
+          "texto": "sobre",
+          "inicio": 72.725,
+          "fin": 73.061
+        },
+        {
+          "texto": "la",
+          "inicio": 73.108,
+          "fin": 73.178
+        },
+        {
+          "texto": "salud.",
+          "inicio": 73.224,
+          "fin": 73.735
+        }
+      ]
+    },
+    {
+      "n": 11,
+      "texto": "Estudios in vitro han demostrado que la capacidad antioxidante del cacao supera significativamente a la del arándano, la granada y el arándano rojo.",
+      "clave": "antioxidante",
+      "inicio": 74.594,
+      "fin": 84.95,
+      "palabras": [
+        {
+          "texto": "Estudios",
+          "inicio": 74.594,
+          "fin": 75.024
+        },
+        {
+          "texto": "in",
+          "inicio": 75.105,
+          "fin": 75.163
+        },
+        {
+          "texto": "vitro",
+          "inicio": 75.221,
+          "fin": 75.604
+        },
+        {
+          "texto": "han",
+          "inicio": 76.068,
+          "fin": 76.231
+        },
+        {
+          "texto": "demostrado",
+          "inicio": 76.277,
+          "fin": 76.788
+        },
+        {
+          "texto": "que",
+          "inicio": 76.835,
+          "fin": 76.904
+        },
+        {
+          "texto": "la",
+          "inicio": 76.951,
+          "fin": 77.02
+        },
+        {
+          "texto": "capacidad",
+          "inicio": 77.067,
+          "fin": 77.659
+        },
+        {
+          "texto": "antioxidante",
+          "inicio": 77.729,
+          "fin": 78.657
+        },
+        {
+          "texto": "del",
+          "inicio": 78.692,
+          "fin": 78.808
+        },
+        {
+          "texto": "cacao",
+          "inicio": 78.878,
+          "fin": 79.342
+        },
+        {
+          "texto": "supera",
+          "inicio": 79.598,
+          "fin": 79.992
+        },
+        {
+          "texto": "significativamente",
+          "inicio": 80.051,
+          "fin": 81.153
+        },
+        {
+          "texto": "a",
+          "inicio": 81.246,
+          "fin": 81.304
+        },
+        {
+          "texto": "la",
+          "inicio": 81.374,
+          "fin": 81.444
+        },
+        {
+          "texto": "del",
+          "inicio": 81.502,
+          "fin": 81.629
+        },
+        {
+          "texto": "arándano,",
+          "inicio": 81.699,
+          "fin": 82.384
+        },
+        {
+          "texto": "la",
+          "inicio": 82.849,
+          "fin": 82.941
+        },
+        {
+          "texto": "granada",
+          "inicio": 82.999,
+          "fin": 83.568
+        },
+        {
+          "texto": "y",
+          "inicio": 83.754,
+          "fin": 83.835
+        },
+        {
+          "texto": "el",
+          "inicio": 83.893,
+          "fin": 83.963
+        },
+        {
+          "texto": "arándano",
+          "inicio": 84.01,
+          "fin": 84.381
+        },
+        {
+          "texto": "rojo.",
+          "inicio": 84.439,
+          "fin": 84.95
+        }
+      ]
+    },
+    {
+      "n": 12,
+      "texto": "Pero ojo: in vitro significa en laboratorio, no directamente en el cuerpo humano. La ciencia del cacao tiene matices importantes.",
+      "clave": "matices",
+      "inicio": 85.287,
+      "fin": 94.227,
+      "palabras": [
+        {
+          "texto": "Pero",
+          "inicio": 85.287,
+          "fin": 85.623
+        },
+        {
+          "texto": "ojo:",
+          "inicio": 85.716,
+          "fin": 86.215
+        },
+        {
+          "texto": "in",
+          "inicio": 86.401,
+          "fin": 86.575
+        },
+        {
+          "texto": "vitro",
+          "inicio": 86.622,
+          "fin": 86.935
+        },
+        {
+          "texto": "significa",
+          "inicio": 86.982,
+          "fin": 87.493
+        },
+        {
+          "texto": "en",
+          "inicio": 87.562,
+          "fin": 87.632
+        },
+        {
+          "texto": "laboratorio,",
+          "inicio": 87.69,
+          "fin": 88.572
+        },
+        {
+          "texto": "no",
+          "inicio": 88.909,
+          "fin": 89.037
+        },
+        {
+          "texto": "directamente",
+          "inicio": 89.083,
+          "fin": 89.617
+        },
+        {
+          "texto": "en",
+          "inicio": 89.64,
+          "fin": 89.687
+        },
+        {
+          "texto": "el",
+          "inicio": 89.733,
+          "fin": 89.78
+        },
+        {
+          "texto": "cuerpo",
+          "inicio": 89.826,
+          "fin": 90.105
+        },
+        {
+          "texto": "humano.",
+          "inicio": 90.128,
+          "fin": 90.697
+        },
+        {
+          "texto": "La",
+          "inicio": 91.335,
+          "fin": 91.463
+        },
+        {
+          "texto": "ciencia",
+          "inicio": 91.498,
+          "fin": 91.811
+        },
+        {
+          "texto": "del",
+          "inicio": 91.846,
+          "fin": 91.963
+        },
+        {
+          "texto": "cacao",
+          "inicio": 92.021,
+          "fin": 92.416
+        },
+        {
+          "texto": "tiene",
+          "inicio": 92.462,
+          "fin": 92.706
+        },
+        {
+          "texto": "matices",
+          "inicio": 92.752,
+          "fin": 93.193
+        },
+        {
+          "texto": "importantes.",
+          "inicio": 93.263,
+          "fin": 94.227
+        }
+      ]
+    },
+    {
+      "n": 13,
+      "texto": "Además de los flavonoides, el cacao aporta magnesio en concentraciones de 2 a 4 miligramos por gramo de polvo.",
+      "clave": "magnesio",
+      "inicio": 94.691,
+      "fin": 102.226,
+      "palabras": [
+        {
+          "texto": "Además",
+          "inicio": 94.691,
+          "fin": 95.051
+        },
+        {
+          "texto": "de",
+          "inicio": 95.074,
+          "fin": 95.121
+        },
+        {
+          "texto": "los",
+          "inicio": 95.156,
+          "fin": 95.272
+        },
+        {
+          "texto": "flavonoides,",
+          "inicio": 95.318,
+          "fin": 96.224
+        },
+        {
+          "texto": "el",
+          "inicio": 96.56,
+          "fin": 96.723
+        },
+        {
+          "texto": "cacao",
+          "inicio": 96.793,
+          "fin": 97.199
+        },
+        {
+          "texto": "aporta",
+          "inicio": 97.292,
+          "fin": 97.745
+        },
+        {
+          "texto": "magnesio",
+          "inicio": 97.803,
+          "fin": 98.337
+        },
+        {
+          "texto": "en",
+          "inicio": 98.372,
+          "fin": 98.418
+        },
+        {
+          "texto": "concentraciones",
+          "inicio": 98.464,
+          "fin": 99.184
+        },
+        {
+          "texto": "de",
+          "inicio": 99.231,
+          "fin": 99.312
+        },
+        {
+          "texto": "2",
+          "inicio": 99.44,
+          "fin": 99.625
+        },
+        {
+          "texto": "a",
+          "inicio": 99.811,
+          "fin": 99.892
+        },
+        {
+          "texto": "4",
+          "inicio": 100.055,
+          "fin": 100.276
+        },
+        {
+          "texto": "miligramos",
+          "inicio": 100.403,
+          "fin": 100.961
+        },
+        {
+          "texto": "por",
+          "inicio": 101.03,
+          "fin": 101.181
+        },
+        {
+          "texto": "gramo",
+          "inicio": 101.251,
+          "fin": 101.529
+        },
+        {
+          "texto": "de",
+          "inicio": 101.576,
+          "fin": 101.646
+        },
+        {
+          "texto": "polvo.",
+          "inicio": 101.704,
+          "fin": 102.226
+        }
+      ]
+    },
+    {
+      "n": 14,
+      "texto": "Solo dos cucharadas de cacao puro aportan más magnesio que un plátano grande.",
+      "clave": "cucharadas",
+      "inicio": 102.957,
+      "fin": 107.509,
+      "palabras": [
+        {
+          "texto": "Solo",
+          "inicio": 102.957,
+          "fin": 103.201
+        },
+        {
+          "texto": "dos",
+          "inicio": 103.248,
+          "fin": 103.352
+        },
+        {
+          "texto": "cucharadas",
+          "inicio": 103.399,
+          "fin": 103.875
+        },
+        {
+          "texto": "de",
+          "inicio": 103.909,
+          "fin": 103.956
+        },
+        {
+          "texto": "cacao",
+          "inicio": 104.002,
+          "fin": 104.397
+        },
+        {
+          "texto": "puro",
+          "inicio": 104.444,
+          "fin": 104.85
+        },
+        {
+          "texto": "aportan",
+          "inicio": 105.036,
+          "fin": 105.512
+        },
+        {
+          "texto": "más",
+          "inicio": 105.581,
+          "fin": 105.755
+        },
+        {
+          "texto": "magnesio",
+          "inicio": 105.814,
+          "fin": 106.255
+        },
+        {
+          "texto": "que",
+          "inicio": 106.301,
+          "fin": 106.382
+        },
+        {
+          "texto": "un",
+          "inicio": 106.44,
+          "fin": 106.499
+        },
+        {
+          "texto": "plátano",
+          "inicio": 106.545,
+          "fin": 106.963
+        },
+        {
+          "texto": "grande.",
+          "inicio": 107.009,
+          "fin": 107.509
+        }
+      ]
+    },
+    {
+      "n": 15,
+      "texto": "El magnesio es cofactor de más de trescientas reacciones enzimáticas en el organismo, incluyendo la producción de energía, la transmisión nerviosa y la contracción muscular.",
+      "clave": "trescientas",
+      "inicio": 108.368,
+      "fin": 118.828,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 108.368,
+          "fin": 108.541
+        },
+        {
+          "texto": "magnesio",
+          "inicio": 108.599,
+          "fin": 109.099
+        },
+        {
+          "texto": "es",
+          "inicio": 109.145,
+          "fin": 109.226
+        },
+        {
+          "texto": "cofactor",
+          "inicio": 109.308,
+          "fin": 109.842
+        },
+        {
+          "texto": "de",
+          "inicio": 109.9,
+          "fin": 109.958
+        },
+        {
+          "texto": "más",
+          "inicio": 110.016,
+          "fin": 110.202
+        },
+        {
+          "texto": "de",
+          "inicio": 110.225,
+          "fin": 110.283
+        },
+        {
+          "texto": "trescientas",
+          "inicio": 110.353,
+          "fin": 111.014
+        },
+        {
+          "texto": "reacciones",
+          "inicio": 111.142,
+          "fin": 111.641
+        },
+        {
+          "texto": "enzimáticas",
+          "inicio": 111.699,
+          "fin": 112.361
+        },
+        {
+          "texto": "en",
+          "inicio": 112.419,
+          "fin": 112.477
+        },
+        {
+          "texto": "el",
+          "inicio": 112.535,
+          "fin": 112.593
+        },
+        {
+          "texto": "organismo,",
+          "inicio": 112.663,
+          "fin": 113.476
+        },
+        {
+          "texto": "incluyendo",
+          "inicio": 113.94,
+          "fin": 114.428
+        },
+        {
+          "texto": "la",
+          "inicio": 114.474,
+          "fin": 114.532
+        },
+        {
+          "texto": "producción",
+          "inicio": 114.567,
+          "fin": 114.997
+        },
+        {
+          "texto": "de",
+          "inicio": 115.02,
+          "fin": 115.066
+        },
+        {
+          "texto": "energía,",
+          "inicio": 115.089,
+          "fin": 115.786
+        },
+        {
+          "texto": "la",
+          "inicio": 115.949,
+          "fin": 116.03
+        },
+        {
+          "texto": "transmisión",
+          "inicio": 116.076,
+          "fin": 116.576
+        },
+        {
+          "texto": "nerviosa",
+          "inicio": 116.599,
+          "fin": 117.156
+        },
+        {
+          "texto": "y",
+          "inicio": 117.342,
+          "fin": 117.423
+        },
+        {
+          "texto": "la",
+          "inicio": 117.504,
+          "fin": 117.562
+        },
+        {
+          "texto": "contracción",
+          "inicio": 117.62,
+          "fin": 118.131
+        },
+        {
+          "texto": "muscular.",
+          "inicio": 118.166,
+          "fin": 118.828
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "texto": "El cacao también aporta hierro, zinc, cobre y fósforo, minerales críticos para la función celular y el sistema inmunológico.",
+      "clave": "hierro",
+      "inicio": 119.466,
+      "fin": 127.907,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 119.466,
+          "fin": 119.606
+        },
+        {
+          "texto": "cacao",
+          "inicio": 119.652,
+          "fin": 119.919
+        },
+        {
+          "texto": "también",
+          "inicio": 119.966,
+          "fin": 120.221
+        },
+        {
+          "texto": "aporta",
+          "inicio": 120.279,
+          "fin": 120.674
+        },
+        {
+          "texto": "hierro,",
+          "inicio": 120.744,
+          "fin": 121.312
+        },
+        {
+          "texto": "zinc,",
+          "inicio": 121.498,
+          "fin": 122.113
+        },
+        {
+          "texto": "cobre",
+          "inicio": 122.299,
+          "fin": 122.74
+        },
+        {
+          "texto": "y",
+          "inicio": 122.961,
+          "fin": 123.054
+        },
+        {
+          "texto": "fósforo,",
+          "inicio": 123.147,
+          "fin": 123.913
+        },
+        {
+          "texto": "minerales",
+          "inicio": 124.133,
+          "fin": 124.621
+        },
+        {
+          "texto": "críticos",
+          "inicio": 124.667,
+          "fin": 125.109
+        },
+        {
+          "texto": "para",
+          "inicio": 125.167,
+          "fin": 125.306
+        },
+        {
+          "texto": "la",
+          "inicio": 125.341,
+          "fin": 125.399
+        },
+        {
+          "texto": "función",
+          "inicio": 125.445,
+          "fin": 125.782
+        },
+        {
+          "texto": "celular",
+          "inicio": 125.817,
+          "fin": 126.293
+        },
+        {
+          "texto": "y",
+          "inicio": 126.479,
+          "fin": 126.571
+        },
+        {
+          "texto": "el",
+          "inicio": 126.618,
+          "fin": 126.664
+        },
+        {
+          "texto": "sistema",
+          "inicio": 126.711,
+          "fin": 127.013
+        },
+        {
+          "texto": "inmunológico.",
+          "inicio": 127.036,
+          "fin": 127.907
+        }
+      ]
+    },
+    {
+      "n": 17,
+      "texto": "Y luego está la teobromina, el alcaloide característico del cacao.",
+      "clave": "teobromina",
+      "inicio": 128.766,
+      "fin": 133.503,
+      "palabras": [
+        {
+          "texto": "Y",
+          "inicio": 128.766,
+          "fin": 128.847
+        },
+        {
+          "texto": "luego",
+          "inicio": 128.975,
+          "fin": 129.16
+        },
+        {
+          "texto": "está",
+          "inicio": 129.184,
+          "fin": 129.346
+        },
+        {
+          "texto": "la",
+          "inicio": 129.404,
+          "fin": 129.474
+        },
+        {
+          "texto": "teobromina,",
+          "inicio": 129.532,
+          "fin": 130.403
+        },
+        {
+          "texto": "el",
+          "inicio": 131.041,
+          "fin": 131.192
+        },
+        {
+          "texto": "alcaloide",
+          "inicio": 131.262,
+          "fin": 131.877
+        },
+        {
+          "texto": "característico",
+          "inicio": 131.924,
+          "fin": 132.62
+        },
+        {
+          "texto": "del",
+          "inicio": 132.667,
+          "fin": 132.771
+        },
+        {
+          "texto": "cacao.",
+          "inicio": 132.829,
+          "fin": 133.503
+        }
+      ]
+    },
+    {
+      "n": 18,
+      "texto": "A diferencia de la cafeína, que tiene una vida media de tres a cinco horas, la teobromina permanece activa en el organismo entre seis y diez horas.",
+      "clave": "vida media",
+      "inicio": 134.362,
+      "fin": 143.464,
+      "palabras": [
+        {
+          "texto": "A",
+          "inicio": 134.362,
+          "fin": 134.431
+        },
+        {
+          "texto": "diferencia",
+          "inicio": 134.501,
+          "fin": 134.919
+        },
+        {
+          "texto": "de",
+          "inicio": 134.942,
+          "fin": 135
+        },
+        {
+          "texto": "la",
+          "inicio": 135.035,
+          "fin": 135.105
+        },
+        {
+          "texto": "cafeína,",
+          "inicio": 135.151,
+          "fin": 135.825
+        },
+        {
+          "texto": "que",
+          "inicio": 135.952,
+          "fin": 136.045
+        },
+        {
+          "texto": "tiene",
+          "inicio": 136.092,
+          "fin": 136.231
+        },
+        {
+          "texto": "una",
+          "inicio": 136.266,
+          "fin": 136.393
+        },
+        {
+          "texto": "vida",
+          "inicio": 136.44,
+          "fin": 136.614
+        },
+        {
+          "texto": "media",
+          "inicio": 136.672,
+          "fin": 136.974
+        },
+        {
+          "texto": "de",
+          "inicio": 137.02,
+          "fin": 137.09
+        },
+        {
+          "texto": "tres",
+          "inicio": 137.16,
+          "fin": 137.45
+        },
+        {
+          "texto": "a",
+          "inicio": 137.531,
+          "fin": 137.554
+        },
+        {
+          "texto": "cinco",
+          "inicio": 137.589,
+          "fin": 137.949
+        },
+        {
+          "texto": "horas,",
+          "inicio": 137.972,
+          "fin": 138.518
+        },
+        {
+          "texto": "la",
+          "inicio": 138.983,
+          "fin": 139.064
+        },
+        {
+          "texto": "teobromina",
+          "inicio": 139.122,
+          "fin": 139.655
+        },
+        {
+          "texto": "permanece",
+          "inicio": 139.702,
+          "fin": 140.236
+        },
+        {
+          "texto": "activa",
+          "inicio": 140.271,
+          "fin": 140.758
+        },
+        {
+          "texto": "en",
+          "inicio": 140.886,
+          "fin": 141.049
+        },
+        {
+          "texto": "el",
+          "inicio": 141.095,
+          "fin": 141.153
+        },
+        {
+          "texto": "organismo",
+          "inicio": 141.211,
+          "fin": 141.687
+        },
+        {
+          "texto": "entre",
+          "inicio": 141.722,
+          "fin": 141.977
+        },
+        {
+          "texto": "seis",
+          "inicio": 142.035,
+          "fin": 142.349
+        },
+        {
+          "texto": "y",
+          "inicio": 142.488,
+          "fin": 142.581
+        },
+        {
+          "texto": "diez",
+          "inicio": 142.662,
+          "fin": 142.883
+        },
+        {
+          "texto": "horas.",
+          "inicio": 142.929,
+          "fin": 143.464
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "texto": "Esto explica por qué el cacao produce una energía más sostenida, sin los picos ni las caídas abruptas del café.",
+      "clave": "sostenida",
+      "inicio": 143.998,
+      "fin": 150.72,
+      "palabras": [
+        {
+          "texto": "Esto",
+          "inicio": 143.998,
+          "fin": 144.265
+        },
+        {
+          "texto": "explica",
+          "inicio": 144.299,
+          "fin": 144.741
+        },
+        {
+          "texto": "por",
+          "inicio": 144.799,
+          "fin": 144.95
+        },
+        {
+          "texto": "qué",
+          "inicio": 145.019,
+          "fin": 145.135
+        },
+        {
+          "texto": "el",
+          "inicio": 145.17,
+          "fin": 145.24
+        },
+        {
+          "texto": "cacao",
+          "inicio": 145.309,
+          "fin": 145.716
+        },
+        {
+          "texto": "produce",
+          "inicio": 145.762,
+          "fin": 146.134
+        },
+        {
+          "texto": "una",
+          "inicio": 146.169,
+          "fin": 146.285
+        },
+        {
+          "texto": "energía",
+          "inicio": 146.308,
+          "fin": 146.633
+        },
+        {
+          "texto": "más",
+          "inicio": 146.691,
+          "fin": 146.877
+        },
+        {
+          "texto": "sostenida,",
+          "inicio": 146.9,
+          "fin": 147.782
+        },
+        {
+          "texto": "sin",
+          "inicio": 148.119,
+          "fin": 148.316
+        },
+        {
+          "texto": "los",
+          "inicio": 148.351,
+          "fin": 148.467
+        },
+        {
+          "texto": "picos",
+          "inicio": 148.537,
+          "fin": 148.816
+        },
+        {
+          "texto": "ni",
+          "inicio": 148.874,
+          "fin": 148.943
+        },
+        {
+          "texto": "las",
+          "inicio": 148.99,
+          "fin": 149.106
+        },
+        {
+          "texto": "caídas",
+          "inicio": 149.164,
+          "fin": 149.547
+        },
+        {
+          "texto": "abruptas",
+          "inicio": 149.617,
+          "fin": 150.046
+        },
+        {
+          "texto": "del",
+          "inicio": 150.07,
+          "fin": 150.162
+        },
+        {
+          "texto": "café.",
+          "inicio": 150.221,
+          "fin": 150.72
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "texto": "El estudio científico más grande sobre flavanoles de cacao y salud cardiovascular en seres humanos fue el estudio COSMOS.",
+      "clave": "COSMOS",
+      "inicio": 151.254,
+      "fin": 158.58,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 151.254,
+          "fin": 151.393
+        },
+        {
+          "texto": "estudio",
+          "inicio": 151.44,
+          "fin": 151.73
+        },
+        {
+          "texto": "científico",
+          "inicio": 151.753,
+          "fin": 152.241
+        },
+        {
+          "texto": "más",
+          "inicio": 152.299,
+          "fin": 152.45
+        },
+        {
+          "texto": "grande",
+          "inicio": 152.496,
+          "fin": 152.775
+        },
+        {
+          "texto": "sobre",
+          "inicio": 152.81,
+          "fin": 153.077
+        },
+        {
+          "texto": "flavanoles",
+          "inicio": 153.123,
+          "fin": 153.785
+        },
+        {
+          "texto": "de",
+          "inicio": 153.808,
+          "fin": 153.854
+        },
+        {
+          "texto": "cacao",
+          "inicio": 153.901,
+          "fin": 154.33
+        },
+        {
+          "texto": "y",
+          "inicio": 154.621,
+          "fin": 154.713
+        },
+        {
+          "texto": "salud",
+          "inicio": 154.783,
+          "fin": 155.05
+        },
+        {
+          "texto": "cardiovascular",
+          "inicio": 155.085,
+          "fin": 155.77
+        },
+        {
+          "texto": "en",
+          "inicio": 155.828,
+          "fin": 155.874
+        },
+        {
+          "texto": "seres",
+          "inicio": 155.921,
+          "fin": 156.165
+        },
+        {
+          "texto": "humanos",
+          "inicio": 156.188,
+          "fin": 156.652
+        },
+        {
+          "texto": "fue",
+          "inicio": 157.059,
+          "fin": 157.256
+        },
+        {
+          "texto": "el",
+          "inicio": 157.279,
+          "fin": 157.36
+        },
+        {
+          "texto": "estudio",
+          "inicio": 157.43,
+          "fin": 157.79
+        },
+        {
+          "texto": "COSMOS.",
+          "inicio": 157.86,
+          "fin": 158.58
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "texto": "Fue realizado en Estados Unidos con más de veintiún mil participantes durante una mediana de tres años y medio.",
+      "clave": "veintiún mil",
+      "inicio": 159.218,
+      "fin": 166.196,
+      "palabras": [
+        {
+          "texto": "Fue",
+          "inicio": 159.218,
+          "fin": 159.404
+        },
+        {
+          "texto": "realizado",
+          "inicio": 159.462,
+          "fin": 159.926
+        },
+        {
+          "texto": "en",
+          "inicio": 159.949,
+          "fin": 159.996
+        },
+        {
+          "texto": "Estados",
+          "inicio": 160.042,
+          "fin": 160.344
+        },
+        {
+          "texto": "Unidos",
+          "inicio": 160.414,
+          "fin": 160.704
+        },
+        {
+          "texto": "con",
+          "inicio": 160.774,
+          "fin": 160.913
+        },
+        {
+          "texto": "más",
+          "inicio": 160.983,
+          "fin": 161.215
+        },
+        {
+          "texto": "de",
+          "inicio": 161.238,
+          "fin": 161.308
+        },
+        {
+          "texto": "veintiún",
+          "inicio": 161.366,
+          "fin": 161.912
+        },
+        {
+          "texto": "mil",
+          "inicio": 161.97,
+          "fin": 162.155
+        },
+        {
+          "texto": "participantes",
+          "inicio": 162.225,
+          "fin": 163.142
+        },
+        {
+          "texto": "durante",
+          "inicio": 163.781,
+          "fin": 164.176
+        },
+        {
+          "texto": "una",
+          "inicio": 164.222,
+          "fin": 164.35
+        },
+        {
+          "texto": "mediana",
+          "inicio": 164.408,
+          "fin": 164.837
+        },
+        {
+          "texto": "de",
+          "inicio": 164.895,
+          "fin": 164.965
+        },
+        {
+          "texto": "tres",
+          "inicio": 165.035,
+          "fin": 165.278
+        },
+        {
+          "texto": "años",
+          "inicio": 165.313,
+          "fin": 165.627
+        },
+        {
+          "texto": "y",
+          "inicio": 165.673,
+          "fin": 165.708
+        },
+        {
+          "texto": "medio.",
+          "inicio": 165.766,
+          "fin": 166.196
+        }
+      ]
+    },
+    {
+      "n": 22,
+      "texto": "El resultado principal no mostró una reducción estadísticamente significativa en el total de eventos cardiovasculares.",
+      "clave": "resultado",
+      "inicio": 166.927,
+      "fin": 173.545,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 166.927,
+          "fin": 167.055
+        },
+        {
+          "texto": "resultado",
+          "inicio": 167.101,
+          "fin": 167.484
+        },
+        {
+          "texto": "principal",
+          "inicio": 167.531,
+          "fin": 167.96
+        },
+        {
+          "texto": "no",
+          "inicio": 168.018,
+          "fin": 168.088
+        },
+        {
+          "texto": "mostró",
+          "inicio": 168.135,
+          "fin": 168.448
+        },
+        {
+          "texto": "una",
+          "inicio": 168.494,
+          "fin": 168.645
+        },
+        {
+          "texto": "reducción",
+          "inicio": 168.715,
+          "fin": 169.145
+        },
+        {
+          "texto": "estadísticamente",
+          "inicio": 169.203,
+          "fin": 170.178
+        },
+        {
+          "texto": "significativa",
+          "inicio": 170.225,
+          "fin": 171.014
+        },
+        {
+          "texto": "en",
+          "inicio": 171.177,
+          "fin": 171.339
+        },
+        {
+          "texto": "el",
+          "inicio": 171.397,
+          "fin": 171.455
+        },
+        {
+          "texto": "total",
+          "inicio": 171.502,
+          "fin": 171.792
+        },
+        {
+          "texto": "de",
+          "inicio": 171.85,
+          "fin": 171.896
+        },
+        {
+          "texto": "eventos",
+          "inicio": 171.92,
+          "fin": 172.314
+        },
+        {
+          "texto": "cardiovasculares.",
+          "inicio": 172.384,
+          "fin": 173.545
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "texto": "Sin embargo, uno de sus objetivos secundarios mostró una reducción del 27 por ciento en la mortalidad cardiovascular en el grupo que consumió suplementos de flavanoles de cacao.",
+      "clave": "27 por ciento",
+      "inicio": 174.276,
+      "fin": 186.003,
+      "palabras": [
+        {
+          "texto": "Sin",
+          "inicio": 174.276,
+          "fin": 174.462
+        },
+        {
+          "texto": "embargo,",
+          "inicio": 174.509,
+          "fin": 175.356
+        },
+        {
+          "texto": "uno",
+          "inicio": 175.612,
+          "fin": 175.786
+        },
+        {
+          "texto": "de",
+          "inicio": 175.832,
+          "fin": 175.89
+        },
+        {
+          "texto": "sus",
+          "inicio": 175.925,
+          "fin": 176.064
+        },
+        {
+          "texto": "objetivos",
+          "inicio": 176.134,
+          "fin": 176.575
+        },
+        {
+          "texto": "secundarios",
+          "inicio": 176.598,
+          "fin": 177.353
+        },
+        {
+          "texto": "mostró",
+          "inicio": 177.481,
+          "fin": 177.852
+        },
+        {
+          "texto": "una",
+          "inicio": 177.887,
+          "fin": 178.026
+        },
+        {
+          "texto": "reducción",
+          "inicio": 178.096,
+          "fin": 178.526
+        },
+        {
+          "texto": "del",
+          "inicio": 178.561,
+          "fin": 178.677
+        },
+        {
+          "texto": "27",
+          "inicio": 178.758,
+          "fin": 179.35
+        },
+        {
+          "texto": "por",
+          "inicio": 179.478,
+          "fin": 179.629
+        },
+        {
+          "texto": "ciento",
+          "inicio": 179.687,
+          "fin": 180.139
+        },
+        {
+          "texto": "en",
+          "inicio": 180.674,
+          "fin": 180.848
+        },
+        {
+          "texto": "la",
+          "inicio": 180.906,
+          "fin": 180.964
+        },
+        {
+          "texto": "mortalidad",
+          "inicio": 181.022,
+          "fin": 181.556
+        },
+        {
+          "texto": "cardiovascular",
+          "inicio": 181.614,
+          "fin": 182.403
+        },
+        {
+          "texto": "en",
+          "inicio": 182.543,
+          "fin": 182.694
+        },
+        {
+          "texto": "el",
+          "inicio": 182.752,
+          "fin": 182.81
+        },
+        {
+          "texto": "grupo",
+          "inicio": 182.868,
+          "fin": 183.112
+        },
+        {
+          "texto": "que",
+          "inicio": 183.158,
+          "fin": 183.228
+        },
+        {
+          "texto": "consumió",
+          "inicio": 183.286,
+          "fin": 183.75
+        },
+        {
+          "texto": "suplementos",
+          "inicio": 183.797,
+          "fin": 184.412
+        },
+        {
+          "texto": "de",
+          "inicio": 184.447,
+          "fin": 184.493
+        },
+        {
+          "texto": "flavanoles",
+          "inicio": 184.551,
+          "fin": 185.248
+        },
+        {
+          "texto": "de",
+          "inicio": 185.283,
+          "fin": 185.341
+        },
+        {
+          "texto": "cacao.",
+          "inicio": 185.387,
+          "fin": 186.003
+        }
+      ]
+    },
+    {
+      "n": 24,
+      "texto": "El hazard ratio fue de 0.73 con un intervalo de confianza del 95 por ciento entre 0.54 y 0.98, publicado en el American Journal of Clinical Nutrition en 2022.",
+      "clave": "0.73",
+      "inicio": 187.001,
+      "fin": 201.038,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 187.001,
+          "fin": 187.199
+        },
+        {
+          "texto": "hazard",
+          "inicio": 187.268,
+          "fin": 187.733
+        },
+        {
+          "texto": "ratio",
+          "inicio": 187.918,
+          "fin": 188.429
+        },
+        {
+          "texto": "fue",
+          "inicio": 188.627,
+          "fin": 188.801
+        },
+        {
+          "texto": "de",
+          "inicio": 188.824,
+          "fin": 188.894
+        },
+        {
+          "texto": "0.73",
+          "inicio": 189.021,
+          "fin": 190.24
+        },
+        {
+          "texto": "con",
+          "inicio": 190.31,
+          "fin": 190.415
+        },
+        {
+          "texto": "un",
+          "inicio": 190.449,
+          "fin": 190.507
+        },
+        {
+          "texto": "intervalo",
+          "inicio": 190.565,
+          "fin": 190.949
+        },
+        {
+          "texto": "de",
+          "inicio": 190.995,
+          "fin": 191.053
+        },
+        {
+          "texto": "confianza",
+          "inicio": 191.088,
+          "fin": 191.552
+        },
+        {
+          "texto": "del",
+          "inicio": 191.587,
+          "fin": 191.692
+        },
+        {
+          "texto": "95",
+          "inicio": 191.761,
+          "fin": 192.284
+        },
+        {
+          "texto": "por",
+          "inicio": 192.388,
+          "fin": 192.516
+        },
+        {
+          "texto": "ciento",
+          "inicio": 192.551,
+          "fin": 192.992
+        },
+        {
+          "texto": "entre",
+          "inicio": 193.456,
+          "fin": 193.828
+        },
+        {
+          "texto": "0.54",
+          "inicio": 193.944,
+          "fin": 195.163
+        },
+        {
+          "texto": "y",
+          "inicio": 195.326,
+          "fin": 195.43
+        },
+        {
+          "texto": "0.98,",
+          "inicio": 195.546,
+          "fin": 196.777
+        },
+        {
+          "texto": "publicado",
+          "inicio": 197.125,
+          "fin": 197.566
+        },
+        {
+          "texto": "en",
+          "inicio": 197.589,
+          "fin": 197.624
+        },
+        {
+          "texto": "el",
+          "inicio": 197.671,
+          "fin": 197.717
+        },
+        {
+          "texto": "American",
+          "inicio": 197.764,
+          "fin": 198.089
+        },
+        {
+          "texto": "Journal",
+          "inicio": 198.147,
+          "fin": 198.495
+        },
+        {
+          "texto": "of",
+          "inicio": 198.553,
+          "fin": 198.646
+        },
+        {
+          "texto": "Clinical",
+          "inicio": 198.716,
+          "fin": 199.134
+        },
+        {
+          "texto": "Nutrition",
+          "inicio": 199.192,
+          "fin": 199.714
+        },
+        {
+          "texto": "en",
+          "inicio": 199.865,
+          "fin": 200.004
+        },
+        {
+          "texto": "2022.",
+          "inicio": 200.086,
+          "fin": 201.038
+        }
+      ]
+    },
+    {
+      "n": 25,
+      "texto": "Una revisión publicada en la revista Antioxidants en 2024 recopiló la evidencia sobre los efectos antiinflamatorios y potencialmente anticancerígenos del cacao.",
+      "clave": "antiinflamatorios",
+      "inicio": 201.676,
+      "fin": 212.102,
+      "palabras": [
+        {
+          "texto": "Una",
+          "inicio": 201.676,
+          "fin": 201.839
+        },
+        {
+          "texto": "revisión",
+          "inicio": 201.885,
+          "fin": 202.175
+        },
+        {
+          "texto": "publicada",
+          "inicio": 202.21,
+          "fin": 202.593
+        },
+        {
+          "texto": "en",
+          "inicio": 202.617,
+          "fin": 202.651
+        },
+        {
+          "texto": "la",
+          "inicio": 202.686,
+          "fin": 202.721
+        },
+        {
+          "texto": "revista",
+          "inicio": 202.779,
+          "fin": 203.208
+        },
+        {
+          "texto": "Antioxidants",
+          "inicio": 203.29,
+          "fin": 204.323
+        },
+        {
+          "texto": "en",
+          "inicio": 204.799,
+          "fin": 204.95
+        },
+        {
+          "texto": "2024",
+          "inicio": 205.02,
+          "fin": 205.763
+        },
+        {
+          "texto": "recopiló",
+          "inicio": 205.925,
+          "fin": 206.366
+        },
+        {
+          "texto": "la",
+          "inicio": 206.413,
+          "fin": 206.459
+        },
+        {
+          "texto": "evidencia",
+          "inicio": 206.483,
+          "fin": 206.877
+        },
+        {
+          "texto": "sobre",
+          "inicio": 206.912,
+          "fin": 207.144
+        },
+        {
+          "texto": "los",
+          "inicio": 207.179,
+          "fin": 207.295
+        },
+        {
+          "texto": "efectos",
+          "inicio": 207.33,
+          "fin": 207.678
+        },
+        {
+          "texto": "antiinflamatorios",
+          "inicio": 207.736,
+          "fin": 208.839
+        },
+        {
+          "texto": "y",
+          "inicio": 209.304,
+          "fin": 209.431
+        },
+        {
+          "texto": "potencialmente",
+          "inicio": 209.513,
+          "fin": 210.291
+        },
+        {
+          "texto": "anticancerígenos",
+          "inicio": 210.325,
+          "fin": 211.301
+        },
+        {
+          "texto": "del",
+          "inicio": 211.335,
+          "fin": 211.452
+        },
+        {
+          "texto": "cacao.",
+          "inicio": 211.521,
+          "fin": 212.102
+        }
+      ]
+    },
+    {
+      "n": 26,
+      "texto": "Otra revisión de 2023 en cardiovascular medicine señaló efectos beneficiosos sobre la presión arterial y la función endotelial, principalmente documentados en modelos animales.",
+      "clave": "presión arterial",
+      "inicio": 213.1,
+      "fin": 225.372,
+      "palabras": [
+        {
+          "texto": "Otra",
+          "inicio": 213.1,
+          "fin": 213.367
+        },
+        {
+          "texto": "revisión",
+          "inicio": 213.425,
+          "fin": 213.785
+        },
+        {
+          "texto": "de",
+          "inicio": 213.808,
+          "fin": 213.866
+        },
+        {
+          "texto": "2023",
+          "inicio": 213.948,
+          "fin": 214.818
+        },
+        {
+          "texto": "en",
+          "inicio": 215.004,
+          "fin": 215.097
+        },
+        {
+          "texto": "cardiovascular",
+          "inicio": 215.225,
+          "fin": 215.945
+        },
+        {
+          "texto": "medicine",
+          "inicio": 216.003,
+          "fin": 216.525
+        },
+        {
+          "texto": "señaló",
+          "inicio": 216.572,
+          "fin": 217.071
+        },
+        {
+          "texto": "efectos",
+          "inicio": 217.709,
+          "fin": 218.104
+        },
+        {
+          "texto": "beneficiosos",
+          "inicio": 218.139,
+          "fin": 218.731
+        },
+        {
+          "texto": "sobre",
+          "inicio": 218.754,
+          "fin": 218.986
+        },
+        {
+          "texto": "la",
+          "inicio": 219.033,
+          "fin": 219.103
+        },
+        {
+          "texto": "presión",
+          "inicio": 219.161,
+          "fin": 219.532
+        },
+        {
+          "texto": "arterial",
+          "inicio": 219.59,
+          "fin": 220.171
+        },
+        {
+          "texto": "y",
+          "inicio": 220.577,
+          "fin": 220.67
+        },
+        {
+          "texto": "la",
+          "inicio": 220.751,
+          "fin": 220.809
+        },
+        {
+          "texto": "función",
+          "inicio": 220.867,
+          "fin": 221.227
+        },
+        {
+          "texto": "endotelial,",
+          "inicio": 221.297,
+          "fin": 222.168
+        },
+        {
+          "texto": "principalmente",
+          "inicio": 222.504,
+          "fin": 223.236
+        },
+        {
+          "texto": "documentados",
+          "inicio": 223.271,
+          "fin": 223.932
+        },
+        {
+          "texto": "en",
+          "inicio": 224.002,
+          "fin": 224.048
+        },
+        {
+          "texto": "modelos",
+          "inicio": 224.106,
+          "fin": 224.478
+        },
+        {
+          "texto": "animales.",
+          "inicio": 224.536,
+          "fin": 225.372
+        }
+      ]
+    },
+    {
+      "n": 27,
+      "texto": "La ciencia converge en un punto: los flavanoles del cacao, cuando se conservan durante el procesamiento, tienen efectos biológicos reales y medibles.",
+      "clave": "conservan",
+      "inicio": 226.231,
+      "fin": 236.552,
+      "palabras": [
+        {
+          "texto": "La",
+          "inicio": 226.231,
+          "fin": 226.359
+        },
+        {
+          "texto": "ciencia",
+          "inicio": 226.382,
+          "fin": 226.73
+        },
+        {
+          "texto": "converge",
+          "inicio": 226.777,
+          "fin": 227.23
+        },
+        {
+          "texto": "en",
+          "inicio": 227.264,
+          "fin": 227.311
+        },
+        {
+          "texto": "un",
+          "inicio": 227.404,
+          "fin": 227.462
+        },
+        {
+          "texto": "punto:",
+          "inicio": 227.52,
+          "fin": 228.193
+        },
+        {
+          "texto": "los",
+          "inicio": 228.727,
+          "fin": 228.867
+        },
+        {
+          "texto": "flavanoles",
+          "inicio": 228.936,
+          "fin": 229.54
+        },
+        {
+          "texto": "del",
+          "inicio": 229.563,
+          "fin": 229.668
+        },
+        {
+          "texto": "cacao,",
+          "inicio": 229.726,
+          "fin": 230.422
+        },
+        {
+          "texto": "cuando",
+          "inicio": 230.713,
+          "fin": 230.968
+        },
+        {
+          "texto": "se",
+          "inicio": 231.014,
+          "fin": 231.084
+        },
+        {
+          "texto": "conservan",
+          "inicio": 231.13,
+          "fin": 231.548
+        },
+        {
+          "texto": "durante",
+          "inicio": 231.583,
+          "fin": 231.873
+        },
+        {
+          "texto": "el",
+          "inicio": 231.897,
+          "fin": 231.943
+        },
+        {
+          "texto": "procesamiento,",
+          "inicio": 232.001,
+          "fin": 232.733
+        },
+        {
+          "texto": "tienen",
+          "inicio": 232.756,
+          "fin": 233.185
+        },
+        {
+          "texto": "efectos",
+          "inicio": 233.371,
+          "fin": 233.836
+        },
+        {
+          "texto": "biológicos",
+          "inicio": 233.882,
+          "fin": 234.428
+        },
+        {
+          "texto": "reales",
+          "inicio": 234.555,
+          "fin": 235.066
+        },
+        {
+          "texto": "y",
+          "inicio": 235.531,
+          "fin": 235.658
+        },
+        {
+          "texto": "medibles.",
+          "inicio": 235.728,
+          "fin": 236.552
+        }
+      ]
+    },
+    {
+      "n": 28,
+      "texto": "El problema es que muchos procesos industriales destruyen estos compuestos antes de que el producto llegue al consumidor.",
+      "clave": "destruyen",
+      "inicio": 237.191,
+      "fin": 243.542,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 237.191,
+          "fin": 237.33
+        },
+        {
+          "texto": "problema",
+          "inicio": 237.377,
+          "fin": 237.714
+        },
+        {
+          "texto": "es",
+          "inicio": 237.737,
+          "fin": 237.783
+        },
+        {
+          "texto": "que",
+          "inicio": 237.83,
+          "fin": 237.899
+        },
+        {
+          "texto": "muchos",
+          "inicio": 237.946,
+          "fin": 238.224
+        },
+        {
+          "texto": "procesos",
+          "inicio": 238.282,
+          "fin": 238.677
+        },
+        {
+          "texto": "industriales",
+          "inicio": 238.735,
+          "fin": 239.304
+        },
+        {
+          "texto": "destruyen",
+          "inicio": 239.339,
+          "fin": 239.803
+        },
+        {
+          "texto": "estos",
+          "inicio": 239.861,
+          "fin": 240.059
+        },
+        {
+          "texto": "compuestos",
+          "inicio": 240.105,
+          "fin": 240.802
+        },
+        {
+          "texto": "antes",
+          "inicio": 241.336,
+          "fin": 241.707
+        },
+        {
+          "texto": "de",
+          "inicio": 241.731,
+          "fin": 241.777
+        },
+        {
+          "texto": "que",
+          "inicio": 241.824,
+          "fin": 241.893
+        },
+        {
+          "texto": "el",
+          "inicio": 241.916,
+          "fin": 241.963
+        },
+        {
+          "texto": "producto",
+          "inicio": 242.021,
+          "fin": 242.416
+        },
+        {
+          "texto": "llegue",
+          "inicio": 242.439,
+          "fin": 242.683
+        },
+        {
+          "texto": "al",
+          "inicio": 242.706,
+          "fin": 242.752
+        },
+        {
+          "texto": "consumidor.",
+          "inicio": 242.81,
+          "fin": 243.542
+        }
+      ]
+    },
+    {
+      "n": 29,
+      "texto": "El proceso de alcalinización, conocido como dutching, puede eliminar hasta el 90 por ciento de los flavanoles del cacao.",
+      "clave": "90 por ciento",
+      "inicio": 244.273,
+      "fin": 252.528,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 244.273,
+          "fin": 244.424
+        },
+        {
+          "texto": "proceso",
+          "inicio": 244.482,
+          "fin": 244.854
+        },
+        {
+          "texto": "de",
+          "inicio": 244.9,
+          "fin": 244.97
+        },
+        {
+          "texto": "alcalinización,",
+          "inicio": 245.028,
+          "fin": 246.166
+        },
+        {
+          "texto": "conocido",
+          "inicio": 246.293,
+          "fin": 246.735
+        },
+        {
+          "texto": "como",
+          "inicio": 246.781,
+          "fin": 246.967
+        },
+        {
+          "texto": "dutching,",
+          "inicio": 247.036,
+          "fin": 247.675
+        },
+        {
+          "texto": "puede",
+          "inicio": 248.081,
+          "fin": 248.337
+        },
+        {
+          "texto": "eliminar",
+          "inicio": 248.36,
+          "fin": 248.801
+        },
+        {
+          "texto": "hasta",
+          "inicio": 248.836,
+          "fin": 248.998
+        },
+        {
+          "texto": "el",
+          "inicio": 249.033,
+          "fin": 249.103
+        },
+        {
+          "texto": "90",
+          "inicio": 249.173,
+          "fin": 249.521
+        },
+        {
+          "texto": "por",
+          "inicio": 249.614,
+          "fin": 249.753
+        },
+        {
+          "texto": "ciento",
+          "inicio": 249.8,
+          "fin": 250.252
+        },
+        {
+          "texto": "de",
+          "inicio": 250.717,
+          "fin": 250.821
+        },
+        {
+          "texto": "los",
+          "inicio": 250.868,
+          "fin": 250.995
+        },
+        {
+          "texto": "flavanoles",
+          "inicio": 251.053,
+          "fin": 251.692
+        },
+        {
+          "texto": "del",
+          "inicio": 251.715,
+          "fin": 251.82
+        },
+        {
+          "texto": "cacao.",
+          "inicio": 251.878,
+          "fin": 252.528
+        }
+      ]
+    },
+    {
+      "n": 30,
+      "texto": "Por eso el tipo de cacao que eliges para tus gomitas no es un detalle menor: es la decisión más importante de toda la formulación.",
+      "clave": "decisión",
+      "inicio": 253.166,
+      "fin": 262.129,
+      "palabras": [
+        {
+          "texto": "Por",
+          "inicio": 253.166,
+          "fin": 253.34
+        },
+        {
+          "texto": "eso",
+          "inicio": 253.387,
+          "fin": 253.503
+        },
+        {
+          "texto": "el",
+          "inicio": 253.526,
+          "fin": 253.584
+        },
+        {
+          "texto": "tipo",
+          "inicio": 253.631,
+          "fin": 253.84
+        },
+        {
+          "texto": "de",
+          "inicio": 253.875,
+          "fin": 253.933
+        },
+        {
+          "texto": "cacao",
+          "inicio": 253.967,
+          "fin": 254.293
+        },
+        {
+          "texto": "que",
+          "inicio": 254.339,
+          "fin": 254.432
+        },
+        {
+          "texto": "eliges",
+          "inicio": 254.455,
+          "fin": 254.838
+        },
+        {
+          "texto": "para",
+          "inicio": 254.908,
+          "fin": 255.094
+        },
+        {
+          "texto": "tus",
+          "inicio": 255.128,
+          "fin": 255.279
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 255.326,
+          "fin": 255.895
+        },
+        {
+          "texto": "no",
+          "inicio": 256.429,
+          "fin": 256.545
+        },
+        {
+          "texto": "es",
+          "inicio": 256.58,
+          "fin": 256.626
+        },
+        {
+          "texto": "un",
+          "inicio": 256.696,
+          "fin": 256.742
+        },
+        {
+          "texto": "detalle",
+          "inicio": 256.789,
+          "fin": 257.125
+        },
+        {
+          "texto": "menor:",
+          "inicio": 257.183,
+          "fin": 257.717
+        },
+        {
+          "texto": "es",
+          "inicio": 258.577,
+          "fin": 258.739
+        },
+        {
+          "texto": "la",
+          "inicio": 258.809,
+          "fin": 258.89
+        },
+        {
+          "texto": "decisión",
+          "inicio": 258.96,
+          "fin": 259.482
+        },
+        {
+          "texto": "más",
+          "inicio": 259.563,
+          "fin": 259.749
+        },
+        {
+          "texto": "importante",
+          "inicio": 259.807,
+          "fin": 260.55
+        },
+        {
+          "texto": "de",
+          "inicio": 260.713,
+          "fin": 260.817
+        },
+        {
+          "texto": "toda",
+          "inicio": 260.875,
+          "fin": 261.084
+        },
+        {
+          "texto": "la",
+          "inicio": 261.131,
+          "fin": 261.2
+        },
+        {
+          "texto": "formulación.",
+          "inicio": 261.247,
+          "fin": 262.129
+        }
+      ]
+    },
+    {
+      "n": 31,
+      "texto": "Para elaborar gomitas de cacao necesitas entender primero el papel del agente gelificante.",
+      "clave": "gelificante",
+      "inicio": 262.861,
+      "fin": 268.073,
+      "palabras": [
+        {
+          "texto": "Para",
+          "inicio": 262.861,
+          "fin": 263.07
+        },
+        {
+          "texto": "elaborar",
+          "inicio": 263.104,
+          "fin": 263.522
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 263.569,
+          "fin": 263.952
+        },
+        {
+          "texto": "de",
+          "inicio": 263.987,
+          "fin": 264.033
+        },
+        {
+          "texto": "cacao",
+          "inicio": 264.08,
+          "fin": 264.533
+        },
+        {
+          "texto": "necesitas",
+          "inicio": 264.66,
+          "fin": 265.183
+        },
+        {
+          "texto": "entender",
+          "inicio": 265.241,
+          "fin": 265.601
+        },
+        {
+          "texto": "primero",
+          "inicio": 265.67,
+          "fin": 266.053
+        },
+        {
+          "texto": "el",
+          "inicio": 266.088,
+          "fin": 266.135
+        },
+        {
+          "texto": "papel",
+          "inicio": 266.193,
+          "fin": 266.483
+        },
+        {
+          "texto": "del",
+          "inicio": 266.553,
+          "fin": 266.657
+        },
+        {
+          "texto": "agente",
+          "inicio": 266.715,
+          "fin": 267.04
+        },
+        {
+          "texto": "gelificante.",
+          "inicio": 267.086,
+          "fin": 268.073
+        }
+      ]
+    },
+    {
+      "n": 32,
+      "texto": "Existen tres opciones principales: gelatina de origen animal, agar-agar de origen vegetal, y pectina.",
+      "clave": "tres",
+      "inicio": 268.805,
+      "fin": 277.454,
+      "palabras": [
+        {
+          "texto": "Existen",
+          "inicio": 268.805,
+          "fin": 269.292
+        },
+        {
+          "texto": "tres",
+          "inicio": 269.35,
+          "fin": 269.559
+        },
+        {
+          "texto": "opciones",
+          "inicio": 269.617,
+          "fin": 270
+        },
+        {
+          "texto": "principales:",
+          "inicio": 270.058,
+          "fin": 271.045
+        },
+        {
+          "texto": "gelatina",
+          "inicio": 271.498,
+          "fin": 271.997
+        },
+        {
+          "texto": "de",
+          "inicio": 272.044,
+          "fin": 272.102
+        },
+        {
+          "texto": "origen",
+          "inicio": 272.125,
+          "fin": 272.392
+        },
+        {
+          "texto": "animal,",
+          "inicio": 272.45,
+          "fin": 273.135
+        },
+        {
+          "texto": "agar-agar",
+          "inicio": 273.669,
+          "fin": 274.795
+        },
+        {
+          "texto": "de",
+          "inicio": 275.051,
+          "fin": 275.155
+        },
+        {
+          "texto": "origen",
+          "inicio": 275.19,
+          "fin": 275.457
+        },
+        {
+          "texto": "vegetal,",
+          "inicio": 275.504,
+          "fin": 276.223
+        },
+        {
+          "texto": "y",
+          "inicio": 276.618,
+          "fin": 276.746
+        },
+        {
+          "texto": "pectina.",
+          "inicio": 276.839,
+          "fin": 277.454
+        }
+      ]
+    },
+    {
+      "n": 33,
+      "texto": "La gelatina produce la textura más elástica y masticable, la más parecida a las gomitas comerciales que conoces.",
+      "clave": "elástica",
+      "inicio": 278.313,
+      "fin": 284.85,
+      "palabras": [
+        {
+          "texto": "La",
+          "inicio": 278.313,
+          "fin": 278.418
+        },
+        {
+          "texto": "gelatina",
+          "inicio": 278.452,
+          "fin": 278.847
+        },
+        {
+          "texto": "produce",
+          "inicio": 278.894,
+          "fin": 279.242
+        },
+        {
+          "texto": "la",
+          "inicio": 279.288,
+          "fin": 279.358
+        },
+        {
+          "texto": "textura",
+          "inicio": 279.416,
+          "fin": 279.846
+        },
+        {
+          "texto": "más",
+          "inicio": 279.904,
+          "fin": 280.101
+        },
+        {
+          "texto": "elástica",
+          "inicio": 280.159,
+          "fin": 280.623
+        },
+        {
+          "texto": "y",
+          "inicio": 280.658,
+          "fin": 280.693
+        },
+        {
+          "texto": "masticable,",
+          "inicio": 280.751,
+          "fin": 281.657
+        },
+        {
+          "texto": "la",
+          "inicio": 282.063,
+          "fin": 282.144
+        },
+        {
+          "texto": "más",
+          "inicio": 282.191,
+          "fin": 282.319
+        },
+        {
+          "texto": "parecida",
+          "inicio": 282.377,
+          "fin": 282.76
+        },
+        {
+          "texto": "a",
+          "inicio": 282.783,
+          "fin": 282.806
+        },
+        {
+          "texto": "las",
+          "inicio": 282.853,
+          "fin": 282.957
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 283.015,
+          "fin": 283.375
+        },
+        {
+          "texto": "comerciales",
+          "inicio": 283.433,
+          "fin": 283.956
+        },
+        {
+          "texto": "que",
+          "inicio": 284.002,
+          "fin": 284.072
+        },
+        {
+          "texto": "conoces.",
+          "inicio": 284.13,
+          "fin": 284.85
+        }
+      ]
+    },
+    {
+      "n": 34,
+      "texto": "Su grado de fuerza se mide en Bloom. Para gomitas artesanales, el rango óptimo está entre 200 y 250 grados Bloom.",
+      "clave": "Bloom",
+      "inicio": 285.384,
+      "fin": 293.685,
+      "palabras": [
+        {
+          "texto": "Su",
+          "inicio": 285.384,
+          "fin": 285.535
+        },
+        {
+          "texto": "grado",
+          "inicio": 285.581,
+          "fin": 285.813
+        },
+        {
+          "texto": "de",
+          "inicio": 285.86,
+          "fin": 285.918
+        },
+        {
+          "texto": "fuerza",
+          "inicio": 285.964,
+          "fin": 286.243
+        },
+        {
+          "texto": "se",
+          "inicio": 286.289,
+          "fin": 286.371
+        },
+        {
+          "texto": "mide",
+          "inicio": 286.429,
+          "fin": 286.638
+        },
+        {
+          "texto": "en",
+          "inicio": 286.765,
+          "fin": 286.835
+        },
+        {
+          "texto": "Bloom.",
+          "inicio": 286.893,
+          "fin": 287.439
+        },
+        {
+          "texto": "Para",
+          "inicio": 288.077,
+          "fin": 288.275
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 288.31,
+          "fin": 288.658
+        },
+        {
+          "texto": "artesanales,",
+          "inicio": 288.704,
+          "fin": 289.378
+        },
+        {
+          "texto": "el",
+          "inicio": 289.401,
+          "fin": 289.447
+        },
+        {
+          "texto": "rango",
+          "inicio": 289.505,
+          "fin": 289.749
+        },
+        {
+          "texto": "óptimo",
+          "inicio": 289.784,
+          "fin": 290.156
+        },
+        {
+          "texto": "está",
+          "inicio": 290.19,
+          "fin": 290.388
+        },
+        {
+          "texto": "entre",
+          "inicio": 290.434,
+          "fin": 290.736
+        },
+        {
+          "texto": "200",
+          "inicio": 290.864,
+          "fin": 291.537
+        },
+        {
+          "texto": "y",
+          "inicio": 291.723,
+          "fin": 291.793
+        },
+        {
+          "texto": "250",
+          "inicio": 291.92,
+          "fin": 292.779
+        },
+        {
+          "texto": "grados",
+          "inicio": 292.849,
+          "fin": 293.163
+        },
+        {
+          "texto": "Bloom.",
+          "inicio": 293.221,
+          "fin": 293.685
+        }
+      ]
+    },
+    {
+      "n": 35,
+      "texto": "El agar-agar, derivado de algas marinas, es la opción vegana y produce una textura más firme y ligeramente quebradiza.",
+      "clave": "vegana",
+      "inicio": 294.323,
+      "fin": 302.207,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 294.323,
+          "fin": 294.521
+        },
+        {
+          "texto": "agar-agar,",
+          "inicio": 294.579,
+          "fin": 295.241
+        },
+        {
+          "texto": "derivado",
+          "inicio": 295.368,
+          "fin": 295.821
+        },
+        {
+          "texto": "de",
+          "inicio": 295.879,
+          "fin": 295.937
+        },
+        {
+          "texto": "algas",
+          "inicio": 295.995,
+          "fin": 296.239
+        },
+        {
+          "texto": "marinas,",
+          "inicio": 296.309,
+          "fin": 297.087
+        },
+        {
+          "texto": "es",
+          "inicio": 297.377,
+          "fin": 297.505
+        },
+        {
+          "texto": "la",
+          "inicio": 297.563,
+          "fin": 297.609
+        },
+        {
+          "texto": "opción",
+          "inicio": 297.632,
+          "fin": 297.946
+        },
+        {
+          "texto": "vegana",
+          "inicio": 297.992,
+          "fin": 298.491
+        },
+        {
+          "texto": "y",
+          "inicio": 298.677,
+          "fin": 298.759
+        },
+        {
+          "texto": "produce",
+          "inicio": 298.828,
+          "fin": 299.13
+        },
+        {
+          "texto": "una",
+          "inicio": 299.153,
+          "fin": 299.281
+        },
+        {
+          "texto": "textura",
+          "inicio": 299.327,
+          "fin": 299.687
+        },
+        {
+          "texto": "más",
+          "inicio": 299.734,
+          "fin": 299.908
+        },
+        {
+          "texto": "firme",
+          "inicio": 299.978,
+          "fin": 300.465
+        },
+        {
+          "texto": "y",
+          "inicio": 300.686,
+          "fin": 300.767
+        },
+        {
+          "texto": "ligeramente",
+          "inicio": 300.837,
+          "fin": 301.383
+        },
+        {
+          "texto": "quebradiza.",
+          "inicio": 301.429,
+          "fin": 302.207
+        }
+      ]
+    },
+    {
+      "n": 36,
+      "texto": "La pectina requiere un entorno ácido para gelificar y produce una mordida limpia, la preferida en confitería de alta gama.",
+      "clave": "pectina",
+      "inicio": 302.939,
+      "fin": 309.986,
+      "palabras": [
+        {
+          "texto": "La",
+          "inicio": 302.939,
+          "fin": 303.043
+        },
+        {
+          "texto": "pectina",
+          "inicio": 303.089,
+          "fin": 303.438
+        },
+        {
+          "texto": "requiere",
+          "inicio": 303.496,
+          "fin": 303.786
+        },
+        {
+          "texto": "un",
+          "inicio": 303.821,
+          "fin": 303.879
+        },
+        {
+          "texto": "entorno",
+          "inicio": 303.925,
+          "fin": 304.309
+        },
+        {
+          "texto": "ácido",
+          "inicio": 304.367,
+          "fin": 304.668
+        },
+        {
+          "texto": "para",
+          "inicio": 304.727,
+          "fin": 304.901
+        },
+        {
+          "texto": "gelificar",
+          "inicio": 304.947,
+          "fin": 305.62
+        },
+        {
+          "texto": "y",
+          "inicio": 305.783,
+          "fin": 305.911
+        },
+        {
+          "texto": "produce",
+          "inicio": 305.98,
+          "fin": 306.294
+        },
+        {
+          "texto": "una",
+          "inicio": 306.329,
+          "fin": 306.445
+        },
+        {
+          "texto": "mordida",
+          "inicio": 306.491,
+          "fin": 306.84
+        },
+        {
+          "texto": "limpia,",
+          "inicio": 306.898,
+          "fin": 307.501
+        },
+        {
+          "texto": "la",
+          "inicio": 307.908,
+          "fin": 307.989
+        },
+        {
+          "texto": "preferida",
+          "inicio": 308.047,
+          "fin": 308.5
+        },
+        {
+          "texto": "en",
+          "inicio": 308.523,
+          "fin": 308.569
+        },
+        {
+          "texto": "confitería",
+          "inicio": 308.627,
+          "fin": 309.162
+        },
+        {
+          "texto": "de",
+          "inicio": 309.208,
+          "fin": 309.266
+        },
+        {
+          "texto": "alta",
+          "inicio": 309.301,
+          "fin": 309.521
+        },
+        {
+          "texto": "gama.",
+          "inicio": 309.568,
+          "fin": 309.986
+        }
+      ]
+    },
+    {
+      "n": 37,
+      "texto": "Para formulaciones artesanales o de pequeña escala, la gelatina ofrece el mejor equilibrio entre textura, estabilidad y facilidad de trabajo.",
+      "clave": "equilibrio",
+      "inicio": 310.624,
+      "fin": 320.307,
+      "palabras": [
+        {
+          "texto": "Para",
+          "inicio": 310.624,
+          "fin": 310.822
+        },
+        {
+          "texto": "formulaciones",
+          "inicio": 310.857,
+          "fin": 311.484
+        },
+        {
+          "texto": "artesanales",
+          "inicio": 311.53,
+          "fin": 312.412
+        },
+        {
+          "texto": "o",
+          "inicio": 312.598,
+          "fin": 312.679
+        },
+        {
+          "texto": "de",
+          "inicio": 312.737,
+          "fin": 312.795
+        },
+        {
+          "texto": "pequeña",
+          "inicio": 312.842,
+          "fin": 313.19
+        },
+        {
+          "texto": "escala,",
+          "inicio": 313.213,
+          "fin": 313.887
+        },
+        {
+          "texto": "la",
+          "inicio": 314.293,
+          "fin": 314.386
+        },
+        {
+          "texto": "gelatina",
+          "inicio": 314.432,
+          "fin": 314.874
+        },
+        {
+          "texto": "ofrece",
+          "inicio": 314.897,
+          "fin": 315.234
+        },
+        {
+          "texto": "el",
+          "inicio": 315.257,
+          "fin": 315.326
+        },
+        {
+          "texto": "mejor",
+          "inicio": 315.396,
+          "fin": 315.663
+        },
+        {
+          "texto": "equilibrio",
+          "inicio": 315.686,
+          "fin": 316.151
+        },
+        {
+          "texto": "entre",
+          "inicio": 316.186,
+          "fin": 316.406
+        },
+        {
+          "texto": "textura,",
+          "inicio": 316.453,
+          "fin": 317.266
+        },
+        {
+          "texto": "estabilidad",
+          "inicio": 317.602,
+          "fin": 318.427
+        },
+        {
+          "texto": "y",
+          "inicio": 318.833,
+          "fin": 318.961
+        },
+        {
+          "texto": "facilidad",
+          "inicio": 319.042,
+          "fin": 319.576
+        },
+        {
+          "texto": "de",
+          "inicio": 319.588,
+          "fin": 319.646
+        },
+        {
+          "texto": "trabajo.",
+          "inicio": 319.704,
+          "fin": 320.307
+        }
+      ]
+    },
+    {
+      "n": 38,
+      "texto": "Para elaborar aproximadamente cuarenta gomitas de tamaño estándar necesitas los siguientes ingredientes.",
+      "clave": "ingredientes",
+      "inicio": 320.911,
+      "fin": 327.715,
+      "palabras": [
+        {
+          "texto": "Para",
+          "inicio": 320.911,
+          "fin": 321.12
+        },
+        {
+          "texto": "elaborar",
+          "inicio": 321.155,
+          "fin": 321.561
+        },
+        {
+          "texto": "aproximadamente",
+          "inicio": 321.608,
+          "fin": 322.409
+        },
+        {
+          "texto": "cuarenta",
+          "inicio": 322.467,
+          "fin": 322.954
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 323.001,
+          "fin": 323.605
+        },
+        {
+          "texto": "de",
+          "inicio": 324.046,
+          "fin": 324.162
+        },
+        {
+          "texto": "tamaño",
+          "inicio": 324.22,
+          "fin": 324.545
+        },
+        {
+          "texto": "estándar",
+          "inicio": 324.568,
+          "fin": 325.033
+        },
+        {
+          "texto": "necesitas",
+          "inicio": 325.648,
+          "fin": 326.182
+        },
+        {
+          "texto": "los",
+          "inicio": 326.217,
+          "fin": 326.345
+        },
+        {
+          "texto": "siguientes",
+          "inicio": 326.368,
+          "fin": 326.797
+        },
+        {
+          "texto": "ingredientes.",
+          "inicio": 326.867,
+          "fin": 327.715
+        }
+      ]
+    },
+    {
+      "n": 39,
+      "texto": "Dos tazas, equivalente a 480 mililitros, de leche de coco o leche entera.",
+      "clave": "leche de coco",
+      "inicio": 328.225,
+      "fin": 334.739,
+      "palabras": [
+        {
+          "texto": "Dos",
+          "inicio": 328.225,
+          "fin": 328.446
+        },
+        {
+          "texto": "tazas,",
+          "inicio": 328.504,
+          "fin": 329.143
+        },
+        {
+          "texto": "equivalente",
+          "inicio": 329.468,
+          "fin": 330.234
+        },
+        {
+          "texto": "a",
+          "inicio": 330.408,
+          "fin": 330.501
+        },
+        {
+          "texto": "480",
+          "inicio": 330.629,
+          "fin": 331.592
+        },
+        {
+          "texto": "mililitros,",
+          "inicio": 331.685,
+          "fin": 332.486
+        },
+        {
+          "texto": "de",
+          "inicio": 332.695,
+          "fin": 332.788
+        },
+        {
+          "texto": "leche",
+          "inicio": 332.823,
+          "fin": 333.032
+        },
+        {
+          "texto": "de",
+          "inicio": 333.067,
+          "fin": 333.136
+        },
+        {
+          "texto": "coco",
+          "inicio": 333.183,
+          "fin": 333.554
+        },
+        {
+          "texto": "o",
+          "inicio": 333.798,
+          "fin": 333.879
+        },
+        {
+          "texto": "leche",
+          "inicio": 333.938,
+          "fin": 334.158
+        },
+        {
+          "texto": "entera.",
+          "inicio": 334.181,
+          "fin": 334.739
+        }
+      ]
+    },
+    {
+      "n": 40,
+      "texto": "Tres cucharadas de cacao puro en polvo sin azúcar, de preferencia sin alcalinizar.",
+      "clave": "puro",
+      "inicio": 335.342,
+      "fin": 340.323,
+      "palabras": [
+        {
+          "texto": "Tres",
+          "inicio": 335.342,
+          "fin": 335.563
+        },
+        {
+          "texto": "cucharadas",
+          "inicio": 335.609,
+          "fin": 336.12
+        },
+        {
+          "texto": "de",
+          "inicio": 336.155,
+          "fin": 336.202
+        },
+        {
+          "texto": "cacao",
+          "inicio": 336.248,
+          "fin": 336.585
+        },
+        {
+          "texto": "puro",
+          "inicio": 336.643,
+          "fin": 336.921
+        },
+        {
+          "texto": "en",
+          "inicio": 336.956,
+          "fin": 337.014
+        },
+        {
+          "texto": "polvo",
+          "inicio": 337.084,
+          "fin": 337.421
+        },
+        {
+          "texto": "sin",
+          "inicio": 337.479,
+          "fin": 337.676
+        },
+        {
+          "texto": "azúcar,",
+          "inicio": 337.722,
+          "fin": 338.361
+        },
+        {
+          "texto": "de",
+          "inicio": 338.524,
+          "fin": 338.605
+        },
+        {
+          "texto": "preferencia",
+          "inicio": 338.651,
+          "fin": 339.127
+        },
+        {
+          "texto": "sin",
+          "inicio": 339.162,
+          "fin": 339.313
+        },
+        {
+          "texto": "alcalinizar.",
+          "inicio": 339.371,
+          "fin": 340.323
+        }
+      ]
+    },
+    {
+      "n": 41,
+      "texto": "Dos cucharadas y media de gelatina sin sabor, que equivale a entre 22 y 25 gramos.",
+      "clave": "gelatina",
+      "inicio": 340.962,
+      "fin": 347.266,
+      "palabras": [
+        {
+          "texto": "Dos",
+          "inicio": 340.962,
+          "fin": 341.136
+        },
+        {
+          "texto": "cucharadas",
+          "inicio": 341.182,
+          "fin": 341.647
+        },
+        {
+          "texto": "y",
+          "inicio": 341.705,
+          "fin": 341.728
+        },
+        {
+          "texto": "media",
+          "inicio": 341.786,
+          "fin": 342.007
+        },
+        {
+          "texto": "de",
+          "inicio": 342.041,
+          "fin": 342.111
+        },
+        {
+          "texto": "gelatina",
+          "inicio": 342.146,
+          "fin": 342.692
+        },
+        {
+          "texto": "sin",
+          "inicio": 342.738,
+          "fin": 342.935
+        },
+        {
+          "texto": "sabor,",
+          "inicio": 342.993,
+          "fin": 343.655
+        },
+        {
+          "texto": "que",
+          "inicio": 344.062,
+          "fin": 344.178
+        },
+        {
+          "texto": "equivale",
+          "inicio": 344.201,
+          "fin": 344.642
+        },
+        {
+          "texto": "a",
+          "inicio": 344.677,
+          "fin": 344.7
+        },
+        {
+          "texto": "entre",
+          "inicio": 344.77,
+          "fin": 345.025
+        },
+        {
+          "texto": "22",
+          "inicio": 345.048,
+          "fin": 345.571
+        },
+        {
+          "texto": "y",
+          "inicio": 345.757,
+          "fin": 345.815
+        },
+        {
+          "texto": "25",
+          "inicio": 345.873,
+          "fin": 346.5
+        },
+        {
+          "texto": "gramos.",
+          "inicio": 346.627,
+          "fin": 347.266
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "texto": "Dos cucharadas de miel, maple syrup u otro edulcorante de tu preferencia.",
+      "clave": "edulcorante",
+      "inicio": 347.997,
+      "fin": 352.792,
+      "palabras": [
+        {
+          "texto": "Dos",
+          "inicio": 347.997,
+          "fin": 348.183
+        },
+        {
+          "texto": "cucharadas",
+          "inicio": 348.23,
+          "fin": 348.729
+        },
+        {
+          "texto": "de",
+          "inicio": 348.764,
+          "fin": 348.81
+        },
+        {
+          "texto": "miel,",
+          "inicio": 348.868,
+          "fin": 349.356
+        },
+        {
+          "texto": "maple",
+          "inicio": 349.495,
+          "fin": 349.808
+        },
+        {
+          "texto": "syrup",
+          "inicio": 349.843,
+          "fin": 350.238
+        },
+        {
+          "texto": "u",
+          "inicio": 350.702,
+          "fin": 350.865
+        },
+        {
+          "texto": "otro",
+          "inicio": 350.911,
+          "fin": 351.12
+        },
+        {
+          "texto": "edulcorante",
+          "inicio": 351.144,
+          "fin": 351.678
+        },
+        {
+          "texto": "de",
+          "inicio": 351.724,
+          "fin": 351.794
+        },
+        {
+          "texto": "tu",
+          "inicio": 351.84,
+          "fin": 351.933
+        },
+        {
+          "texto": "preferencia.",
+          "inicio": 351.98,
+          "fin": 352.792
+        }
+      ]
+    },
+    {
+      "n": 43,
+      "texto": "Media cucharadita de extracto de vainilla puro y una pizca de sal.",
+      "clave": "vainilla",
+      "inicio": 353.652,
+      "fin": 357.285,
+      "palabras": [
+        {
+          "texto": "Media",
+          "inicio": 353.652,
+          "fin": 353.907
+        },
+        {
+          "texto": "cucharadita",
+          "inicio": 353.942,
+          "fin": 354.453
+        },
+        {
+          "texto": "de",
+          "inicio": 354.487,
+          "fin": 354.534
+        },
+        {
+          "texto": "extracto",
+          "inicio": 354.557,
+          "fin": 354.998
+        },
+        {
+          "texto": "de",
+          "inicio": 355.056,
+          "fin": 355.114
+        },
+        {
+          "texto": "vainilla",
+          "inicio": 355.149,
+          "fin": 355.544
+        },
+        {
+          "texto": "puro",
+          "inicio": 355.614,
+          "fin": 355.95
+        },
+        {
+          "texto": "y",
+          "inicio": 356.078,
+          "fin": 356.113
+        },
+        {
+          "texto": "una",
+          "inicio": 356.171,
+          "fin": 356.31
+        },
+        {
+          "texto": "pizca",
+          "inicio": 356.368,
+          "fin": 356.67
+        },
+        {
+          "texto": "de",
+          "inicio": 356.705,
+          "fin": 356.775
+        },
+        {
+          "texto": "sal.",
+          "inicio": 356.821,
+          "fin": 357.285
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "texto": "Paso uno: hidrata la gelatina.",
+      "clave": "hidrata",
+      "inicio": 357.924,
+      "fin": 360.49,
+      "palabras": [
+        {
+          "texto": "Paso",
+          "inicio": 357.924,
+          "fin": 358.261
+        },
+        {
+          "texto": "uno:",
+          "inicio": 358.388,
+          "fin": 358.76
+        },
+        {
+          "texto": "hidrata",
+          "inicio": 359.166,
+          "fin": 359.619
+        },
+        {
+          "texto": "la",
+          "inicio": 359.665,
+          "fin": 359.724
+        },
+        {
+          "texto": "gelatina.",
+          "inicio": 359.758,
+          "fin": 360.49
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "texto": "Vierte la gelatina sobre media taza de leche fría y deja reposar exactamente cinco minutos sin mezclar. Este proceso se llama bloom.",
+      "clave": "bloom",
+      "inicio": 361.349,
+      "fin": 369.905,
+      "palabras": [
+        {
+          "texto": "Vierte",
+          "inicio": 361.349,
+          "fin": 361.755
+        },
+        {
+          "texto": "la",
+          "inicio": 361.813,
+          "fin": 361.883
+        },
+        {
+          "texto": "gelatina",
+          "inicio": 361.929,
+          "fin": 362.429
+        },
+        {
+          "texto": "sobre",
+          "inicio": 362.487,
+          "fin": 362.742
+        },
+        {
+          "texto": "media",
+          "inicio": 362.789,
+          "fin": 363.032
+        },
+        {
+          "texto": "taza",
+          "inicio": 363.09,
+          "fin": 363.346
+        },
+        {
+          "texto": "de",
+          "inicio": 363.404,
+          "fin": 363.462
+        },
+        {
+          "texto": "leche",
+          "inicio": 363.508,
+          "fin": 363.741
+        },
+        {
+          "texto": "fría",
+          "inicio": 363.799,
+          "fin": 364.217
+        },
+        {
+          "texto": "y",
+          "inicio": 364.402,
+          "fin": 364.53
+        },
+        {
+          "texto": "deja",
+          "inicio": 364.6,
+          "fin": 364.762
+        },
+        {
+          "texto": "reposar",
+          "inicio": 364.82,
+          "fin": 365.215
+        },
+        {
+          "texto": "exactamente",
+          "inicio": 365.262,
+          "fin": 365.9
+        },
+        {
+          "texto": "cinco",
+          "inicio": 365.935,
+          "fin": 366.26
+        },
+        {
+          "texto": "minutos",
+          "inicio": 366.306,
+          "fin": 366.666
+        },
+        {
+          "texto": "sin",
+          "inicio": 366.69,
+          "fin": 366.817
+        },
+        {
+          "texto": "mezclar.",
+          "inicio": 366.864,
+          "fin": 367.525
+        },
+        {
+          "texto": "Este",
+          "inicio": 368.257,
+          "fin": 368.524
+        },
+        {
+          "texto": "proceso",
+          "inicio": 368.57,
+          "fin": 368.919
+        },
+        {
+          "texto": "se",
+          "inicio": 368.965,
+          "fin": 369.046
+        },
+        {
+          "texto": "llama",
+          "inicio": 369.069,
+          "fin": 369.337
+        },
+        {
+          "texto": "bloom.",
+          "inicio": 369.395,
+          "fin": 369.905
+        }
+      ]
+    },
+    {
+      "n": 46,
+      "texto": "Paso dos: calienta el resto de la leche a fuego medio-bajo hasta alcanzar aproximadamente 70 grados Celsius.",
+      "clave": "70 grados",
+      "inicio": 370.637,
+      "fin": 378.265,
+      "palabras": [
+        {
+          "texto": "Paso",
+          "inicio": 370.637,
+          "fin": 370.962
+        },
+        {
+          "texto": "dos:",
+          "inicio": 371.02,
+          "fin": 371.542
+        },
+        {
+          "texto": "calienta",
+          "inicio": 372.181,
+          "fin": 372.599
+        },
+        {
+          "texto": "el",
+          "inicio": 372.622,
+          "fin": 372.68
+        },
+        {
+          "texto": "resto",
+          "inicio": 372.761,
+          "fin": 373.017
+        },
+        {
+          "texto": "de",
+          "inicio": 373.075,
+          "fin": 373.133
+        },
+        {
+          "texto": "la",
+          "inicio": 373.179,
+          "fin": 373.249
+        },
+        {
+          "texto": "leche",
+          "inicio": 373.296,
+          "fin": 373.539
+        },
+        {
+          "texto": "a",
+          "inicio": 373.574,
+          "fin": 373.597
+        },
+        {
+          "texto": "fuego",
+          "inicio": 373.644,
+          "fin": 373.888
+        },
+        {
+          "texto": "medio-bajo",
+          "inicio": 373.934,
+          "fin": 374.596
+        },
+        {
+          "texto": "hasta",
+          "inicio": 375.06,
+          "fin": 375.327
+        },
+        {
+          "texto": "alcanzar",
+          "inicio": 375.35,
+          "fin": 375.768
+        },
+        {
+          "texto": "aproximadamente",
+          "inicio": 375.815,
+          "fin": 376.662
+        },
+        {
+          "texto": "70",
+          "inicio": 376.744,
+          "fin": 377.115
+        },
+        {
+          "texto": "grados",
+          "inicio": 377.196,
+          "fin": 377.522
+        },
+        {
+          "texto": "Celsius.",
+          "inicio": 377.545,
+          "fin": 378.265
+        }
+      ]
+    },
+    {
+      "n": 47,
+      "texto": "El punto correcto es cuando la leche está caliente al tacto pero no hierve, sin burbujas activas.",
+      "clave": "caliente",
+      "inicio": 378.903,
+      "fin": 385.173,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 378.903,
+          "fin": 379.077
+        },
+        {
+          "texto": "punto",
+          "inicio": 379.135,
+          "fin": 379.356
+        },
+        {
+          "texto": "correcto",
+          "inicio": 379.402,
+          "fin": 379.751
+        },
+        {
+          "texto": "es",
+          "inicio": 379.786,
+          "fin": 379.844
+        },
+        {
+          "texto": "cuando",
+          "inicio": 379.902,
+          "fin": 380.122
+        },
+        {
+          "texto": "la",
+          "inicio": 380.18,
+          "fin": 380.238
+        },
+        {
+          "texto": "leche",
+          "inicio": 380.285,
+          "fin": 380.517
+        },
+        {
+          "texto": "está",
+          "inicio": 380.54,
+          "fin": 380.714
+        },
+        {
+          "texto": "caliente",
+          "inicio": 380.772,
+          "fin": 381.167
+        },
+        {
+          "texto": "al",
+          "inicio": 381.202,
+          "fin": 381.26
+        },
+        {
+          "texto": "tacto",
+          "inicio": 381.341,
+          "fin": 381.771
+        },
+        {
+          "texto": "pero",
+          "inicio": 382.235,
+          "fin": 382.467
+        },
+        {
+          "texto": "no",
+          "inicio": 382.525,
+          "fin": 382.63
+        },
+        {
+          "texto": "hierve,",
+          "inicio": 382.676,
+          "fin": 383.303
+        },
+        {
+          "texto": "sin",
+          "inicio": 383.64,
+          "fin": 383.872
+        },
+        {
+          "texto": "burbujas",
+          "inicio": 383.907,
+          "fin": 384.372
+        },
+        {
+          "texto": "activas.",
+          "inicio": 384.43,
+          "fin": 385.173
+        }
+      ]
+    },
+    {
+      "n": 48,
+      "texto": "Paso tres: incorpora el cacao en polvo, el edulcorante, la vainilla y la sal a la leche caliente.",
+      "clave": "incorpora",
+      "inicio": 385.904,
+      "fin": 393.625,
+      "palabras": [
+        {
+          "texto": "Paso",
+          "inicio": 385.904,
+          "fin": 386.195
+        },
+        {
+          "texto": "tres:",
+          "inicio": 386.264,
+          "fin": 386.856
+        },
+        {
+          "texto": "incorpora",
+          "inicio": 387.39,
+          "fin": 387.936
+        },
+        {
+          "texto": "el",
+          "inicio": 387.959,
+          "fin": 388.029
+        },
+        {
+          "texto": "cacao",
+          "inicio": 388.087,
+          "fin": 388.482
+        },
+        {
+          "texto": "en",
+          "inicio": 388.528,
+          "fin": 388.598
+        },
+        {
+          "texto": "polvo,",
+          "inicio": 388.691,
+          "fin": 389.399
+        },
+        {
+          "texto": "el",
+          "inicio": 389.585,
+          "fin": 389.736
+        },
+        {
+          "texto": "edulcorante,",
+          "inicio": 389.782,
+          "fin": 390.711
+        },
+        {
+          "texto": "la",
+          "inicio": 390.781,
+          "fin": 390.873
+        },
+        {
+          "texto": "vainilla",
+          "inicio": 390.92,
+          "fin": 391.5
+        },
+        {
+          "texto": "y",
+          "inicio": 391.791,
+          "fin": 391.884
+        },
+        {
+          "texto": "la",
+          "inicio": 392.011,
+          "fin": 392.093
+        },
+        {
+          "texto": "sal",
+          "inicio": 392.162,
+          "fin": 392.394
+        },
+        {
+          "texto": "a",
+          "inicio": 392.452,
+          "fin": 392.476
+        },
+        {
+          "texto": "la",
+          "inicio": 392.534,
+          "fin": 392.603
+        },
+        {
+          "texto": "leche",
+          "inicio": 392.661,
+          "fin": 392.882
+        },
+        {
+          "texto": "caliente.",
+          "inicio": 392.928,
+          "fin": 393.625
+        }
+      ]
+    },
+    {
+      "n": 49,
+      "texto": "Mezcla con un batidor de globo con movimientos constantes hasta que no quede ningún grumo.",
+      "clave": "batidor",
+      "inicio": 394.356,
+      "fin": 398.896,
+      "palabras": [
+        {
+          "texto": "Mezcla",
+          "inicio": 394.356,
+          "fin": 394.716
+        },
+        {
+          "texto": "con",
+          "inicio": 394.763,
+          "fin": 394.879
+        },
+        {
+          "texto": "un",
+          "inicio": 394.949,
+          "fin": 395.018
+        },
+        {
+          "texto": "batidor",
+          "inicio": 395.065,
+          "fin": 395.471
+        },
+        {
+          "texto": "de",
+          "inicio": 395.529,
+          "fin": 395.587
+        },
+        {
+          "texto": "globo",
+          "inicio": 395.634,
+          "fin": 395.97
+        },
+        {
+          "texto": "con",
+          "inicio": 396.028,
+          "fin": 396.156
+        },
+        {
+          "texto": "movimientos",
+          "inicio": 396.191,
+          "fin": 396.713
+        },
+        {
+          "texto": "constantes",
+          "inicio": 396.771,
+          "fin": 397.387
+        },
+        {
+          "texto": "hasta",
+          "inicio": 397.433,
+          "fin": 397.596
+        },
+        {
+          "texto": "que",
+          "inicio": 397.642,
+          "fin": 397.712
+        },
+        {
+          "texto": "no",
+          "inicio": 397.758,
+          "fin": 397.839
+        },
+        {
+          "texto": "quede",
+          "inicio": 397.886,
+          "fin": 398.072
+        },
+        {
+          "texto": "ningún",
+          "inicio": 398.118,
+          "fin": 398.408
+        },
+        {
+          "texto": "grumo.",
+          "inicio": 398.443,
+          "fin": 398.896
+        }
+      ]
+    },
+    {
+      "n": 50,
+      "texto": "Paso cuatro: agrega la gelatina hidratada a la mezcla caliente.",
+      "clave": "agrega",
+      "inicio": 399.755,
+      "fin": 404.492,
+      "palabras": [
+        {
+          "texto": "Paso",
+          "inicio": 399.755,
+          "fin": 400.034
+        },
+        {
+          "texto": "cuatro:",
+          "inicio": 400.092,
+          "fin": 400.8
+        },
+        {
+          "texto": "agrega",
+          "inicio": 401.531,
+          "fin": 401.949
+        },
+        {
+          "texto": "la",
+          "inicio": 401.996,
+          "fin": 402.066
+        },
+        {
+          "texto": "gelatina",
+          "inicio": 402.112,
+          "fin": 402.635
+        },
+        {
+          "texto": "hidratada",
+          "inicio": 402.658,
+          "fin": 403.215
+        },
+        {
+          "texto": "a",
+          "inicio": 403.238,
+          "fin": 403.262
+        },
+        {
+          "texto": "la",
+          "inicio": 403.32,
+          "fin": 403.378
+        },
+        {
+          "texto": "mezcla",
+          "inicio": 403.436,
+          "fin": 403.738
+        },
+        {
+          "texto": "caliente.",
+          "inicio": 403.784,
+          "fin": 404.492
+        }
+      ]
+    },
+    {
+      "n": 51,
+      "texto": "Revuelve de forma constante durante dos a tres minutos hasta que la gelatina se disuelva completamente.",
+      "clave": "disuelva",
+      "inicio": 405.224,
+      "fin": 411.087,
+      "palabras": [
+        {
+          "texto": "Revuelve",
+          "inicio": 405.224,
+          "fin": 405.56
+        },
+        {
+          "texto": "de",
+          "inicio": 405.595,
+          "fin": 405.653
+        },
+        {
+          "texto": "forma",
+          "inicio": 405.7,
+          "fin": 405.967
+        },
+        {
+          "texto": "constante",
+          "inicio": 406.025,
+          "fin": 406.594
+        },
+        {
+          "texto": "durante",
+          "inicio": 406.629,
+          "fin": 406.965
+        },
+        {
+          "texto": "dos",
+          "inicio": 407.012,
+          "fin": 407.174
+        },
+        {
+          "texto": "a",
+          "inicio": 407.244,
+          "fin": 407.267
+        },
+        {
+          "texto": "tres",
+          "inicio": 407.302,
+          "fin": 407.499
+        },
+        {
+          "texto": "minutos",
+          "inicio": 407.557,
+          "fin": 408.103
+        },
+        {
+          "texto": "hasta",
+          "inicio": 408.567,
+          "fin": 408.834
+        },
+        {
+          "texto": "que",
+          "inicio": 408.881,
+          "fin": 408.951
+        },
+        {
+          "texto": "la",
+          "inicio": 408.985,
+          "fin": 409.043
+        },
+        {
+          "texto": "gelatina",
+          "inicio": 409.078,
+          "fin": 409.519
+        },
+        {
+          "texto": "se",
+          "inicio": 409.566,
+          "fin": 409.636
+        },
+        {
+          "texto": "disuelva",
+          "inicio": 409.682,
+          "fin": 410.088
+        },
+        {
+          "texto": "completamente.",
+          "inicio": 410.146,
+          "fin": 411.087
+        }
+      ]
+    },
+    {
+      "n": 52,
+      "texto": "Paso cinco: retira del fuego y deja enfriar cinco minutos.",
+      "clave": "enfriar",
+      "inicio": 411.946,
+      "fin": 416.102,
+      "palabras": [
+        {
+          "texto": "Paso",
+          "inicio": 411.946,
+          "fin": 412.248
+        },
+        {
+          "texto": "cinco:",
+          "inicio": 412.294,
+          "fin": 412.863
+        },
+        {
+          "texto": "retira",
+          "inicio": 413.397,
+          "fin": 413.711
+        },
+        {
+          "texto": "del",
+          "inicio": 413.757,
+          "fin": 413.873
+        },
+        {
+          "texto": "fuego",
+          "inicio": 413.92,
+          "fin": 414.233
+        },
+        {
+          "texto": "y",
+          "inicio": 414.268,
+          "fin": 414.303
+        },
+        {
+          "texto": "deja",
+          "inicio": 414.361,
+          "fin": 414.535
+        },
+        {
+          "texto": "enfriar",
+          "inicio": 414.558,
+          "fin": 414.941
+        },
+        {
+          "texto": "cinco",
+          "inicio": 414.988,
+          "fin": 415.301
+        },
+        {
+          "texto": "minutos.",
+          "inicio": 415.348,
+          "fin": 416.102
+        }
+      ]
+    },
+    {
+      "n": 53,
+      "texto": "Si usas moldes de silicona, engrásalos ligeramente con aceite de coco para facilitar el desmolde.",
+      "clave": "silicona",
+      "inicio": 416.834,
+      "fin": 422.639,
+      "palabras": [
+        {
+          "texto": "Si",
+          "inicio": 416.834,
+          "fin": 416.985
+        },
+        {
+          "texto": "usas",
+          "inicio": 417.019,
+          "fin": 417.228
+        },
+        {
+          "texto": "moldes",
+          "inicio": 417.287,
+          "fin": 417.588
+        },
+        {
+          "texto": "de",
+          "inicio": 417.612,
+          "fin": 417.658
+        },
+        {
+          "texto": "silicona,",
+          "inicio": 417.705,
+          "fin": 418.506
+        },
+        {
+          "texto": "engrásalos",
+          "inicio": 418.842,
+          "fin": 419.435
+        },
+        {
+          "texto": "ligeramente",
+          "inicio": 419.481,
+          "fin": 420.038
+        },
+        {
+          "texto": "con",
+          "inicio": 420.085,
+          "fin": 420.212
+        },
+        {
+          "texto": "aceite",
+          "inicio": 420.282,
+          "fin": 420.596
+        },
+        {
+          "texto": "de",
+          "inicio": 420.642,
+          "fin": 420.712
+        },
+        {
+          "texto": "coco",
+          "inicio": 420.77,
+          "fin": 421.014
+        },
+        {
+          "texto": "para",
+          "inicio": 421.06,
+          "fin": 421.222
+        },
+        {
+          "texto": "facilitar",
+          "inicio": 421.269,
+          "fin": 421.768
+        },
+        {
+          "texto": "el",
+          "inicio": 421.815,
+          "fin": 421.861
+        },
+        {
+          "texto": "desmolde.",
+          "inicio": 421.931,
+          "fin": 422.639
+        }
+      ]
+    },
+    {
+      "n": 54,
+      "texto": "Paso seis: vierte la mezcla en los moldes.",
+      "clave": "vierte",
+      "inicio": 423.37,
+      "fin": 426.807,
+      "palabras": [
+        {
+          "texto": "Paso",
+          "inicio": 423.37,
+          "fin": 423.672
+        },
+        {
+          "texto": "seis:",
+          "inicio": 423.742,
+          "fin": 424.357
+        },
+        {
+          "texto": "vierte",
+          "inicio": 425.089,
+          "fin": 425.437
+        },
+        {
+          "texto": "la",
+          "inicio": 425.483,
+          "fin": 425.553
+        },
+        {
+          "texto": "mezcla",
+          "inicio": 425.611,
+          "fin": 425.901
+        },
+        {
+          "texto": "en",
+          "inicio": 425.925,
+          "fin": 425.971
+        },
+        {
+          "texto": "los",
+          "inicio": 425.994,
+          "fin": 426.11
+        },
+        {
+          "texto": "moldes.",
+          "inicio": 426.168,
+          "fin": 426.807
+        }
+      ]
+    },
+    {
+      "n": 55,
+      "texto": "Para mayor precisión usa una jeringa de pastelería o una jarra con pico. Llena cada cavidad dejando un pequeño margen.",
+      "clave": "jeringa",
+      "inicio": 427.271,
+      "fin": 434.609,
+      "palabras": [
+        {
+          "texto": "Para",
+          "inicio": 427.271,
+          "fin": 427.48
+        },
+        {
+          "texto": "mayor",
+          "inicio": 427.527,
+          "fin": 427.771
+        },
+        {
+          "texto": "precisión",
+          "inicio": 427.829,
+          "fin": 428.281
+        },
+        {
+          "texto": "usa",
+          "inicio": 428.339,
+          "fin": 428.479
+        },
+        {
+          "texto": "una",
+          "inicio": 428.525,
+          "fin": 428.676
+        },
+        {
+          "texto": "jeringa",
+          "inicio": 428.723,
+          "fin": 429.106
+        },
+        {
+          "texto": "de",
+          "inicio": 429.14,
+          "fin": 429.199
+        },
+        {
+          "texto": "pastelería",
+          "inicio": 429.245,
+          "fin": 429.942
+        },
+        {
+          "texto": "o",
+          "inicio": 430.069,
+          "fin": 430.151
+        },
+        {
+          "texto": "una",
+          "inicio": 430.185,
+          "fin": 430.36
+        },
+        {
+          "texto": "jarra",
+          "inicio": 430.406,
+          "fin": 430.661
+        },
+        {
+          "texto": "con",
+          "inicio": 430.719,
+          "fin": 430.847
+        },
+        {
+          "texto": "pico.",
+          "inicio": 430.917,
+          "fin": 431.497
+        },
+        {
+          "texto": "Llena",
+          "inicio": 431.962,
+          "fin": 432.31
+        },
+        {
+          "texto": "cada",
+          "inicio": 432.368,
+          "fin": 432.589
+        },
+        {
+          "texto": "cavidad",
+          "inicio": 432.635,
+          "fin": 433.018
+        },
+        {
+          "texto": "dejando",
+          "inicio": 433.053,
+          "fin": 433.401
+        },
+        {
+          "texto": "un",
+          "inicio": 433.448,
+          "fin": 433.494
+        },
+        {
+          "texto": "pequeño",
+          "inicio": 433.552,
+          "fin": 433.924
+        },
+        {
+          "texto": "margen.",
+          "inicio": 433.97,
+          "fin": 434.609
+        }
+      ]
+    },
+    {
+      "n": 56,
+      "texto": "Paso siete: refrigera por mínimo dos horas, o hasta que las gomitas estén completamente firmes al tacto.",
+      "clave": "firmes",
+      "inicio": 435.247,
+      "fin": 442.457,
+      "palabras": [
+        {
+          "texto": "Paso",
+          "inicio": 435.247,
+          "fin": 435.526
+        },
+        {
+          "texto": "siete:",
+          "inicio": 435.584,
+          "fin": 436.199
+        },
+        {
+          "texto": "refrigera",
+          "inicio": 436.838,
+          "fin": 437.279
+        },
+        {
+          "texto": "por",
+          "inicio": 437.326,
+          "fin": 437.442
+        },
+        {
+          "texto": "mínimo",
+          "inicio": 437.5,
+          "fin": 437.802
+        },
+        {
+          "texto": "dos",
+          "inicio": 437.848,
+          "fin": 437.976
+        },
+        {
+          "texto": "horas,",
+          "inicio": 438.034,
+          "fin": 438.591
+        },
+        {
+          "texto": "o",
+          "inicio": 439.125,
+          "fin": 439.195
+        },
+        {
+          "texto": "hasta",
+          "inicio": 439.241,
+          "fin": 439.45
+        },
+        {
+          "texto": "que",
+          "inicio": 439.497,
+          "fin": 439.566
+        },
+        {
+          "texto": "las",
+          "inicio": 439.613,
+          "fin": 439.729
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 439.775,
+          "fin": 440.158
+        },
+        {
+          "texto": "estén",
+          "inicio": 440.216,
+          "fin": 440.46
+        },
+        {
+          "texto": "completamente",
+          "inicio": 440.53,
+          "fin": 441.308
+        },
+        {
+          "texto": "firmes",
+          "inicio": 441.366,
+          "fin": 441.726
+        },
+        {
+          "texto": "al",
+          "inicio": 441.795,
+          "fin": 441.865
+        },
+        {
+          "texto": "tacto.",
+          "inicio": 441.935,
+          "fin": 442.457
+        }
+      ]
+    },
+    {
+      "n": 57,
+      "texto": "Paso ocho: desmolda con cuidado presionando suavemente desde abajo de cada cavidad.",
+      "clave": "desmolda",
+      "inicio": 443.189,
+      "fin": 448.808,
+      "palabras": [
+        {
+          "texto": "Paso",
+          "inicio": 443.189,
+          "fin": 443.56
+        },
+        {
+          "texto": "ocho:",
+          "inicio": 443.688,
+          "fin": 444.303
+        },
+        {
+          "texto": "desmolda",
+          "inicio": 444.942,
+          "fin": 445.464
+        },
+        {
+          "texto": "con",
+          "inicio": 445.511,
+          "fin": 445.638
+        },
+        {
+          "texto": "cuidado",
+          "inicio": 445.685,
+          "fin": 446.033
+        },
+        {
+          "texto": "presionando",
+          "inicio": 446.091,
+          "fin": 446.637
+        },
+        {
+          "texto": "suavemente",
+          "inicio": 446.683,
+          "fin": 447.217
+        },
+        {
+          "texto": "desde",
+          "inicio": 447.264,
+          "fin": 447.473
+        },
+        {
+          "texto": "abajo",
+          "inicio": 447.507,
+          "fin": 447.763
+        },
+        {
+          "texto": "de",
+          "inicio": 447.809,
+          "fin": 447.867
+        },
+        {
+          "texto": "cada",
+          "inicio": 447.914,
+          "fin": 448.1
+        },
+        {
+          "texto": "cavidad.",
+          "inicio": 448.146,
+          "fin": 448.808
+        }
+      ]
+    },
+    {
+      "n": 58,
+      "texto": "Las gomitas se conservan hasta dos semanas en refrigeración y hasta tres meses en congelación.",
+      "clave": "conservan",
+      "inicio": 449.539,
+      "fin": 455.123,
+      "palabras": [
+        {
+          "texto": "Las",
+          "inicio": 449.539,
+          "fin": 449.702
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 449.748,
+          "fin": 450.085
+        },
+        {
+          "texto": "se",
+          "inicio": 450.108,
+          "fin": 450.177
+        },
+        {
+          "texto": "conservan",
+          "inicio": 450.235,
+          "fin": 450.874
+        },
+        {
+          "texto": "hasta",
+          "inicio": 450.967,
+          "fin": 451.222
+        },
+        {
+          "texto": "dos",
+          "inicio": 451.257,
+          "fin": 451.385
+        },
+        {
+          "texto": "semanas",
+          "inicio": 451.408,
+          "fin": 451.803
+        },
+        {
+          "texto": "en",
+          "inicio": 451.861,
+          "fin": 451.919
+        },
+        {
+          "texto": "refrigeración",
+          "inicio": 451.977,
+          "fin": 452.766
+        },
+        {
+          "texto": "y",
+          "inicio": 453.231,
+          "fin": 453.312
+        },
+        {
+          "texto": "hasta",
+          "inicio": 453.359,
+          "fin": 453.521
+        },
+        {
+          "texto": "tres",
+          "inicio": 453.579,
+          "fin": 453.777
+        },
+        {
+          "texto": "meses",
+          "inicio": 453.835,
+          "fin": 454.078
+        },
+        {
+          "texto": "en",
+          "inicio": 454.136,
+          "fin": 454.194
+        },
+        {
+          "texto": "congelación.",
+          "inicio": 454.253,
+          "fin": 455.123
+        }
+      ]
+    },
+    {
+      "n": 59,
+      "texto": "Ahora los datos clave que marcan la diferencia entre una gomita ordinaria y una realmente funcional.",
+      "clave": "funcional",
+      "inicio": 455.982,
+      "fin": 461.729,
+      "palabras": [
+        {
+          "texto": "Ahora",
+          "inicio": 455.982,
+          "fin": 456.261
+        },
+        {
+          "texto": "los",
+          "inicio": 456.308,
+          "fin": 456.435
+        },
+        {
+          "texto": "datos",
+          "inicio": 456.458,
+          "fin": 456.714
+        },
+        {
+          "texto": "clave",
+          "inicio": 456.772,
+          "fin": 457.097
+        },
+        {
+          "texto": "que",
+          "inicio": 457.132,
+          "fin": 457.213
+        },
+        {
+          "texto": "marcan",
+          "inicio": 457.271,
+          "fin": 457.619
+        },
+        {
+          "texto": "la",
+          "inicio": 457.666,
+          "fin": 457.724
+        },
+        {
+          "texto": "diferencia",
+          "inicio": 457.759,
+          "fin": 458.293
+        },
+        {
+          "texto": "entre",
+          "inicio": 458.328,
+          "fin": 458.56
+        },
+        {
+          "texto": "una",
+          "inicio": 458.595,
+          "fin": 458.722
+        },
+        {
+          "texto": "gomita",
+          "inicio": 458.757,
+          "fin": 459.094
+        },
+        {
+          "texto": "ordinaria",
+          "inicio": 459.14,
+          "fin": 459.721
+        },
+        {
+          "texto": "y",
+          "inicio": 460.127,
+          "fin": 460.185
+        },
+        {
+          "texto": "una",
+          "inicio": 460.243,
+          "fin": 460.394
+        },
+        {
+          "texto": "realmente",
+          "inicio": 460.464,
+          "fin": 460.928
+        },
+        {
+          "texto": "funcional.",
+          "inicio": 460.975,
+          "fin": 461.729
+        }
+      ]
+    },
+    {
+      "n": 60,
+      "texto": "Primero: usa siempre cacao crudo o mínimamente procesado. Revisa que la etiqueta no diga 'cocoa alcalinizada' ni 'proceso holandés'.",
+      "clave": "etiqueta",
+      "inicio": 462.263,
+      "fin": 473.421,
+      "palabras": [
+        {
+          "texto": "Primero:",
+          "inicio": 462.263,
+          "fin": 462.867
+        },
+        {
+          "texto": "usa",
+          "inicio": 463.599,
+          "fin": 463.854
+        },
+        {
+          "texto": "siempre",
+          "inicio": 463.912,
+          "fin": 464.284
+        },
+        {
+          "texto": "cacao",
+          "inicio": 464.318,
+          "fin": 464.725
+        },
+        {
+          "texto": "crudo",
+          "inicio": 464.783,
+          "fin": 465.189
+        },
+        {
+          "texto": "o",
+          "inicio": 465.282,
+          "fin": 465.363
+        },
+        {
+          "texto": "mínimamente",
+          "inicio": 465.421,
+          "fin": 466.014
+        },
+        {
+          "texto": "procesado.",
+          "inicio": 466.06,
+          "fin": 466.815
+        },
+        {
+          "texto": "Revisa",
+          "inicio": 467.674,
+          "fin": 467.953
+        },
+        {
+          "texto": "que",
+          "inicio": 467.999,
+          "fin": 468.069
+        },
+        {
+          "texto": "la",
+          "inicio": 468.115,
+          "fin": 468.162
+        },
+        {
+          "texto": "etiqueta",
+          "inicio": 468.185,
+          "fin": 468.649
+        },
+        {
+          "texto": "no",
+          "inicio": 468.707,
+          "fin": 468.8
+        },
+        {
+          "texto": "diga",
+          "inicio": 468.847,
+          "fin": 469.241
+        },
+        {
+          "texto": "'cocoa",
+          "inicio": 469.369,
+          "fin": 470.112
+        },
+        {
+          "texto": "alcalinizada'",
+          "inicio": 470.193,
+          "fin": 471.32
+        },
+        {
+          "texto": "ni",
+          "inicio": 471.505,
+          "fin": 471.761
+        },
+        {
+          "texto": "'proceso",
+          "inicio": 471.819,
+          "fin": 472.515
+        },
+        {
+          "texto": "holandés'.",
+          "inicio": 472.573,
+          "fin": 473.421
+        }
+      ]
+    },
+    {
+      "n": 61,
+      "texto": "Segundo: el calor excesivo degrada los flavanoles. Nunca lleves la mezcla a ebullición durante la elaboración.",
+      "clave": "ebullición",
+      "inicio": 474.28,
+      "fin": 481.676,
+      "palabras": [
+        {
+          "texto": "Segundo:",
+          "inicio": 474.28,
+          "fin": 474.884
+        },
+        {
+          "texto": "el",
+          "inicio": 475.07,
+          "fin": 475.197
+        },
+        {
+          "texto": "calor",
+          "inicio": 475.267,
+          "fin": 475.511
+        },
+        {
+          "texto": "excesivo",
+          "inicio": 475.546,
+          "fin": 475.987
+        },
+        {
+          "texto": "degrada",
+          "inicio": 476.045,
+          "fin": 476.393
+        },
+        {
+          "texto": "los",
+          "inicio": 476.44,
+          "fin": 476.556
+        },
+        {
+          "texto": "flavanoles.",
+          "inicio": 476.591,
+          "fin": 477.554
+        },
+        {
+          "texto": "Nunca",
+          "inicio": 478.193,
+          "fin": 478.541
+        },
+        {
+          "texto": "lleves",
+          "inicio": 478.564,
+          "fin": 478.831
+        },
+        {
+          "texto": "la",
+          "inicio": 478.889,
+          "fin": 478.947
+        },
+        {
+          "texto": "mezcla",
+          "inicio": 479.005,
+          "fin": 479.365
+        },
+        {
+          "texto": "a",
+          "inicio": 479.389,
+          "fin": 479.412
+        },
+        {
+          "texto": "ebullición",
+          "inicio": 479.47,
+          "fin": 480.143
+        },
+        {
+          "texto": "durante",
+          "inicio": 480.329,
+          "fin": 480.712
+        },
+        {
+          "texto": "la",
+          "inicio": 480.758,
+          "fin": 480.805
+        },
+        {
+          "texto": "elaboración.",
+          "inicio": 480.84,
+          "fin": 481.676
+        }
+      ]
+    },
+    {
+      "n": 62,
+      "texto": "Tercero: puedes enriquecer la fórmula añadiendo una cucharada de pasta de cacao puro para mayor concentración de flavanoles.",
+      "clave": "pasta",
+      "inicio": 482.407,
+      "fin": 489.628,
+      "palabras": [
+        {
+          "texto": "Tercero:",
+          "inicio": 482.407,
+          "fin": 483.104
+        },
+        {
+          "texto": "puedes",
+          "inicio": 483.324,
+          "fin": 483.603
+        },
+        {
+          "texto": "enriquecer",
+          "inicio": 483.661,
+          "fin": 484.091
+        },
+        {
+          "texto": "la",
+          "inicio": 484.149,
+          "fin": 484.206
+        },
+        {
+          "texto": "fórmula",
+          "inicio": 484.264,
+          "fin": 484.659
+        },
+        {
+          "texto": "añadiendo",
+          "inicio": 484.682,
+          "fin": 485.17
+        },
+        {
+          "texto": "una",
+          "inicio": 485.193,
+          "fin": 485.321
+        },
+        {
+          "texto": "cucharada",
+          "inicio": 485.367,
+          "fin": 485.797
+        },
+        {
+          "texto": "de",
+          "inicio": 485.843,
+          "fin": 485.913
+        },
+        {
+          "texto": "pasta",
+          "inicio": 485.971,
+          "fin": 486.261
+        },
+        {
+          "texto": "de",
+          "inicio": 486.308,
+          "fin": 486.366
+        },
+        {
+          "texto": "cacao",
+          "inicio": 486.412,
+          "fin": 486.818
+        },
+        {
+          "texto": "puro",
+          "inicio": 486.877,
+          "fin": 487.202
+        },
+        {
+          "texto": "para",
+          "inicio": 487.271,
+          "fin": 487.457
+        },
+        {
+          "texto": "mayor",
+          "inicio": 487.515,
+          "fin": 487.782
+        },
+        {
+          "texto": "concentración",
+          "inicio": 487.84,
+          "fin": 488.537
+        },
+        {
+          "texto": "de",
+          "inicio": 488.572,
+          "fin": 488.618
+        },
+        {
+          "texto": "flavanoles.",
+          "inicio": 488.664,
+          "fin": 489.628
+        }
+      ]
+    },
+    {
+      "n": 63,
+      "texto": "Cuarto: si buscas una versión más funcional, incorpora magnesio en polvo o colágeno hidrolizado al mezclar la gelatina.",
+      "clave": "colágeno",
+      "inicio": 490.267,
+      "fin": 497.488,
+      "palabras": [
+        {
+          "texto": "Cuarto:",
+          "inicio": 490.267,
+          "fin": 490.952
+        },
+        {
+          "texto": "si",
+          "inicio": 491.242,
+          "fin": 491.358
+        },
+        {
+          "texto": "buscas",
+          "inicio": 491.404,
+          "fin": 491.706
+        },
+        {
+          "texto": "una",
+          "inicio": 491.776,
+          "fin": 491.915
+        },
+        {
+          "texto": "versión",
+          "inicio": 491.962,
+          "fin": 492.368
+        },
+        {
+          "texto": "más",
+          "inicio": 492.426,
+          "fin": 492.565
+        },
+        {
+          "texto": "funcional,",
+          "inicio": 492.612,
+          "fin": 493.239
+        },
+        {
+          "texto": "incorpora",
+          "inicio": 493.425,
+          "fin": 493.912
+        },
+        {
+          "texto": "magnesio",
+          "inicio": 493.959,
+          "fin": 494.388
+        },
+        {
+          "texto": "en",
+          "inicio": 494.411,
+          "fin": 494.458
+        },
+        {
+          "texto": "polvo",
+          "inicio": 494.527,
+          "fin": 494.969
+        },
+        {
+          "texto": "o",
+          "inicio": 495.062,
+          "fin": 495.131
+        },
+        {
+          "texto": "colágeno",
+          "inicio": 495.189,
+          "fin": 495.596
+        },
+        {
+          "texto": "hidrolizado",
+          "inicio": 495.619,
+          "fin": 496.188
+        },
+        {
+          "texto": "al",
+          "inicio": 496.223,
+          "fin": 496.281
+        },
+        {
+          "texto": "mezclar",
+          "inicio": 496.327,
+          "fin": 496.675
+        },
+        {
+          "texto": "la",
+          "inicio": 496.722,
+          "fin": 496.78
+        },
+        {
+          "texto": "gelatina.",
+          "inicio": 496.815,
+          "fin": 497.488
+        }
+      ]
+    },
+    {
+      "n": 64,
+      "texto": "Quinto: si añades frutas ácidas como maracuyá o limón, aumenta ligeramente la cantidad de gelatina, ya que el pH ácido puede interferir con la gelificación.",
+      "clave": "pH",
+      "inicio": 498.347,
+      "fin": 509.9,
+      "palabras": [
+        {
+          "texto": "Quinto:",
+          "inicio": 498.347,
+          "fin": 498.904
+        },
+        {
+          "texto": "si",
+          "inicio": 499.636,
+          "fin": 499.752
+        },
+        {
+          "texto": "añades",
+          "inicio": 499.799,
+          "fin": 500.124
+        },
+        {
+          "texto": "frutas",
+          "inicio": 500.17,
+          "fin": 500.495
+        },
+        {
+          "texto": "ácidas",
+          "inicio": 500.588,
+          "fin": 500.948
+        },
+        {
+          "texto": "como",
+          "inicio": 501.006,
+          "fin": 501.204
+        },
+        {
+          "texto": "maracuyá",
+          "inicio": 501.25,
+          "fin": 501.912
+        },
+        {
+          "texto": "o",
+          "inicio": 502.098,
+          "fin": 502.225
+        },
+        {
+          "texto": "limón,",
+          "inicio": 502.272,
+          "fin": 502.817
+        },
+        {
+          "texto": "aumenta",
+          "inicio": 503.456,
+          "fin": 503.874
+        },
+        {
+          "texto": "ligeramente",
+          "inicio": 503.92,
+          "fin": 504.489
+        },
+        {
+          "texto": "la",
+          "inicio": 504.536,
+          "fin": 504.605
+        },
+        {
+          "texto": "cantidad",
+          "inicio": 504.652,
+          "fin": 505.023
+        },
+        {
+          "texto": "de",
+          "inicio": 505.047,
+          "fin": 505.105
+        },
+        {
+          "texto": "gelatina,",
+          "inicio": 505.139,
+          "fin": 505.929
+        },
+        {
+          "texto": "ya",
+          "inicio": 506.567,
+          "fin": 506.695
+        },
+        {
+          "texto": "que",
+          "inicio": 506.765,
+          "fin": 506.869
+        },
+        {
+          "texto": "el",
+          "inicio": 506.904,
+          "fin": 506.997
+        },
+        {
+          "texto": "pH",
+          "inicio": 507.078,
+          "fin": 507.473
+        },
+        {
+          "texto": "ácido",
+          "inicio": 507.554,
+          "fin": 507.891
+        },
+        {
+          "texto": "puede",
+          "inicio": 507.949,
+          "fin": 508.135
+        },
+        {
+          "texto": "interferir",
+          "inicio": 508.158,
+          "fin": 508.634
+        },
+        {
+          "texto": "con",
+          "inicio": 508.692,
+          "fin": 508.82
+        },
+        {
+          "texto": "la",
+          "inicio": 508.866,
+          "fin": 508.924
+        },
+        {
+          "texto": "gelificación.",
+          "inicio": 508.971,
+          "fin": 509.9
+        }
+      ]
+    },
+    {
+      "n": 65,
+      "texto": "Una variación popular es la gomita de cacao con chile: una pizca de cayena o chipotle añade complejidad al perfil de sabor.",
+      "clave": "chile",
+      "inicio": 510.631,
+      "fin": 518.897,
+      "palabras": [
+        {
+          "texto": "Una",
+          "inicio": 510.631,
+          "fin": 510.863
+        },
+        {
+          "texto": "variación",
+          "inicio": 510.898,
+          "fin": 511.316
+        },
+        {
+          "texto": "popular",
+          "inicio": 511.362,
+          "fin": 511.746
+        },
+        {
+          "texto": "es",
+          "inicio": 511.804,
+          "fin": 511.862
+        },
+        {
+          "texto": "la",
+          "inicio": 511.908,
+          "fin": 511.966
+        },
+        {
+          "texto": "gomita",
+          "inicio": 512.013,
+          "fin": 512.396
+        },
+        {
+          "texto": "de",
+          "inicio": 512.442,
+          "fin": 512.512
+        },
+        {
+          "texto": "cacao",
+          "inicio": 512.558,
+          "fin": 512.953
+        },
+        {
+          "texto": "con",
+          "inicio": 513.011,
+          "fin": 513.185
+        },
+        {
+          "texto": "chile:",
+          "inicio": 513.255,
+          "fin": 513.847
+        },
+        {
+          "texto": "una",
+          "inicio": 514.578,
+          "fin": 514.741
+        },
+        {
+          "texto": "pizca",
+          "inicio": 514.787,
+          "fin": 515.078
+        },
+        {
+          "texto": "de",
+          "inicio": 515.112,
+          "fin": 515.17
+        },
+        {
+          "texto": "cayena",
+          "inicio": 515.217,
+          "fin": 515.728
+        },
+        {
+          "texto": "o",
+          "inicio": 515.809,
+          "fin": 515.879
+        },
+        {
+          "texto": "chipotle",
+          "inicio": 515.937,
+          "fin": 516.575
+        },
+        {
+          "texto": "añade",
+          "inicio": 516.703,
+          "fin": 517.074
+        },
+        {
+          "texto": "complejidad",
+          "inicio": 517.121,
+          "fin": 517.713
+        },
+        {
+          "texto": "al",
+          "inicio": 517.748,
+          "fin": 517.818
+        },
+        {
+          "texto": "perfil",
+          "inicio": 517.876,
+          "fin": 518.201
+        },
+        {
+          "texto": "de",
+          "inicio": 518.259,
+          "fin": 518.317
+        },
+        {
+          "texto": "sabor.",
+          "inicio": 518.363,
+          "fin": 518.897
+        }
+      ]
+    },
+    {
+      "n": 66,
+      "texto": "Y para una versión con capa crujiente, rueda las gomitas frías en una mezcla de azúcar glass con una pizca de ácido cítrico.",
+      "clave": "capa",
+      "inicio": 519.536,
+      "fin": 527.036,
+      "palabras": [
+        {
+          "texto": "Y",
+          "inicio": 519.536,
+          "fin": 519.629
+        },
+        {
+          "texto": "para",
+          "inicio": 519.722,
+          "fin": 519.872
+        },
+        {
+          "texto": "una",
+          "inicio": 519.907,
+          "fin": 520.035
+        },
+        {
+          "texto": "versión",
+          "inicio": 520.07,
+          "fin": 520.349
+        },
+        {
+          "texto": "con",
+          "inicio": 520.395,
+          "fin": 520.511
+        },
+        {
+          "texto": "capa",
+          "inicio": 520.569,
+          "fin": 520.778
+        },
+        {
+          "texto": "crujiente,",
+          "inicio": 520.825,
+          "fin": 521.591
+        },
+        {
+          "texto": "rueda",
+          "inicio": 521.927,
+          "fin": 522.148
+        },
+        {
+          "texto": "las",
+          "inicio": 522.194,
+          "fin": 522.287
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 522.334,
+          "fin": 522.682
+        },
+        {
+          "texto": "frías",
+          "inicio": 522.752,
+          "fin": 523.03
+        },
+        {
+          "texto": "en",
+          "inicio": 523.1,
+          "fin": 523.147
+        },
+        {
+          "texto": "una",
+          "inicio": 523.205,
+          "fin": 523.355
+        },
+        {
+          "texto": "mezcla",
+          "inicio": 523.414,
+          "fin": 523.739
+        },
+        {
+          "texto": "de",
+          "inicio": 523.785,
+          "fin": 523.831
+        },
+        {
+          "texto": "azúcar",
+          "inicio": 523.866,
+          "fin": 524.249
+        },
+        {
+          "texto": "glass",
+          "inicio": 524.331,
+          "fin": 524.76
+        },
+        {
+          "texto": "con",
+          "inicio": 525.225,
+          "fin": 525.364
+        },
+        {
+          "texto": "una",
+          "inicio": 525.422,
+          "fin": 525.55
+        },
+        {
+          "texto": "pizca",
+          "inicio": 525.596,
+          "fin": 525.898
+        },
+        {
+          "texto": "de",
+          "inicio": 525.945,
+          "fin": 526.014
+        },
+        {
+          "texto": "ácido",
+          "inicio": 526.061,
+          "fin": 526.351
+        },
+        {
+          "texto": "cítrico.",
+          "inicio": 526.386,
+          "fin": 527.036
+        }
+      ]
+    },
+    {
+      "n": 67,
+      "texto": "El cacao tiene más del doble de flavonoides por gramo que el té verde.",
+      "clave": "doble",
+      "inicio": 527.57,
+      "fin": 531.424,
+      "palabras": [
+        {
+          "texto": "El",
+          "inicio": 527.57,
+          "fin": 527.721
+        },
+        {
+          "texto": "cacao",
+          "inicio": 527.79,
+          "fin": 528.127
+        },
+        {
+          "texto": "tiene",
+          "inicio": 528.174,
+          "fin": 528.394
+        },
+        {
+          "texto": "más",
+          "inicio": 528.452,
+          "fin": 528.638
+        },
+        {
+          "texto": "del",
+          "inicio": 528.661,
+          "fin": 528.789
+        },
+        {
+          "texto": "doble",
+          "inicio": 528.847,
+          "fin": 529.079
+        },
+        {
+          "texto": "de",
+          "inicio": 529.126,
+          "fin": 529.184
+        },
+        {
+          "texto": "flavonoides",
+          "inicio": 529.23,
+          "fin": 529.811
+        },
+        {
+          "texto": "por",
+          "inicio": 529.869,
+          "fin": 530.031
+        },
+        {
+          "texto": "gramo",
+          "inicio": 530.089,
+          "fin": 530.414
+        },
+        {
+          "texto": "que",
+          "inicio": 530.472,
+          "fin": 530.553
+        },
+        {
+          "texto": "el",
+          "inicio": 530.588,
+          "fin": 530.658
+        },
+        {
+          "texto": "té",
+          "inicio": 530.728,
+          "fin": 530.809
+        },
+        {
+          "texto": "verde.",
+          "inicio": 530.867,
+          "fin": 531.424
+        }
+      ]
+    },
+    {
+      "n": 68,
+      "texto": "Pero solo cuando se elige bien, se procesa con cuidado y se formula correctamente.",
+      "clave": "correctamente",
+      "inicio": 531.761,
+      "fin": 536.997,
+      "palabras": [
+        {
+          "texto": "Pero",
+          "inicio": 531.761,
+          "fin": 531.97
+        },
+        {
+          "texto": "solo",
+          "inicio": 532.016,
+          "fin": 532.225
+        },
+        {
+          "texto": "cuando",
+          "inicio": 532.272,
+          "fin": 532.527
+        },
+        {
+          "texto": "se",
+          "inicio": 532.597,
+          "fin": 532.678
+        },
+        {
+          "texto": "elige",
+          "inicio": 532.701,
+          "fin": 533.015
+        },
+        {
+          "texto": "bien,",
+          "inicio": 533.073,
+          "fin": 533.63
+        },
+        {
+          "texto": "se",
+          "inicio": 533.92,
+          "fin": 534.036
+        },
+        {
+          "texto": "procesa",
+          "inicio": 534.094,
+          "fin": 534.466
+        },
+        {
+          "texto": "con",
+          "inicio": 534.512,
+          "fin": 534.64
+        },
+        {
+          "texto": "cuidado",
+          "inicio": 534.675,
+          "fin": 535.139
+        },
+        {
+          "texto": "y",
+          "inicio": 535.221,
+          "fin": 535.267
+        },
+        {
+          "texto": "se",
+          "inicio": 535.337,
+          "fin": 535.418
+        },
+        {
+          "texto": "formula",
+          "inicio": 535.476,
+          "fin": 535.975
+        },
+        {
+          "texto": "correctamente.",
+          "inicio": 536.056,
+          "fin": 536.997
+        }
+      ]
+    },
+    {
+      "n": 69,
+      "texto": "Las gomitas de cacao son una forma precisa y deliciosa de concentrar los compuestos más valiosos de uno de los alimentos más estudiados del planeta.",
+      "clave": "precisos",
+      "inicio": 537.856,
+      "fin": 546.97,
+      "palabras": [
+        {
+          "texto": "Las",
+          "inicio": 537.856,
+          "fin": 538.019
+        },
+        {
+          "texto": "gomitas",
+          "inicio": 538.065,
+          "fin": 538.39
+        },
+        {
+          "texto": "de",
+          "inicio": 538.413,
+          "fin": 538.46
+        },
+        {
+          "texto": "cacao",
+          "inicio": 538.506,
+          "fin": 538.843
+        },
+        {
+          "texto": "son",
+          "inicio": 538.866,
+          "fin": 539.005
+        },
+        {
+          "texto": "una",
+          "inicio": 539.063,
+          "fin": 539.203
+        },
+        {
+          "texto": "forma",
+          "inicio": 539.261,
+          "fin": 539.516
+        },
+        {
+          "texto": "precisa",
+          "inicio": 539.586,
+          "fin": 540.143
+        },
+        {
+          "texto": "y",
+          "inicio": 540.224,
+          "fin": 540.317
+        },
+        {
+          "texto": "deliciosa",
+          "inicio": 540.41,
+          "fin": 541.118
+        },
+        {
+          "texto": "de",
+          "inicio": 541.653,
+          "fin": 541.757
+        },
+        {
+          "texto": "concentrar",
+          "inicio": 541.815,
+          "fin": 542.314
+        },
+        {
+          "texto": "los",
+          "inicio": 542.337,
+          "fin": 542.454
+        },
+        {
+          "texto": "compuestos",
+          "inicio": 542.5,
+          "fin": 542.988
+        },
+        {
+          "texto": "más",
+          "inicio": 543.057,
+          "fin": 543.22
+        },
+        {
+          "texto": "valiosos",
+          "inicio": 543.266,
+          "fin": 543.858
+        },
+        {
+          "texto": "de",
+          "inicio": 544.392,
+          "fin": 544.509
+        },
+        {
+          "texto": "uno",
+          "inicio": 544.567,
+          "fin": 544.718
+        },
+        {
+          "texto": "de",
+          "inicio": 544.764,
+          "fin": 544.81
+        },
+        {
+          "texto": "los",
+          "inicio": 544.845,
+          "fin": 544.961
+        },
+        {
+          "texto": "alimentos",
+          "inicio": 545.019,
+          "fin": 545.437
+        },
+        {
+          "texto": "más",
+          "inicio": 545.495,
+          "fin": 545.646
+        },
+        {
+          "texto": "estudiados",
+          "inicio": 545.693,
+          "fin": 546.192
+        },
+        {
+          "texto": "del",
+          "inicio": 546.215,
+          "fin": 546.308
+        },
+        {
+          "texto": "planeta.",
+          "inicio": 546.355,
+          "fin": 546.97
+        }
+      ]
+    },
+    {
+      "n": 70,
+      "texto": "Síguenos en NativoTerrus para descubrir la ciencia detrás de los alimentos.",
+      "clave": "NativoTerrus",
+      "inicio": 547.701,
+      "fin": 551.846,
+      "palabras": [
+        {
+          "texto": "Síguenos",
+          "inicio": 547.701,
+          "fin": 548.166
+        },
+        {
+          "texto": "en",
+          "inicio": 548.235,
+          "fin": 548.294
+        },
+        {
+          "texto": "NativoTerrus",
+          "inicio": 548.34,
+          "fin": 549.037
+        },
+        {
+          "texto": "para",
+          "inicio": 549.106,
+          "fin": 549.269
+        },
+        {
+          "texto": "descubrir",
+          "inicio": 549.304,
+          "fin": 549.698
+        },
+        {
+          "texto": "la",
+          "inicio": 549.733,
+          "fin": 549.803
+        },
+        {
+          "texto": "ciencia",
+          "inicio": 549.849,
+          "fin": 550.221
+        },
+        {
+          "texto": "detrás",
+          "inicio": 550.256,
+          "fin": 550.569
+        },
+        {
+          "texto": "de",
+          "inicio": 550.592,
+          "fin": 550.639
+        },
+        {
+          "texto": "los",
+          "inicio": 550.685,
+          "fin": 550.801
+        },
+        {
+          "texto": "alimentos.",
+          "inicio": 550.859,
+          "fin": 551.846
+        }
+      ]
+    }
+  ]
+}
