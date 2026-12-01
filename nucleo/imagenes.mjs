@@ -18,10 +18,17 @@ export function promptDe(p, toma) {
 export function proveedor() {
   if (hayClave("FAL_KEY")) return "fal";
   if (hayClave("OPENAI_API_KEY")) return "openai";
+  if (hayClave("PEXELS_KEY")) return "pexels";
+  if (hayClave("PIXABAY_KEY")) return "pixabay";
   return "prueba";
 }
-// La fuente de una toma: "ia" si hay clave de fal.ai u OpenAI; si no, «prueba».
-export function fuenteDe() { return proveedor() !== "prueba" ? "ia" : "prueba"; }
+// La fuente de una toma: "ia" si hay clave de fal.ai u OpenAI; "stock" si hay clave de Pexels/Pixabay; «prueba» si no.
+export function fuenteDe() {
+  const p = proveedor();
+  if (p === "fal" || p === "openai") return "ia";
+  if (p === "pexels" || p === "pixabay") return "stock";
+  return "prueba";
+}
 
 // Modo prueba: un degradado con el número de la toma y su descripción.
 async function deMuestra(archivo, n, toma) {
@@ -41,14 +48,14 @@ export async function hacerImagenes(dir, { calidad } = {}) {
   const tomas = p.escenas.flatMap((e) => e.tomas);
   const prov = proveedor(), cal = calidad || p.calidad || "normal";
   const fuentes = tomas.map((t) => (t.dibujo ? "2d" : fuenteDe(t, p, pref)));
-  if (fuentes.includes("prueba")) console.log("⚠ Sin clave de imágenes IA (fal.ai u OpenAI): imágenes de prueba (no se paga nada).");
+  if (fuentes.includes("prueba")) console.log("⚠ Sin clave de imágenes (fal.ai, OpenAI, Pexels o Pixabay): imágenes de prueba.");
   const base = parseInt(createHash("sha1").update(p.titulo || "bv").digest("hex").slice(0, 6), 16);
   const archivos = await enParalelo(tomas, 3, async (toma, i) => {
     const n = i + 1, nn = String(n).padStart(2, "0"), fuente = fuentes[i];
     if (toma.dibujo) return null;                                    // una toma 2D: se dibuja, no se busca
     if (toma.archivo) return join(dir, toma.archivo);                // una foto o video propio del creador
     const prompt = promptDe(p, toma), semilla = toma.semilla ?? base + n;
-    const clave = fuente === "ia" ? [prompt, semilla, prov, cal] : ["prueba", toma.imagen];
+    const clave = fuente === "ia" ? [prompt, semilla, prov, cal] : fuente === "stock" ? [prov, toma.imagen, semilla] : ["prueba", toma.imagen];
     const h = createHash("sha1").update(JSON.stringify(clave)).digest("hex").slice(0, 8);
     const hecho = readdirSync(di).find((x) => x.startsWith(`toma-${nn}-${h}.`));
     if (hecho) return join(di, hecho);
@@ -56,10 +63,52 @@ export async function hacerImagenes(dir, { calidad } = {}) {
     for (const viejo of readdirSync(di)) if (viejo.startsWith(`toma-${nn}-`)) unlinkSync(join(di, viejo));
     let f = join(di, `toma-${nn}-${h}.jpg`);
     if (fuente === "prueba") await deMuestra(f, n, toma);
+    else if (fuente === "stock") await conStock(f, toma.imagen, semilla, prov);
     else writeFileSync(f, prov === "fal" ? await conFal(prompt, semilla, cal) : await conOpenAI(prompt, semilla, cal));
-    console.log(`toma ${n}/${tomas.length} ✓ [${fuente}] ${toma.imagen.slice(0, 60)}`);
+    console.log(`toma ${n}/${tomas.length} ✓ [${fuente}:${prov}] ${toma.imagen.slice(0, 60)}`);
     return f;
   });
   return archivos;
+}
+
+// ---------------------------------------------------------------- stock (Pexels / Pixabay) — gratis
+// Extrae palabras clave del prompt en inglés, eliminando jerga fotográfica.
+function palabrasClave(prompt) {
+  const jerga = /\b(macro|close[-\s]?up|extreme|overhead|top[-\s]?down|backlit|side[-\s]?lit|front|rear|shot|view|photo|image|composition|style|lighting|natural|soft|warm|cool|dramatic|artistic|professional|focus|depth|bokeh|blur|sharp|centered|vertical|horizontal|split|single|showing|against|background|surface|setting|environment|scene|frame|angle|lens|perspective|bokeh|shallow|wide|aerial|high|low|rendered|illustrated|digital|rendered|3d|cgi|infographic|card|graphic|realistic|dark|light|golden|moody|cinematic|minimalist|flat|lay|overhead)\b/gi;
+  return prompt.replace(jerga, " ").replace(/[^a-zA-Z\s]/g, " ").split(/\s+/).filter(w => w.length > 2).slice(0, 5).join(" ");
+}
+
+async function conPexels(consulta, semilla) {
+  const q = encodeURIComponent(palabrasClave(consulta));
+  const r = await fetch(`https://api.pexels.com/v1/search?query=${q}&orientation=portrait&per_page=15`, {
+    headers: { Authorization: process.env.PEXELS_KEY }
+  });
+  if (!r.ok) throw new Error(`Pexels ${r.status}: ${await r.text()}`);
+  const data = await r.json();
+  if (!data.photos?.length) throw new Error(`Pexels: sin resultados para "${palabrasClave(consulta)}"`);
+  const foto = data.photos[semilla % data.photos.length];
+  const url = foto.src.portrait || foto.src.large2x || foto.src.large;
+  return Buffer.from(await (await fetch(url)).arrayBuffer());
+}
+
+async function conPixabay(consulta, semilla) {
+  const q = encodeURIComponent(palabrasClave(consulta));
+  const r = await fetch(`https://pixabay.com/api/?key=${process.env.PIXABAY_KEY}&q=${q}&image_type=photo&orientation=vertical&per_page=15`);
+  if (!r.ok) throw new Error(`Pixabay ${r.status}: ${await r.text()}`);
+  const data = await r.json();
+  if (!data.hits?.length) throw new Error(`Pixabay: sin resultados para "${palabrasClave(consulta)}"`);
+  const foto = data.hits[semilla % data.hits.length];
+  const url = foto.largeImageURL || foto.webformatURL;
+  return Buffer.from(await (await fetch(url)).arrayBuffer());
+}
+
+// Descarga la foto de stock, la recorta y escala a 1080×1920 (9:16) con ffmpeg.
+async function conStock(archivo, promptToma, semilla, prov) {
+  const buf = prov === "pexels" ? await conPexels(promptToma, semilla) : await conPixabay(promptToma, semilla);
+  const tmp = archivo + ".orig.jpg";
+  writeFileSync(tmp, buf);
+  // Escala al ancho manteniendo proporción, luego recorta centrado a 9:16.
+  await ffmpeg(["-i", tmp, "-vf", `scale=${ANCHO}:-1,crop=${ANCHO}:${ALTO}:(iw-${ANCHO})/2:(ih-${ALTO})/2`, "-q:v", "3", archivo]);
+  unlinkSync(tmp);
 }
 
