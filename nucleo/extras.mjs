@@ -16,7 +16,7 @@ export async function revisar() {
   fila(existsSync(join(RAIZ, "claves.env")), "claves.env", existsSync(join(RAIZ, "claves.env")) ? "existe" : "falta: copia claves.env.ejemplo como claves.env y pega tus claves");
   fila(hayClave("ELEVENLABS_API_KEY") || null, "voz", hayClave("ELEVENLABS_API_KEY") ? "clave de ElevenLabs puesta" : "sin clave: la voz sale en modo prueba (silencio)");
   const prov = proveedor();
-  fila(prov !== "prueba" || null, "imágenes", prov === "fal" ? "fal.ai (FLUX)" : prov === "openai" ? "OpenAI (gpt-image-1)" : prov === "pexels" ? "Pexels (stock, gratis)" : prov === "pixabay" ? "Pixabay (stock, gratis)" : "sin clave (opcional: fal.ai, OpenAI, Pexels o Pixabay)");
+  fila(true, "imágenes", prov === "fal" ? "fal.ai (FLUX)" : prov === "openai" ? "OpenAI (gpt-image-1)" : prov === "pexels" ? "Pexels (stock, gratis)" : prov === "pixabay" ? "Pixabay (stock, gratis)" : "Openverse (CC, gratis, sin clave)");
   fila(existsSync(join(RAIZ, "node_modules", "playwright")) || (await (async () => { try { await (await import("./2d/navegador.mjs")).chromium(); return true; } catch { return false; } })()) || null, "dibujante 2D", "para el estilo 2D: npm install y npx playwright install chromium");
   fila(existsSync(join(RAIZ, "sonidos", "transicion.mp3")) || null, "efectos", existsSync(join(RAIZ, "sonidos", "transicion.mp3")) ? "biblioteca lista" : "aún no: node barcada.mjs sonidos (los crea con ElevenLabs, una vez)");
   fila(existsSync(join(RAIZ, "preferencias.json")) || null, "preferencias", existsSync(join(RAIZ, "preferencias.json")) ? "guardadas" : "aún no: se preguntan al configurar");

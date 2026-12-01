@@ -20,13 +20,13 @@ export function proveedor() {
   if (hayClave("OPENAI_API_KEY")) return "openai";
   if (hayClave("PEXELS_KEY")) return "pexels";
   if (hayClave("PIXABAY_KEY")) return "pixabay";
-  return "prueba";
+  return "openverse"; // gratis, sin clave, Creative Commons
 }
 // La fuente de una toma: "ia" si hay clave de fal.ai u OpenAI; "stock" si hay clave de Pexels/Pixabay; «prueba» si no.
 export function fuenteDe() {
   const p = proveedor();
   if (p === "fal" || p === "openai") return "ia";
-  if (p === "pexels" || p === "pixabay") return "stock";
+  if (p === "pexels" || p === "pixabay" || p === "openverse") return "stock";
   return "prueba";
 }
 
@@ -48,7 +48,8 @@ export async function hacerImagenes(dir, { calidad } = {}) {
   const tomas = p.escenas.flatMap((e) => e.tomas);
   const prov = proveedor(), cal = calidad || p.calidad || "normal";
   const fuentes = tomas.map((t) => (t.dibujo ? "2d" : fuenteDe(t, p, pref)));
-  if (fuentes.includes("prueba")) console.log("⚠ Sin clave de imágenes (fal.ai, OpenAI, Pexels o Pixabay): imágenes de prueba.");
+  if (prov === "openverse") console.log("ℹ Usando Openverse (Creative Commons, sin clave). Las fotos son reales pero genéricas.");
+  else if (fuentes.includes("prueba")) console.log("⚠ Sin clave de imágenes: imágenes de prueba.");
   const base = parseInt(createHash("sha1").update(p.titulo || "bv").digest("hex").slice(0, 6), 16);
   const archivos = await enParalelo(tomas, 3, async (toma, i) => {
     const n = i + 1, nn = String(n).padStart(2, "0"), fuente = fuentes[i];
@@ -102,9 +103,29 @@ async function conPixabay(consulta, semilla) {
   return Buffer.from(await (await fetch(url)).arrayBuffer());
 }
 
+async function conOpenverse(consulta, semilla) {
+  const q = encodeURIComponent(palabrasClave(consulta));
+  const r = await fetch(`https://api.openverse.org/v1/images/?q=${q}&aspect_ratio=tall&license_type=commercial,modification&page_size=15`);
+  if (!r.ok) throw new Error(`Openverse ${r.status}: ${await r.text()}`);
+  const data = await r.json();
+  if (!data.results?.length) {
+    // Si no hay resultados con esa consulta, intenta con sólo la primera palabra clave
+    const q2 = encodeURIComponent(palabrasClave(consulta).split(" ")[0]);
+    const r2 = await fetch(`https://api.openverse.org/v1/images/?q=${q2}&license_type=commercial,modification&page_size=15`);
+    const data2 = await r2.json();
+    if (!data2.results?.length) throw new Error(`Openverse: sin resultados para "${palabrasClave(consulta)}"`);
+    const foto2 = data2.results[semilla % data2.results.length];
+    return Buffer.from(await (await fetch(foto2.url)).arrayBuffer());
+  }
+  const foto = data.results[semilla % data.results.length];
+  return Buffer.from(await (await fetch(foto.url)).arrayBuffer());
+}
+
 // Descarga la foto de stock, la recorta y escala a 1080×1920 (9:16) con ffmpeg.
 async function conStock(archivo, promptToma, semilla, prov) {
-  const buf = prov === "pexels" ? await conPexels(promptToma, semilla) : await conPixabay(promptToma, semilla);
+  const buf = prov === "pexels" ? await conPexels(promptToma, semilla)
+    : prov === "pixabay" ? await conPixabay(promptToma, semilla)
+    : await conOpenverse(promptToma, semilla);
   const tmp = archivo + ".orig.jpg";
   writeFileSync(tmp, buf);
   // Escala al ancho manteniendo proporción, luego recorta centrado a 9:16.
